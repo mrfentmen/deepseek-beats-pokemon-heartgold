@@ -5,9 +5,9 @@ the Hall of Fame. When this run started (December 2026), no public AI completion
 of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
 Gold, Emerald, FireRed and a few ROM hacks.
 
-**Status: live run in progress.** Totodile Lv16 + Bellsprout Lv3, 1/8 Johto badges
-(Zephyr Badge), currently in Violet City. See [CHANGELOG.md](CHANGELOG.md) for the
-latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
+**Status: live run in progress.** Croconaw Lv23 + Bellsprout Lv6 + Geodude Lv9, 2/8
+Johto badges (Zephyr, Hive), currently in Azalea Town. See [CHANGELOG.md](CHANGELOG.md)
+for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 ## How it plays
 
@@ -61,6 +61,6 @@ latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 |---|---|
 | Setup | done |
 | New game + starter (Totodile) | done |
-| Johto badges | 1 / 8 (Zephyr Badge) |
+| Johto badges | 2 / 8 (Zephyr, Hive) |
 | Elite Four + Champion | not started |
 | Hall of Fame | not yet |

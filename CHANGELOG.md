@@ -6,9 +6,9 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16 04:25)
+## Current status (updated 2026-12-16 12:05)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 2 of 12 (badge 1 done, 1/8).
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 3 of 12 (badge 2 done, 2/8).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
@@ -17,21 +17,23 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv22 62/62 (Scratch, Bite,
-  Water Gun, Ice Fang); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv9 26/26
+- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv23 64/64 (Scratch, Bite,
+  Water Gun, Ice Fang); BELLSPROUT Lv6 22/22 (Vine Whip); GEODUDE Lv9 26/26
   (Tackle, Defense Curl, Mud Sport, Rock Polish); Togepi Egg. 1 Antidote,
-  4 Poké Balls, 1 Fast Ball, TM51 Roost, TM70 Flash, Miracle Seed; ¥8048;
-  1 badge (Zephyr); play time 2:28.
+  4 Poké Balls, 1 Fast Ball, TM51 Roost, TM70 Flash, TM89 U-turn, Miracle Seed;
+  ¥10082; 2 badges (Zephyr, Hive); play time 2:40.
   Location: Azalea Town Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-well.dsv` (not in git).
-  State proof: `evidence/2026-12-16-badge1-state.json`.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-badge2.dsv` (not in git).
+  State proof: `evidence/2026-12-16-badge2-state.json` (badge 1: `…-badge1-state.json`).
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
-  togepi_egg, route_32.
-- **Next step:** Azalea Gym → Bugsy (badge 2) + proof; then Ilex Forest (HM Cut),
-  rival battle, Route 34 → Goldenrod. Mareep skip. Gastly is night-only (20:00+).
+  togepi_egg, route_32, union_cave, azalea_scene, kurt_house, slowpoke_well, proton,
+  azalea_gym, badge_hive.
+- **Next step:** Ilex Forest: Farfetch'd puzzle → HM01 Cut; rival battle at the exit;
+  Route 34 → Goldenrod → Radio Card → Whitney (badge 3). Mareep skip. Gastly is
+  night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
@@ -58,6 +60,19 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Hive Badge: Bugsy beaten (2/8); double-battle loop fixed
+- Azalea Gym: Bug Catcher Benny, Al, Josh and Twins Amy & Mimi beaten. Twins are a
+  2-vs-2 battle: Ice Fang on Ledyba, Water Gun on Spinarak; Bellsprout → Lv6.
+- Leader Bugsy: Ice Fang x2 on Scyther (crit; Sitrus Berry), Water Gun on Metapod and
+  Kakuna → **Hive Badge (2/8)**, TM89 U-turn, money ¥10082. Croconaw → Lv23.
+- `bot.py` fixes: double-battle attack now passes a `target` (foe_left/foe_right);
+  `battle_info` reads `screen.choosing` so the right ally moves; a failed action stops
+  the loop instead of retrying.
+- Game options: text speed fast, battle scene OFF (faster battles), battle style shift.
+- Healed + saved at Azalea Center (play time 2:40). Backup:
+  `evidence/saves/heartgold-us-2026-12-16-badge2.dsv`. Proof:
+  `evidence/2026-12-16-badge2-state.json`.
 
 ### 2026-12-16 — Azalea Town, Slowpoke Well cleared (Team Rocket beaten)
 - Union Cave on the way: Hiker Russel ($256) and Poké Maniac Larry ($704) beaten;

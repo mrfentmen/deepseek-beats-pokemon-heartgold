@@ -1,0 +1,72 @@
+{
+ "captured_at": "2026-12-16T06:42:00",
+ "badges": [
+  "Zephyr",
+  "Hive"
+ ],
+ "money": 10082,
+ "play_time": "2:40",
+ "position": {
+  "map": "Azalea Town (Azalea Pokecenter 1F)",
+  "x": 8,
+  "y": 13,
+  "facing": "north",
+  "movement": "walk",
+  "height": 0
+ },
+ "team": [
+  {
+   "id": "mon:2d333836.58e26295",
+   "name": "CROCONAW",
+   "level": 23,
+   "hp": "64/64",
+   "types": "Water",
+   "moves": [
+    "Scratch 35/35",
+    "Bite 25/25",
+    "Water Gun 25/25",
+    "Ice Fang 15/15"
+   ],
+   "exp": 10039,
+   "exp_to_next_level": 169
+  },
+  {
+   "id": "mon:526664dd.58e26295",
+   "name": "BELLSPROUT",
+   "level": 6,
+   "hp": "22/22",
+   "types": "Grass/Poison",
+   "moves": [
+    "Vine Whip 15/15"
+   ],
+   "exp": 187,
+   "exp_to_next_level": 49
+  },
+  {
+   "id": "mon:c33b56fd.58e26295",
+   "name": "Egg"
+  },
+  {
+   "id": "mon:5326331a.58e26295",
+   "name": "GEODUDE",
+   "level": 9,
+   "hp": "26/26",
+   "types": "Rock/Ground",
+   "moves": [
+    "Tackle 35/35",
+    "Defense Curl 40/40",
+    "Mud Sport 15/15",
+    "Rock Polish 20/20"
+   ],
+   "exp": 437,
+   "exp_to_next_level": 123
+  }
+ ],
+ "bag": {
+  "items": "item:239 Miracle Seed x1",
+  "key_items": "item:468 Apricorn Box x1, item:465 Vs. Recorder x1",
+  "tms_hms": "item:378 TM51 x1, item:397 TM70 x1, item:416 TM89 x1",
+  "medicine": "item:18 Antidote x1",
+  "balls": "item:4 Poké Ball x4, item:492 Fast Ball x1"
+ }
+}
