@@ -6,9 +6,9 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16 13:20)
+## Current status (updated 2026-12-16 18:05)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 3 of 12 (badge 2 done, 2/8; Ilex Forest done).
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 6 of 12 (badge 6 done, 6/8; Surf, Fly, SecretPotion done).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
@@ -17,27 +17,33 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv24 66/66 (Scratch, Bite,
-  Water Gun, Ice Fang); BELLSPROUT Lv6 22/22 (Vine Whip, Cut); GEODUDE Lv9 26/26
-  (Tackle, Defense Curl, Mud Sport, Rock Polish); Togepi Egg. 1 Antidote,
-  4 Poké Balls, 1 Fast Ball, TM51 Roost, TM70 Flash, TM89 U-turn, Miracle Seed;
-  HM01 Cut taught to Bellsprout; ¥10946; 2 badges (Zephyr, Hive); play time 2:49.
-  Location: Route 34 Ilex Forest Gatehouse (saved).
-  Backup: `evidence/saves/heartgold-us-2026-12-16-ilex.dsv` (not in git).
+- **Game:** player BOND (boy), rival SILVER. FERALIGATR Lv39 121/121 (Surf, Bite,
+  Water Gun, Ice Fang); BELLSPROUT Lv8 26/26 (Cut); TOGEPI Lv7 23/23; GEODUDE Lv11 30/30.
+  4 Poké Balls, 1 Fast Ball, 3 Pecha Berry, 3 Oran Berry, Miracle Seed, SquirtBottle,
+  Berry Pots, Apricorn Box, Vs. Recorder; TMs: 01 Focus Punch, 23 Iron Tail, 30 Shadow Ball,
+  45 Attract, 51, 70, 89; HM01 Cut (on Bellsprout), HM02 Fly (not taught), HM03 Surf
+  (on Feraligatr); ¥37169; 6 badges (Zephyr, Hive, Plain, Fog, Storm, Mineral); play time 10:56.
+  Location: Olivine City Pokecenter 1F (saved).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-olivine6-mineral.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge2-state.json` (badge 1: `…-badge1-state.json`).
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
   togepi_egg, route_32, union_cave, azalea_scene, kurt_house, slowpoke_well, proton,
-  azalea_gym, badge_hive, rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl.
-- **Next step:** Route 34 → Goldenrod City; heal; Radio Tower quiz → Radio Card;
-  Goldenrod Gym → Whitney (badge 3). Mareep skip. Gastly is night-only (20:00+).
+  azalea_gym, badge_hive, rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl,
+  route_34, togepi_hatch, radio_card, goldenrod_gym, badge_plain, squirtbottle,
+  sudowoodo, route_37, ecruteak, burned_tower, rival_burned_tower, badge_fog, hm_surf,
+  dance_theater_grunt, route_38, route_39, olivine, cianwood, cianwood_gym, badge_storm,
+  hm_fly, secret_potion, lighthouse_cure, olivine_gym, badge_mineral.
+- **Next step:** Route 39 → Route 38 → Ecruteak → Route 42 → Mahogany Town → Lake of Rage
+  (Red Gyarados) → Rocket hideout → Mahogany Gym (Pryce, badge 7, Glacier).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
   over Scratch; never forget an attack move to learn a new one (only status moves
-  are replaced); Ice Fang vs Bug/Flying foes; keep scripts short; save often.
+  are replaced) — one exception: Scratch → Surf (HM03) at Lv34;
+  Ice Fang vs Bug/Flying foes; keep scripts short; save often.
 - **Open question for user:** none.
 
 ## Files
@@ -60,6 +66,41 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Storm Badge, Mineral Badge, Fly (6/8)
+- Cianwood Gym winch puzzle: sign:0 (winch) at 10,2 on the top platform → "turn it?" YES →
+  waterfall stops → talk to Chuck. Primeape falls to Surf; POLIWRATH has Water Absorb
+  (Surf is useless and heals it): Ice Fang/Bite instead. Two tries were lost by picking
+  Surf (soft reset to the Cianwood Center in-game save, which also restarts the
+  waterfall → turn the winch again). Win: Ice Fang froze Poliwrath → **Storm Badge (5/8)**,
+  TM01 Focus Punch. `bot.py` fix: a move the game calls "useless" is blocked for that
+  battle.
+- Chuck's wife outside the gym → **HM02 Fly**. Pharmacy → **SecretPotion**.
+- Surf back Route 41 → Route 40 → Olivine City. Lighthouse 1F→2F→3F→4F→5F→Light Room:
+  talked to Jasmine (YES) → SecretPotion → Ampharos cured, Jasmine went back to the gym.
+- Olivine Gym: two hint NPCs (gentleman 3,23; man in sunglasses 9,25), girl scene at
+  (6,15) lets you pass, Jasmine: Surf one-shot both Magnemite and Steelix →
+  **Mineral Badge (6/8)**, TM23 Iron Tail. FERALIGATR Lv39. Money ¥37169.
+- Healed + saved at Olivine Center (play time 10:56).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-olivine6-mineral.dsv` (not in git).
+
+### 2026-12-16 — Plain Badge, Fog Badge, Surf, Olivine City (4/8)
+- Goldenrod: Radio Tower quiz → Radio Card; Gym trainers + Whitney beaten with
+  FERALIGATR Lv30 (Water Gun) → **Plain Badge (3/8)**, TM45 Attract. Had to leave and
+  re-enter the gym and talk to Whitney again for the badge.
+- Goldenrod Flower Shop → SquirtBottle; Route 36 Sudowoodo watered (tree gone, Route 37
+  open); Route 37 trainers → Ecruteak City; healed + saved.
+- Burned Tower: Eusine + Morty scene; rival SILVER (2nd battle: Gastly, Bayleef,
+  Magnemite, Zubat) beaten; fell to B1F; stepping on (20,17) started the beasts scene
+  → Raikou, Entei, Suicune fled; Morty went back to the gym.
+- Ecruteak Gym: Mediums Georgina, Grace, Edith, Martha beaten; Leader Morty beaten
+  with Bite (Gengar: Sucker Punch + Sitrus Berry, then 2 Bites) → **Fog Badge (4/8)**,
+  TM30 Shadow Ball. FERALIGATR Lv34.
+- Ecruteak Dance Theater: Rocket Grunt beaten → old man gave **HM03 Surf**; taught Surf
+  to FERALIGATR (forgot Scratch: Scratch 40 BP → Surf 95 BP STAB).
+- Route 38 (no battles needed) + Route 39 → Olivine City; town scene fired (Jasmine is
+  at the Lighthouse). Healed + saved at Olivine Pokecenter (play time 7:04).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-fog.dsv`, `…-olivine.dsv` (not in git).
 
 ### 2026-12-16 — Rival beaten, Ilex Forest, HM01 Cut
 - Rival SILVER (2nd battle): Gastly (Bite), Bayleef (Ice Fang freeze), Zubat → +$1152;

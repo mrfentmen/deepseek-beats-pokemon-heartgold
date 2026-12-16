@@ -5,10 +5,10 @@ the Hall of Fame. When this run started (December 2026), no public AI completion
 of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
 Gold, Emerald, FireRed and a few ROM hacks.
 
-**Status: live run in progress.** Croconaw Lv24 + Bellsprout Lv6 + Geodude Lv9, 2/8
-Johto badges (Zephyr, Hive), at the Route 34 gatehouse after Ilex Forest. See
-[CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md)
-for in-game notes.
+**Status: live run in progress.** Feraligatr Lv39 + Bellsprout Lv8 + Togepi Lv7 +
+Geodude Lv11, 6/8 Johto badges (Zephyr, Hive, Plain, Fog, Storm, Mineral), at Olivine
+City (play time 10:56). See [CHANGELOG.md](CHANGELOG.md) for the latest state and
+[notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 ## How it plays
 
@@ -62,6 +62,6 @@ for in-game notes.
 |---|---|
 | Setup | done |
 | New game + starter (Totodile) | done |
-| Johto badges | 2 / 8 (Zephyr, Hive) |
+| Johto badges | 4 / 8 (Zephyr, Hive, Plain, Fog) |
 | Elite Four + Champion | not started |
 | Hall of Fame | not yet |

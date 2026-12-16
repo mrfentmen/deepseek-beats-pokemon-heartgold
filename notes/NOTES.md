@@ -1,57 +1,84 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 13:20 (play time 2:49)
+Last updated: 2026-12-16 18:05 (play time 10:56)
 
 ## Status
-- Location: Route 34 Ilex Forest Gatehouse (saved).
-- Badges: 2 / 8 (Zephyr, Hive). Money: 10946.
+- Location: Olivine City Pokecenter 1F (saved).
+- Badges: 6 / 8 (Zephyr, Hive, Plain, Fog, Storm, Mineral). Money: 37169.
 - Player: BOND (boy). Rival: SILVER.
-- In-game clock: morning. Gastly only appears at night (20:00–03:59).
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-ilex.dsv`
+  `evidence/saves/heartgold-us-2026-12-16-olivine6-mineral.dsv`
 - State proof (badge 2): `evidence/2026-12-16-badge2-state.json`
   (badge 1: `evidence/2026-12-16-badge1-state.json`)
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- CROCONAW Lv24, 66/66 HP, Water (lead). Evolved from Totodile at Lv18.
-  Moves: Scratch, Bite, Water Gun, Ice Fang.
-  (Learned Ice Fang at Lv21 — Scary Face was replaced by the auto rule.)
-- BELLSPROUT Lv6, 22/22 HP, Grass/Poison. Moves: Vine Whip, Cut (HM01).
-  Cut picked up for field use: Bellsprout had a free move slot.
-- GEODUDE Lv9, 26/26 HP, Rock/Ground. Moves: Tackle, Defense Curl, Mud Sport,
+- FERALIGATR Lv39, 121/121 HP, Water (lead). Evolved from Croconaw at Lv30.
+  Moves: Surf, Bite, Water Gun, Ice Fang. (Surf (HM03) replaced Scratch at Lv34.)
+  Items: none held. Miracle Seed is in the bag.
+- BELLSPROUT Lv8, 26/26 HP, Grass/Poison. Moves: Vine Whip, Cut (HM01), Growth.
+  Cut picked up for field use.
+- TOGEPI Lv7, 23/23 HP. Moves: Growl, Charm, Extrasensory, Metronome.
+- GEODUDE Lv11, 30/30 HP, Rock/Ground. Moves: Tackle, Rock Throw, Mud Sport,
   Rock Polish. Caught in Union Cave 1F.
-  Training: only vs Rattata/Zubat. Never vs Bellsprout (4x grass) or
-  Geodude/Sandshrew (Defense Curl stall) — Croconaw handles those.
-- Egg (Togepi Egg from Elm's aide) — hatches by walking.
-- Boxed in PC (Violet Center): 1 extra Bellsprout Lv3 (redundant).
+- Boxed in PC: 1 extra Bellsprout Lv3.
 
-## Bag
-- Antidote x1
+## Bag (useful)
 - Poké Ball x4, Fast Ball x1
+- Pecha Berry x3, Oran Berry x3
 - Miracle Seed x1 (Grass power +20%)
-- TM51 Roost, TM70 Flash, TM89 U-turn
+- SquirtBottle, Berry Pots, Apricorn Box, Vs. Recorder
+- TMs: 01 Focus Punch, 23 Iron Tail, 30 Shadow Ball, 45 Attract, 51, 70, 89;
+  HM01 Cut (on Bellsprout), HM02 Fly (not taught yet), HM03 Surf (on Feraligatr)
 
 ## Key items / unlocks
 - Bag, Trainer Card, save (Mom saves some prize money).
-- Pokégear (Elm, Oak, Joey, Kurt), Map Card, Apricorn Box, Vs. Recorder.
-- Pokédex. Zephyr Badge, Hive Badge (2/8).
+- Pokégear (Elm, Oak, Joey, Kurt, Baoba...), Map Card, Radio Card, Apricorn Box,
+  Vs. Recorder, SquirtBottle, Berry Pots.
+- Pokédex. Zephyr Badge, Hive Badge, Plain Badge, Fog Badge, Storm Badge,
+  Mineral Badge (6/8).
 
-## Story steps done (walkthrough chapters 1–2)
+## Story steps done (walkthrough chapters 1–6)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
 leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
 return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32,
 union_cave, azalea_scene, kurt_house, slowpoke_well, proton, azalea_gym, badge_hive,
-rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl.
+rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl, route_34, togepi_hatch,
+radio_card, goldenrod_gym, badge_plain, squirtbottle, sudowoodo, route_37, ecruteak,
+burned_tower, rival_burned_tower, badge_fog, hm_surf, dance_theater_grunt, route_38,
+route_39, olivine, cianwood, cianwood_gym, badge_storm, hm_fly, secret_potion,
+lighthouse_cure, olivine_gym, badge_mineral.
 
 ## Next steps (walkthrough order)
-1. Route 34 → Goldenrod City; heal at the Center; save.
-2. Radio Tower quiz → Radio Card; Goldenrod Gym → Whitney (badge 3).
-3. Later: Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
+1. Route 39 → Route 38 → Ecruteak City → Route 42 → Mahogany Town.
+2. Lake of Rage (east of Mahogany): Red Gyarados event → Lance → Rocket hideout
+   (Mahogany) → Mahogany Gym → Pryce (Glacier Badge, 7/8).
+3. Ice Path → Blackthorn City → Dragon's Den → Blackthorn Gym → Clair
+   (Rising Badge, 8/8).
 
-## Farm spots
-- Union Cave 1F (warp:2 at 462,430 area, near Route 32).
-- Route 32 Center warp:3 at 468,418 (heal + save).
+## Useful map notes
+- Ecruteak: Pokecenter warp:5 (397,183), Gym warp:7 (376,183), Dance Theater warp:4
+  (397,173), Burned Tower warp:0 (376,149), west gate warp:8 (358,166) → Route 38.
+- Route 38 exit:west → Route 39 (287,171..); Route 39 exit:south → Olivine City
+  (278,224). Route 39 Moomoo Farm gates: blocked_by_scene trigger:0.
+- Olivine: Pokecenter warp:1 (272,257), Gym warp:0 (269,238), Lighthouse warp:3
+  (301,263), Port warp:8 (279,276), Mart warp:2 (285,257), Cafe warp:5 (265,257).
+  City scene trigger: tile (272,243). Route 40 exit:west → Route 41 (224..253,319).
+- Olivine Gym: warp:0 inside at (6,27) → city (269,238). Hint NPCs: gentleman (3,23),
+  man in sunglasses (9,25). Girl scene trigger at (6,15) → then Jasmine at (6,5).
+  (Talking to the gentleman opens the way; the girl's scene clears the blocker.)
+- Olivine Lighthouse: 1F warp:1 (8,4) = lift; lift warp:0 (3,6) rides 1F ⇄ Light Room
+  (Light Room is sealed from the lift side when Jasmine is up there). Stairs route:
+  1F warp:2 (2,3) → 2F (5,3); 2F warp:1/2 (13,5/13,6) → 3F (13,7); 3F warp:3/4
+  (6,6/6,7) → 4F (6,7); 4F warp:2 (3,5) → 5F (4,5); 5F warp:1/2 (10,9/10,10) →
+  Light Room (9,10). Back down: Light Room warp:0 → 5F; 5F warp:0 → 4F; 4F warp:1 →
+  3F; 3F warp:0 → 2F; 2F warp:0 → 1F; 1F warp:0 → city (301,263).
+- Cianwood: Pokecenter warp:1 (187,369), Gym warp:0 (172,357), Pharmacy warp:2
+  (179,370), exit:east → Route 41 (191,370). Gym winch: sign:0 at (10,2) on the top
+  platform (stand at 10,3, answer YES); waterfall flows again after each re-entry.
+  Chuck at (13,10). Chuck's wife outside at (173,360) → HM02 Fly.
+- Route 41: exit:north → Route 40 (224..253,320). Route 40: exit:east → Olivine City
+  (255,258..283), exit:south → Route 41, gatehouse warps:0/1 (237/238,266).
 
 ## Rules from user
 - No Potions bought. Heal at Pokémon Centers.
@@ -62,12 +89,15 @@ rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl.
 - Ice Fang on Bug/Flying foes (Ledyba, Scyther).
 - When learning moves: forget a status move only. If all 4 moves are attacks, keep
   the old moves (never trade an attack like Ice Fang for a new move).
+  One deliberate exception: Scratch → Surf (HM03).
 - Save often. Keep commands/scripts to about 1 minute.
 
 ## Game settings
-- text_speed fast, battle_scene off (faster battles), battle_style shift.
+- text_speed fast, battle_scene off (faster battles), battle_style set.
 - Harness fast-forward is an app-window key/button, not an MCP action: Bond cannot
   toggle it; the user can turn it on in the app window.
+- Soft reset = back to the last in-game save (used twice vs Chuck; the save was
+  made in the Cianwood Center before the gym).
 
 ## Useful commands (from `pokemon-heartgold/`)
 - State: `python3 -c 'import sys; sys.path.insert(0,"tools"); import playlib as p; print(p.state())'`

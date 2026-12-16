@@ -134,13 +134,14 @@ def battle_info(st):
     return me, foes
 
 
-def pick_attack(me, foes):
+def pick_attack(me, foes, blocked=None):
     """Best (move, score, foe) across all living foes (2-vs-2 battles need a target foe)."""
+    blocked = set(blocked or [])
     best = (None, -1, foes[0])
     for f in foes:
         if p.hp(f)[0] <= 0:
             continue
-        mv, sc = choose_move(me, f)
+        mv, sc = choose_move(me, f, moves=[m for m in parse_moves(me) if m["id"] not in blocked])
         if mv and sc > best[1]:
             best = (mv, sc, f)
     return best
@@ -152,6 +153,7 @@ def battle_loop(max_turns=40, verbose=True, use_potion_at=0.22, allow_catch=None
     run_when: callable(me, foe) -> True to flee.
     """
     turns = 0
+    blocked = []  # moves the game refused this battle (e.g. Disabled)
     while turns < max_turns:
         st = p.state()
         sc = st.get("screen") or {}
@@ -213,7 +215,7 @@ def battle_loop(max_turns=40, verbose=True, use_potion_at=0.22, allow_catch=None
             turns += 1
             continue
 
-        mv, score, tgt = pick_attack(me, foes)
+        mv, score, tgt = pick_attack(me, foes, blocked=blocked)
         if not mv:
             r = p.act({"type": "run"}, "No moves left: try to run.")
             turns += 1
@@ -228,7 +230,15 @@ def battle_loop(max_turns=40, verbose=True, use_potion_at=0.22, allow_catch=None
                 print("      ", msg[:110])
             if not r.get("ok"):
                 print("      ERR:", json.dumps(r.get("error"), ensure_ascii=False)[:250])
+        if any("useless" in str(m) for m in msgs):
+            blocked.append(mv["id"])  # e.g. Water Absorb made Surf useless: never pick it again this battle
+            if verbose:
+                print("      ", mv["name"], "is useless here; blocked for this battle")
         if not r.get("ok"):
+            err = r.get("error")
+            if isinstance(err, dict) and err.get("code") == "NOT_AVAILABLE":
+                blocked.append(mv["id"])
+                continue
             return p.state()
         turns += 1
     return p.state()
@@ -267,9 +277,16 @@ def settle(max_steps=80, yes=True, verbose=True, use_potion_at=0.22):
             continue
         if kind == "yes_no":
             q = str(sc.get("question", "")).replace("\n", " ")
+            ids = [e.get("id") for e in (sc.get("entries") or [])]
             if verbose: print("    YES/NO:", q[:110])
-            if sc.get("learning") or "forget" in q.lower():
+            if "option:give_up" in ids and sc.get("learning"):
+                r = p.act({"type": "choose", "entry": "option:give_up"}, "Don't learn the new move.")
+            elif "option:yes" not in ids and "option:no" not in ids:
+                r = p.act({"type": "choose", "entry": ids[0]}, "Answer.")
+            elif sc.get("learning") or "forget" in q.lower():
                 r = p.act({"type": "choose", "entry": "option:forget"}, "Forget a move to learn the new one.")
+            elif "nickname" in q.lower():
+                r = p.act({"type": "choose", "entry": "option:no"}, "No nickname.")
             else:
                 r = p.act({"type": "choose", "entry": "option:yes" if yes else "option:no"}, "Answer.")
             msgs = r.get("messages_since_last_call") or []
@@ -285,6 +302,13 @@ def settle(max_steps=80, yes=True, verbose=True, use_potion_at=0.22):
             pick = next((e for e in entries if _move_is_status(e.get("label", ""))), None)
             if pick:
                 r = p.act({"type": "learn_move", "forget": pick["id"]}, f"Forget {pick.get('label')}.")
+            elif kind == "move_select:forget_summary":
+                new = next((e for e in (sc.get("entries") or [])
+                            if "(new" in str(e.get("label", ""))), None)
+                if new:
+                    r = p.act({"type": "choose", "entry": new["id"]}, "Don't learn the new move.")
+                else:
+                    r = p.act({"type": "learn_move"}, "Keep the old moves.")
             else:
                 r = p.act({"type": "learn_move"}, "Keep the old moves.")
             msgs = r.get("messages_since_last_call") or []
@@ -296,8 +320,18 @@ def settle(max_steps=80, yes=True, verbose=True, use_potion_at=0.22):
             if not r.get("ok"):
                 return p.state(), kind
             st = p.state(); continue
+        if kind == "keyboard":
+            r = p.act({"type": "choose", "entry": "option:ok"}, "Accept the default name.")
+            st = p.state(); continue
         if kind.startswith("press_to_continue"):
             st = handle_press_continue(st, verbose=verbose); continue
+        if kind.startswith("party:"):
+            entries = [e for e in (sc.get("entries") or [])
+                       if e.get("selectable", True) and str(e.get("id", "")).startswith("mon:")]
+            if entries:
+                r = p.act({"type": "choose", "entry": entries[0]["id"]}, "Send the next Pokemon.")
+                st = p.state(); continue
+            return st, kind
         if kind == "menu:battle_switch_or_keep":
             r = p.act({"type": "keep_battling"}, "Keep the current Pokemon in.")
             st = p.state()
