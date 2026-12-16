@@ -1,26 +1,28 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 04:25 (play time 1:19)
+Last updated: 2026-12-16 10:00
 
 ## Status
-- Location: Violet City Pokémon Center (healed).
-- Badges: 1 / 8 (Zephyr Badge). Money: 5366. Play time: 1:19.
+- Location: Route 32 Pokémon Center (healed, saved).
+- Badges: 1 / 8 (Zephyr Badge). Money: 5870.
 - Player: BOND (boy). Rival: SILVER.
-- In-game clock: ~04:03 (morning). Gastly only appears at night (20:00–03:59).
+- In-game clock: morning. Gastly only appears at night (20:00–03:59).
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-badge1.dsv`
-- State proof: `evidence/2026-12-16-badge1-state.json`
+  `evidence/saves/heartgold-us-2026-12-16-route32.dsv`
+- State proof (badge 1): `evidence/2026-12-16-badge1-state.json`
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- TOTODILE Lv16, 42/42 HP, Water. EXP 2978, 142 to next level.
-  Moves: Scratch (35/35), Bite (25/25), Water Gun (25/25), Scary Face (10/10).
+- TOTODILE Lv17, 45/45 HP, Water (lead).
+  Moves: Scratch (35/35), Bite (25/25), Water Gun (22/25), Scary Face (10/10).
 - BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (15/15).
+- Egg (Togepi Egg from Elm's aide) — hatches by walking.
 - Boxed in PC (Violet Center): 1 extra Bellsprout Lv3 (redundant).
 
 ## Bag
 - Antidote x1
 - Poké Ball x8
+- Miracle Seed x1 (Grass power +20%)
 - TM51 Roost, TM70 Flash
 
 ## Key items / unlocks
@@ -31,14 +33,15 @@ Last updated: 2026-12-16 04:25 (play time 1:19)
 ## Story steps done (walkthrough chapters 1–2)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
 leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
-return_egg, catching_tutorial, sprout_tower, badge_zephyr.
+return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32.
 
 ## Next steps (walkthrough order)
-1. Get Togepi Egg from Elm's aide in the Violet Mart (need a free party slot).
-2. Route 32 opens (aide checks Zephyr Badge + egg). Catch Mareep (Electric).
-3. Beat Route 32 trainers for money; Union Cave → Route 33 → Azalea Town.
-4. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
-5. Later: catch Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
+1. Beat remaining Route 32 trainers: Fisherman Ralph (468,387), Camper Roland
+   (452,385), Youngster Gordon (460,403), Bird Keeper Peter (468,433).
+2. Union Cave → Route 33 → Azalea Town; heal at Azalea Center.
+3. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
+4. Later: Mareep was skipped (Scratch too strong, Vine Whip too weak). Gastly at
+   night in Sprout Tower (Water Gun to red, then Poké Ball).
 
 ## Rules from user
 - No Potions bought. Heal at Pokémon Centers.

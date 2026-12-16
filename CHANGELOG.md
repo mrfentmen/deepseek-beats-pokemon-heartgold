@@ -17,20 +17,21 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. TOTODILE Lv16 42/42 (Scratch, Bite,
-  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip). 1 Antidote, 8 Poké Balls,
-  TM51 Roost, TM70 Flash; ¥5366; 1 badge (Zephyr); play time 1:19.
-  Location: Violet City Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-badge1.dsv` (not in git).
+- **Game:** player BOND (boy), rival SILVER. TOTODILE Lv17 45/45 (Scratch, Bite,
+  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); Togepi Egg. 1 Antidote,
+  8 Poké Balls, TM51 Roost, TM70 Flash, Miracle Seed; ¥5870; 1 badge (Zephyr).
+  Location: Route 32 Pokémon Center (healed). In-game saved.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-route32.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge1-state.json`.
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
-  rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr.
-- **Next step:** get the Togepi Egg from Elm's aide in the Violet Poké Mart, then go
-  south on Route 32 (the aide checks Zephyr Badge + egg). Catch Mareep (Electric),
-  beat the Route 32 trainers for money, then Union Cave → Azalea Town → Bugsy (2).
-  Gastly is night-only in Sprout Tower; in-game clock is morning (04:03 → next night 20:00).
+  rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
+  togepi_egg, route_32.
+- **Next step:** beat the rest of the Route 32 trainers (Ralph, Roland, Gordon, Peter),
+  then Union Cave → Route 33 → Azalea Town → Bugsy (badge 2). Mareep catch is skipped
+  for now (user choice): Totodile's Scratch is too strong for the Lv6 Mareep.
+  Gastly is night-only in Sprout Tower; in-game clock is morning (next night 20:00).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; prefer typed
   attacks (Water Gun, Bite) over Scratch; keep scripts short; save often.
@@ -56,6 +57,17 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Route 32: Togepi Egg, Miracle Seed, 4 trainers beaten, healed at Route 32 Center
+- Got the Togepi Egg from Elm's aide in the Violet Mart (party: Totodile, Bellsprout, Egg).
+- Route 32 opened. Middle-aged man gave Miracle Seed.
+- Beat Youngster Albert ($72, Totodile → Lv17), Picnicker Liz ($128, got her phone
+  number), Fisherman Henry ($256), Fisherman Justin ($120). Money ¥5870.
+- Mareep hunt: Totodile's Scratch KO'd a Lv6 Mareep (too strong). Tried weakening with
+  Bellsprout's Vine Whip — only 1–3 damage, and Static paralyzed it. Ran (4th try).
+  User: skip Mareep for now, beat trainers and heal first.
+- Healed + saved at Route 32 Pokécenter. Backup:
+  `evidence/saves/heartgold-us-2026-12-16-route32.dsv` (not in git).
 
 ### 2026-12-16 — Sprout Tower cleared, Zephyr Badge (1/8)
 - Beat the last sages (Neal $288, Troy $288, Jin $288) and Elder Li ($1200, TM70
