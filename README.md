@@ -5,9 +5,9 @@ the Hall of Fame. When this run started (December 2026), no public AI completion
 of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
 Gold, Emerald, FireRed and a few ROM hacks.
 
-**Status: live run in progress.** New game started, Totodile Lv6, 0/8 Johto badges,
-currently in Cherrygrove City. See [CHANGELOG.md](CHANGELOG.md) for the latest
-state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
+**Status: live run in progress.** Totodile Lv13 + Bellsprout Lv3, 0/8 Johto badges,
+currently in Violet City (Sprout Tower / Falkner next). See [CHANGELOG.md](CHANGELOG.md)
+for the latest state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 ## How it plays
 

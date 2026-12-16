@@ -6,7 +6,7 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16 02:19)
+## Current status (updated 2026-12-16 08:05)
 
 - **Phase:** 4 of 6 — playing. Walkthrough chapter 1 of 12 (no badge yet).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
@@ -17,14 +17,21 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** new game, player BOND (boy). TOTODILE Lv6, 22/22 HP, moves Scratch /
-  Leer / Water Gun; 4 Potions; ¥3000; play time 0:09; 0 badges.
-  Location: Cherrygrove City north exit (550,385), Route 30 entrance. In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-cherrygrove.dsv` (not in git).
+- **Game:** player BOND (boy), rival named SILVER. TOTODILE Lv13 36/36 (Scratch,
+  Bite, Water Gun, Rage); BELLSPROUT Lv3 16/16 (Vine Whip). 1 Potion, 1 Antidote,
+  8 Poké Balls; ¥2572; 0 badges.
+  Location: Violet City Pokémon Center (healed). In-game saved.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-violet.dsv` (not in git).
+  Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
-  leave_lab, pokegear, leave_new_bark, guide_gent, map_card.
-- **Next step:** go north on Route 30 to Mr. Pokémon's house, get the Mystery Egg.
-  Then back through Cherrygrove (rival battle) and deliver the egg to Elm.
+  leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
+  rival_cherrygrove, return_egg, catching_tutorial.
+- **Next step:** Sprout Tower — Sages Neal and Troy on 3F, then Elder Li. Then
+  Violet Gym vs Falkner (badge 1). Route 32 is blocked until we have the Zephyr
+  Badge + Togepi Egg (from Elm's aide in the Violet Mart).
+- **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
+  only near death; Poké Balls only when the wild is in the red zone; prefer typed
+  attacks (Water Gun, Bite) over Scratch; keep scripts short.
 - **Open question for user:** none.
 
 ## Files
@@ -46,6 +53,20 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Route 30–32, Sprout Tower part 1, Bite learned; saved in Violet City
+- Route 29/30: beat all Route 30 trainers (Youngster Joey $64, Youngster Mikey $48,
+  Bug Catcher Don $48). Totodile grew to Lv10, Lv11.
+- Route 31: caught 2 Bellsprout (both weakened to red HP first; 2 Poké Balls used).
+  Boxed the extra Bellsprout (redundant); team = TOTODILE + BELLSPROUT.
+- Violet City: Lyra gave Vs. Recorder at the gate; healed; bought 5 Poké Balls in
+  the Mart (¥200 each). No Potions bought (user rule).
+- Route 32: Elm's aide blocks the road until Zephyr Badge + Togepi Egg. Turned back.
+- Sprout Tower: beat Sages Nico, Chow, Edmond, Jin ($144 + $144 + $144 + $288).
+  Totodile Lv12 → Lv13, learned Bite (forgot Leer).
+- Saved in Violet City Center, healed to full. Proof: new screenshot + save backup.
+- New helpers in `tools/bot.py`; fixed switch/keep prompt and move-learning in settle.
+- Next: Sages Neal and Troy, Elder Li, then Falkner.
 
 ### 2026-12-16 — Started the run: Totodile, Cherrygrove City, Map Card; pushed
 - Named BOND (boy), passed intro; Mom gave Bag, Trainer Card, save; left house.

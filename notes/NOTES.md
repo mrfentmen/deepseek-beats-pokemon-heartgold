@@ -1,40 +1,52 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 02:19 (game time 0:09)
+Last updated: 2026-12-16 08:05
 
 ## Status
-- Location: Cherrygrove City, north edge (550,385), at the Route 30 entrance.
-- Badges: 0 / 8 (Johto). Money: 3000. Play time: 0:09.
-- Player: BOND (boy). Rival: red-haired boy.
+- Location: Violet City Pokémon Center, healed.
+- Badges: 0 / 8 (Johto). Money: 2572. Play time: ~0:2x.
+- Player: BOND (boy). Rival: SILVER.
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-cherrygrove.dsv`
-  sha256 `3c252aab8128ad9768d121fbbff7247d0a42d53d8e5e4e21ac303f67c6000224`
-- Screenshot: `evidence/screenshots/2026-12-16-cherrygrove-map-card.png`
+  `evidence/saves/heartgold-us-2026-12-16-violet.dsv`
+- Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- TOTODILE Lv6, 22/22 HP, Water. EXP 183, 53 to next level.
-  Moves: Scratch (30/35), Leer (30/30), Water Gun (25/25).
-  Stats Lv6: HP 22, Atk 13, Def 11, SpA 11, SpD 12, Spe 11.
+- TOTODILE Lv13, 36/36 HP, Water.
+  Moves: Scratch (35/35), Bite (25/25), Water Gun (20/25), Rage (20/20).
+- BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (9/15).
+- Boxed in PC (Violet Center): 1 extra Bellsprout Lv3 (redundant).
 
 ## Bag
-- Potion x4 (5 from the lab aide, 1 used)
+- Potion x1, Antidote x1
+- Poké Ball x8
 
 ## Key items / unlocks
-- Bag, Trainer Card, save (Mom).
-- Pokégear + Professor Elm's number (registered at the town exit).
-- Map Card (Guide Gent tour in Cherrygrove City).
+- Bag, Trainer Card, save (Mom saves some prize money).
+- Pokégear (Elm, Oak, Youngster Joey), Map Card, Apricorn Box, Vs. Recorder.
+- Pokédex.
 
 ## Story steps done (walkthrough chapter 1 of 12)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
-leave_new_bark, guide_gent, map_card.
+leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
+return_egg, catching_tutorial.
+
+## Sprout Tower progress
+- Beaten: Sage Nico (2F), Sage Edmond (2F), Sage Chow, Sage Jin (3F).
+- Left: Sage Neal, Sage Troy (3F), Elder Li (top).
 
 ## Next steps (walkthrough order)
-1. North on Route 30 to Mr. Pokémon's house → get the Mystery Egg (`mr_pokemon`).
-2. Back south through Cherrygrove City → rival battle (`rival_cherrygrove`).
-3. New Bark Town: deliver the egg to Elm (`return_egg`).
-4. Route 29 again: catching tutorial (`catching_tutorial`).
-5. Routes 30/31 north, Violet City, Sprout Tower (`sprout_tower`).
-6. Violet Gym: Falkner (`badge_zephyr`) = badge 1.
+1. Sprout Tower: beat Sages Neal + Troy, then Elder Li (`sprout_tower`).
+2. Heal at Violet Center; beat Falkner at Violet Gym (`badge_zephyr`) = badge 1.
+3. Get Togepi Egg from Elm's aide in Violet Mart.
+4. Route 32 opens (aide checks badge + egg) → catch Mareep (Electric).
+5. Union Cave → Azalea Town → Slowpoke Well → Bugsy (`badge_hive`).
+
+## Rules from user
+- No Potions bought. Heal at Pokémon Centers.
+- Potion in battle only near death (~22% or less); otherwise Potions only between fights.
+- Poké Balls only when the wild Pokémon is in the red zone (<=22% HP).
+- Prefer typed attacks (Water Gun, Bite) over Scratch.
+- Save often. Keep commands/scripts to about 1 minute.
 
 ## Game settings
 - text_speed fast, battle_scene on, battle_style shift.
