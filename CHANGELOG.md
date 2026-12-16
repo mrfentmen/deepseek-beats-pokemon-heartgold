@@ -6,20 +6,25 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16)
+## Current status (updated 2026-12-16 02:19)
 
-- **Phase:** 3 of 6 — app running, new game in progress.
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 1 of 12 (no badge yet).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
   Not in git.
 - **Tools:** Java 21 in `tools/java/`; app `tools/app/ai-plays-online-1.0.1-universal.jar`;
-  MCP client `tools/mcp_client.py`. App runs in background (`pgrep -fl ai-plays-online`),
-  MCP on `http://127.0.0.1:3333/mcp`. App log: `evidence/app-2026-12-16.log`.
-- **Game:** new game started. Title + Professor Oak intro passed; boy chosen.
-  0 badges. No save file yet.
-- **Next step:** finish name entry, pick Totodile, save the game, then play toward
-  Violet City (badge 1).
+  helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
+  (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
+  App log: `evidence/app-2026-12-16.log`.
+- **Game:** new game, player BOND (boy). TOTODILE Lv6, 22/22 HP, moves Scratch /
+  Leer / Water Gun; 4 Potions; ¥3000; play time 0:09; 0 badges.
+  Location: Cherrygrove City north exit (550,385), Route 30 entrance. In-game saved.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-cherrygrove.dsv` (not in git).
+- **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
+  leave_lab, pokegear, leave_new_bark, guide_gent, map_card.
+- **Next step:** go north on Route 30 to Mr. Pokémon's house, get the Mystery Egg.
+  Then back through Cherrygrove (rival battle) and deliver the egg to Elm.
 - **Open question for user:** none.
 
 ## Files
@@ -33,12 +38,28 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 | `notes/NOTES.md` | In-game notes: team, places, badges, next goal |
 | `evidence/` | Proof: logs, screenshots, save backups, result |
 | `run.sh` | Starts the app: `./run.sh rom/heartgold-us.nds` |
+| `tools/mcp_client.py` | Tiny MCP client (Python stdlib) |
+| `tools/playlib.py` | Play helpers: state, act, screenshot |
 | `rom/heartgold-us.nds` | User's HeartGold USA dump |
 | `tools/` | Local Java 21 + app jar |
 
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Started the run: Totodile, Cherrygrove City, Map Card; pushed
+- Named BOND (boy), passed intro; Mom gave Bag, Trainer Card, save; left house.
+- Elm's lab: picked TOTODILE (Lv5) from the machine, kept the name TOTODILE;
+  lab aide gave 5 Potions. Left lab (Lyra talk).
+- Pokégear working; Elm registered his number at the town exit. Left New Bark Town.
+- Route 29: two wild Rattata battles, won both. Totodile grew to Lv6 and learned
+  Water Gun. Used 1 Potion (4 left).
+- Cherrygrove City: Guide Gent tour, got Map Card. Saved. Screenshot and save
+  backup in `evidence/`. Play time 0:09. 0 badges.
+- Added `tools/playlib.py` (state/act/screenshot helpers). Pushed docs + progress
+  to https://github.com/mrfentmen/deepseek-beats-pokemon-heartgold .
+- Note: when the human presses keys in the app window, `act` returns HUMAN_DRIVING;
+  the agent waits until the human stops.
 
 ### 2026-12-16 — First launch, MCP connected, new game started; public repo created
 - Launched `./run.sh rom/heartgold-us.nds` (background). App downloaded the DeSmuME

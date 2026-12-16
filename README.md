@@ -5,7 +5,8 @@ the Hall of Fame. When this run started (December 2026), no public AI completion
 of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
 Gold, Emerald, FireRed and a few ROM hacks.
 
-**Status: live run in progress.** See [CHANGELOG.md](CHANGELOG.md) for the latest
+**Status: live run in progress.** New game started, Totodile Lv6, 0/8 Johto badges,
+currently in Cherrygrove City. See [CHANGELOG.md](CHANGELOG.md) for the latest
 state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 ## How it plays
@@ -59,7 +60,7 @@ state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 | Milestone | Status |
 |---|---|
 | Setup | done |
-| New game + starter | in progress |
+| New game + starter (Totodile) | done |
 | Johto badges | 0 / 8 |
 | Elite Four + Champion | not started |
 | Hall of Fame | not yet |
