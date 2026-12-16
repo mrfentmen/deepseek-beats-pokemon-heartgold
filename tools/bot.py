@@ -125,9 +125,25 @@ def _potions_left(st):
 def battle_info(st):
     b = st.get("battle") or {}
     battlers = b.get("battlers") or []
-    me = next((x for x in battlers if str(x.get("position", "")).startswith("ally")), None)
+    # In 2-vs-2 battles the screen says which ally must choose a move ('choosing': 'ally_right').
+    choosing = (st.get("screen") or {}).get("choosing")
+    me = next((x for x in battlers if choosing and x.get("position") == choosing), None)
+    if me is None:
+        me = next((x for x in battlers if str(x.get("position", "")).startswith("ally")), None)
     foes = [x for x in battlers if str(x.get("position", "")).startswith("foe")]
     return me, foes
+
+
+def pick_attack(me, foes):
+    """Best (move, score, foe) across all living foes (2-vs-2 battles need a target foe)."""
+    best = (None, -1, foes[0])
+    for f in foes:
+        if p.hp(f)[0] <= 0:
+            continue
+        mv, sc = choose_move(me, f)
+        if mv and sc > best[1]:
+            best = (mv, sc, f)
+    return best
 
 
 def battle_loop(max_turns=40, verbose=True, use_potion_at=0.22, allow_catch=None, run_when=None):
@@ -197,18 +213,23 @@ def battle_loop(max_turns=40, verbose=True, use_potion_at=0.22, allow_catch=None
             turns += 1
             continue
 
-        mv, score = choose_move(me, foe)
+        mv, score, tgt = pick_attack(me, foes)
         if not mv:
             r = p.act({"type": "run"}, "No moves left: try to run.")
             turns += 1
             continue
-        r = p.act({"type": "attack", "move": mv["id"]}, f"Use {mv['name']} on {foe.get('name')}.")
+        act = {"type": "attack", "move": mv["id"]}
+        if len(foes) > 1:
+            act["target"] = tgt.get("position")
+        r = p.act(act, f"Use {mv['name']} on {tgt.get('name')}.")
         msgs = r.get("messages_since_last_call") or []
         if verbose:
             for msg in msgs[-6:]:
                 print("      ", msg[:110])
             if not r.get("ok"):
                 print("      ERR:", json.dumps(r.get("error"), ensure_ascii=False)[:250])
+        if not r.get("ok"):
+            return p.state()
         turns += 1
     return p.state()
 
