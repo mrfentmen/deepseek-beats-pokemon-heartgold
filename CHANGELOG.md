@@ -6,9 +6,9 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16 12:05)
+## Current status (updated 2026-12-16 13:20)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 3 of 12 (badge 2 done, 2/8).
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 3 of 12 (badge 2 done, 2/8; Ilex Forest done).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
@@ -17,27 +17,27 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv23 64/64 (Scratch, Bite,
-  Water Gun, Ice Fang); BELLSPROUT Lv6 22/22 (Vine Whip); GEODUDE Lv9 26/26
+- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv24 66/66 (Scratch, Bite,
+  Water Gun, Ice Fang); BELLSPROUT Lv6 22/22 (Vine Whip, Cut); GEODUDE Lv9 26/26
   (Tackle, Defense Curl, Mud Sport, Rock Polish); Togepi Egg. 1 Antidote,
   4 Poké Balls, 1 Fast Ball, TM51 Roost, TM70 Flash, TM89 U-turn, Miracle Seed;
-  ¥10082; 2 badges (Zephyr, Hive); play time 2:40.
-  Location: Azalea Town Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-badge2.dsv` (not in git).
+  HM01 Cut taught to Bellsprout; ¥10946; 2 badges (Zephyr, Hive); play time 2:49.
+  Location: Route 34 Ilex Forest Gatehouse (saved).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-ilex.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge2-state.json` (badge 1: `…-badge1-state.json`).
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
   togepi_egg, route_32, union_cave, azalea_scene, kurt_house, slowpoke_well, proton,
-  azalea_gym, badge_hive.
-- **Next step:** Ilex Forest: Farfetch'd puzzle → HM01 Cut; rival battle at the exit;
-  Route 34 → Goldenrod → Radio Card → Whitney (badge 3). Mareep skip. Gastly is
-  night-only (20:00+).
+  azalea_gym, badge_hive, rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl.
+- **Next step:** Route 34 → Goldenrod City; heal; Radio Tower quiz → Radio Card;
+  Goldenrod Gym → Whitney (badge 3). Mareep skip. Gastly is night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
-  over Scratch; keep scripts short; save often.
+  over Scratch; never forget an attack move to learn a new one (only status moves
+  are replaced); Ice Fang vs Bug/Flying foes; keep scripts short; save often.
 - **Open question for user:** none.
 
 ## Files
@@ -60,6 +60,17 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Rival beaten, Ilex Forest, HM01 Cut
+- Rival SILVER (2nd battle): Gastly (Bite), Bayleef (Ice Fang freeze), Zubat → +$1152;
+  Croconaw → Lv24. Bot rule fixed: a 4-attack set keeps its moves (no attack is
+  forgotten for a new move). Earlier the auto-rule dropped Ice Fang for Flail → soft
+  reset to the Azalea Center save (in-game) and redid the battle the right way.
+- Ilex Forest: Farfetch'd herding solved (step on a twig → it faces the noise → talk
+  from the tile behind it). HM01 Cut from the charcoal boy → taught to BELLSPROUT
+  (free slot); cut the small tree. Kimono Girl walked out of the forest.
+- Harness app restarted to test fast-forward; game continued from the save.
+  Save backups: `…-cut.dsv`, `…-ilex.dsv` (not in git).
 
 ### 2026-12-16 — Hive Badge: Bugsy beaten (2/8); double-battle loop fixed
 - Azalea Gym: Bug Catcher Benny, Al, Josh and Twins Amy & Mimi beaten. Twins are a

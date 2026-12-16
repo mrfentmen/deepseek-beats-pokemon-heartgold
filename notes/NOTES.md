@@ -1,23 +1,24 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 12:05 (play time 2:40)
+Last updated: 2026-12-16 13:20 (play time 2:49)
 
 ## Status
-- Location: Azalea Town Pokémon Center (healed, saved).
-- Badges: 2 / 8 (Zephyr, Hive). Money: 10082.
+- Location: Route 34 Ilex Forest Gatehouse (saved).
+- Badges: 2 / 8 (Zephyr, Hive). Money: 10946.
 - Player: BOND (boy). Rival: SILVER.
 - In-game clock: morning. Gastly only appears at night (20:00–03:59).
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-badge2.dsv`
+  `evidence/saves/heartgold-us-2026-12-16-ilex.dsv`
 - State proof (badge 2): `evidence/2026-12-16-badge2-state.json`
   (badge 1: `evidence/2026-12-16-badge1-state.json`)
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- CROCONAW Lv23, 64/64 HP, Water (lead). Evolved from Totodile at Lv18.
+- CROCONAW Lv24, 66/66 HP, Water (lead). Evolved from Totodile at Lv18.
   Moves: Scratch, Bite, Water Gun, Ice Fang.
   (Learned Ice Fang at Lv21 — Scary Face was replaced by the auto rule.)
-- BELLSPROUT Lv6, 22/22 HP, Grass/Poison. Moves: Vine Whip.
+- BELLSPROUT Lv6, 22/22 HP, Grass/Poison. Moves: Vine Whip, Cut (HM01).
+  Cut picked up for field use: Bellsprout had a free move slot.
 - GEODUDE Lv9, 26/26 HP, Rock/Ground. Moves: Tackle, Defense Curl, Mud Sport,
   Rock Polish. Caught in Union Cave 1F.
   Training: only vs Rattata/Zubat. Never vs Bellsprout (4x grass) or
@@ -40,13 +41,13 @@ Last updated: 2026-12-16 12:05 (play time 2:40)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
 leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
 return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32,
-union_cave, azalea_scene, kurt_house, slowpoke_well, proton, azalea_gym, badge_hive.
+union_cave, azalea_scene, kurt_house, slowpoke_well, proton, azalea_gym, badge_hive,
+rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl.
 
 ## Next steps (walkthrough order)
-1. Ilex Forest gatehouse (warp:0/1 at 392,462) → Farfetch'd puzzle → HM01 Cut.
-2. Rival battle at Ilex exit → Route 34 → Goldenrod; heal.
-3. Radio Tower quiz → Radio Card; Goldenrod Gym → Whitney (badge 3).
-4. Later: Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
+1. Route 34 → Goldenrod City; heal at the Center; save.
+2. Radio Tower quiz → Radio Card; Goldenrod Gym → Whitney (badge 3).
+3. Later: Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
 
 ## Farm spots
 - Union Cave 1F (warp:2 at 462,430 area, near Route 32).
@@ -59,7 +60,8 @@ union_cave, azalea_scene, kurt_house, slowpoke_well, proton, azalea_gym, badge_h
 - After 2 failed Poké Balls, stop throwing — finish the wild with Scratch.
 - Prefer typed attacks (Water Gun, Bite) over Scratch. Scratch = 0 damage on Ghosts.
 - Ice Fang on Bug/Flying foes (Ledyba, Scyther).
-- When learning moves: upgrade elemental attacks; skip Normal status like needed.
+- When learning moves: forget a status move only. If all 4 moves are attacks, keep
+  the old moves (never trade an attack like Ice Fang for a new move).
 - Save often. Keep commands/scripts to about 1 minute.
 
 ## Game settings

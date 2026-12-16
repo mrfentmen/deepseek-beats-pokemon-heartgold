@@ -278,19 +278,24 @@ def settle(max_steps=80, yes=True, verbose=True, use_potion_at=0.22):
                     print("      ", m[:110].replace("\n", " "))
             st = p.state(); continue
         if kind.startswith("move_select:forget"):
-            # Forget a status move if we have one; otherwise the first listed move.
+            # Forget a status move if we have one. If all four moves are attacks, keep them:
+            # never trade a real attack (Ice Fang, Water Gun...) for a new move.
             entries = [e for e in (sc.get("entries") or [])
                        if not str(e.get("id", "")).startswith("option:") and "(new" not in str(e.get("label", ""))]
-            pick = next((e for e in entries if _move_is_status(e.get("label", ""))), entries[-1] if entries else None)
+            pick = next((e for e in entries if _move_is_status(e.get("label", ""))), None)
             if pick:
                 r = p.act({"type": "learn_move", "forget": pick["id"]}, f"Forget {pick.get('label')}.")
-                msgs = r.get("messages_since_last_call") or []
-                if verbose:
-                    for m in msgs[-4:]:
-                        print("      ", m[:110].replace("\n", " "))
-                st = p.state(); continue
-            st, kind = p.state(), kind
-            break
+            else:
+                r = p.act({"type": "learn_move"}, "Keep the old moves.")
+            msgs = r.get("messages_since_last_call") or []
+            if verbose:
+                for m in msgs[-4:]:
+                    print("      ", m[:110].replace("\n", " "))
+                if not r.get("ok"):
+                    print("      ERR:", json.dumps(r.get("error"), ensure_ascii=False)[:250])
+            if not r.get("ok"):
+                return p.state(), kind
+            st = p.state(); continue
         if kind.startswith("press_to_continue"):
             st = handle_press_continue(st, verbose=verbose); continue
         if kind == "menu:battle_switch_or_keep":

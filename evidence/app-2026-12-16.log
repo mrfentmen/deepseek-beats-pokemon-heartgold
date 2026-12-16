@@ -12629,4 +12629,241 @@ Savestate info:
 	Save created: 2026-DEC-16 Wed 06:38:31
 MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
 MC9: Unverified Backup Memory command: 08 FROM 020DDE54
-MC9: Unverified B
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:40:26
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:41:04
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:41:11
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:41:20
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:41:42
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:42:00
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:42:00
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:42:57
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:43:11
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:43:33
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:43:52
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:43:53
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:[delivery] lost (NEXT_CALL_WHILE_RUNNING): attack(move:423) ran 24 s, silent for the last 24 s, next call 20 s after its start (3114 answers judged so far)
+09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:43:58
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:44:00
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:44:17
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:44:22
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:44:29
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:44:38
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:44:47
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 06:55:24
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+MC9: Unverified Backup Memory command: 08 FROM 020DDDAC
+MC9: Unverified Backup Memory command: 08 FROM 020DDE54
+ai-plays-online: heartgold-us.nds
+ai-plays-online: Pokémon HeartGold (TYPED) on DeSmuME git 95b4d79
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
