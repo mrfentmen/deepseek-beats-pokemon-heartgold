@@ -80,7 +80,7 @@ def choose_move(me, foe, moves=None):
             score = 0.01
         else:
             e = eff(mv["type"], foe_types)
-            score = 0.0 if e == 0 else power * e * (1.5 if mv["type"] in my_types else 1.0) * mv["acc"] / 100.0
+            score = 0.0 if e == 0 else power * e * (1.6 if mv["type"] in my_types else 1.0) * mv["acc"] / 100.0
             # Prefer typed (elemental) attacks over Normal moves like Scratch when both work.
             if mv["type"] != "Normal":
                 score *= 1.5
@@ -258,8 +258,9 @@ def settle(max_steps=80, yes=True, verbose=True, use_potion_at=0.22):
             st = p.state(); continue
         if kind.startswith("move_select:forget"):
             # Forget a status move if we have one; otherwise the first listed move.
-            entries = [e for e in (sc.get("entries") or []) if not str(e.get("id", "")).startswith("option:")]
-            pick = next((e for e in entries if _move_is_status(e.get("label", ""))), entries[-1] if len(entries) > 1 else None)
+            entries = [e for e in (sc.get("entries") or [])
+                       if not str(e.get("id", "")).startswith("option:") and "(new" not in str(e.get("label", ""))]
+            pick = next((e for e in entries if _move_is_status(e.get("label", ""))), entries[-1] if entries else None)
             if pick:
                 r = p.act({"type": "learn_move", "forget": pick["id"]}, f"Forget {pick.get('label')}.")
                 msgs = r.get("messages_since_last_call") or []

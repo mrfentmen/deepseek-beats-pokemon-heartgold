@@ -6,9 +6,9 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16 08:05)
+## Current status (updated 2026-12-16 04:25)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 1 of 12 (no badge yet).
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 2 of 12 (badge 1 done, 1/8).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
@@ -17,21 +17,23 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival named SILVER. TOTODILE Lv13 36/36 (Scratch,
-  Bite, Water Gun, Rage); BELLSPROUT Lv3 16/16 (Vine Whip). 1 Potion, 1 Antidote,
-  8 Poké Balls; ¥2572; 0 badges.
+- **Game:** player BOND (boy), rival SILVER. TOTODILE Lv16 42/42 (Scratch, Bite,
+  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip). 1 Antidote, 8 Poké Balls,
+  TM51 Roost, TM70 Flash; ¥5366; 1 badge (Zephyr); play time 1:19.
   Location: Violet City Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-violet.dsv` (not in git).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-badge1.dsv` (not in git).
+  State proof: `evidence/2026-12-16-badge1-state.json`.
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
-  rival_cherrygrove, return_egg, catching_tutorial.
-- **Next step:** Sprout Tower — Sages Neal and Troy on 3F, then Elder Li. Then
-  Violet Gym vs Falkner (badge 1). Route 32 is blocked until we have the Zephyr
-  Badge + Togepi Egg (from Elm's aide in the Violet Mart).
+  rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr.
+- **Next step:** get the Togepi Egg from Elm's aide in the Violet Poké Mart, then go
+  south on Route 32 (the aide checks Zephyr Badge + egg). Catch Mareep (Electric),
+  beat the Route 32 trainers for money, then Union Cave → Azalea Town → Bugsy (2).
+  Gastly is night-only in Sprout Tower; in-game clock is morning (04:03 → next night 20:00).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; prefer typed
-  attacks (Water Gun, Bite) over Scratch; keep scripts short.
+  attacks (Water Gun, Bite) over Scratch; keep scripts short; save often.
 - **Open question for user:** none.
 
 ## Files
@@ -47,12 +49,27 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 | `run.sh` | Starts the app: `./run.sh rom/heartgold-us.nds` |
 | `tools/mcp_client.py` | Tiny MCP client (Python stdlib) |
 | `tools/playlib.py` | Play helpers: state, act, screenshot |
+| `tools/bot.py` | Play helper: move choice, battles, walking, catching, farming |
 | `rom/heartgold-us.nds` | User's HeartGold USA dump |
 | `tools/` | Local Java 21 + app jar |
 
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Sprout Tower cleared, Zephyr Badge (1/8)
+- Beat the last sages (Neal $288, Troy $288, Jin $288) and Elder Li ($1200, TM70
+  Flash). Silver cutscene at the top (he used an Escape Rope). Totodile Lv14 → Lv16;
+  learned Bite at Lv13 (forgot Leer) and Scary Face at Lv15 (forgot Rage, per user).
+- Gastly is night-only in Sprout Tower (day = 100% Rattata). Pokégear clock showed
+  04:03 → no Gastly now; catch it later at night. Scratch does 0 damage to Gastly
+  (Normal vs Ghost); plan: Water Gun down to red HP, then Poké Ball.
+- Violet Gym: beat Bird Keeper Abe ($288) and Bird Keeper Rod. First try vs Falkner:
+  Totodile fainted, Bellsprout fainted, blacked out, lost $128. Healed, rematch:
+  Totodile Lv16 beat Pidgey + Pidgeotto → Zephyr Badge, TM51 Roost, $1560.
+- Money ¥5366. Saved. Proof: `evidence/2026-12-16-badge1-state.json`, save backup
+  `evidence/saves/heartgold-us-2026-12-16-badge1.dsv` (not in git).
+- Next: Togepi Egg from Elm's aide in the Violet Mart → Route 32 → Mareep → trainers.
 
 ### 2026-12-16 — Route 30–32, Sprout Tower part 1, Bite learned; saved in Violet City
 - Route 29/30: beat all Route 30 trainers (Youngster Joey $64, Youngster Mikey $48,

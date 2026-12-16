@@ -1,51 +1,51 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 08:05
+Last updated: 2026-12-16 04:25 (play time 1:19)
 
 ## Status
-- Location: Violet City Pokémon Center, healed.
-- Badges: 0 / 8 (Johto). Money: 2572. Play time: ~0:2x.
+- Location: Violet City Pokémon Center (healed).
+- Badges: 1 / 8 (Zephyr Badge). Money: 5366. Play time: 1:19.
 - Player: BOND (boy). Rival: SILVER.
+- In-game clock: ~04:03 (morning). Gastly only appears at night (20:00–03:59).
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-violet.dsv`
+  `evidence/saves/heartgold-us-2026-12-16-badge1.dsv`
+- State proof: `evidence/2026-12-16-badge1-state.json`
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- TOTODILE Lv13, 36/36 HP, Water.
-  Moves: Scratch (35/35), Bite (25/25), Water Gun (20/25), Rage (20/20).
-- BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (9/15).
+- TOTODILE Lv16, 42/42 HP, Water. EXP 2978, 142 to next level.
+  Moves: Scratch (35/35), Bite (25/25), Water Gun (25/25), Scary Face (10/10).
+- BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (15/15).
 - Boxed in PC (Violet Center): 1 extra Bellsprout Lv3 (redundant).
 
 ## Bag
-- Potion x1, Antidote x1
+- Antidote x1
 - Poké Ball x8
+- TM51 Roost, TM70 Flash
 
 ## Key items / unlocks
 - Bag, Trainer Card, save (Mom saves some prize money).
 - Pokégear (Elm, Oak, Youngster Joey), Map Card, Apricorn Box, Vs. Recorder.
-- Pokédex.
+- Pokédex. Zephyr Badge (1/8).
 
-## Story steps done (walkthrough chapter 1 of 12)
+## Story steps done (walkthrough chapters 1–2)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
 leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
-return_egg, catching_tutorial.
-
-## Sprout Tower progress
-- Beaten: Sage Nico (2F), Sage Edmond (2F), Sage Chow, Sage Jin (3F).
-- Left: Sage Neal, Sage Troy (3F), Elder Li (top).
+return_egg, catching_tutorial, sprout_tower, badge_zephyr.
 
 ## Next steps (walkthrough order)
-1. Sprout Tower: beat Sages Neal + Troy, then Elder Li (`sprout_tower`).
-2. Heal at Violet Center; beat Falkner at Violet Gym (`badge_zephyr`) = badge 1.
-3. Get Togepi Egg from Elm's aide in Violet Mart.
-4. Route 32 opens (aide checks badge + egg) → catch Mareep (Electric).
-5. Union Cave → Azalea Town → Slowpoke Well → Bugsy (`badge_hive`).
+1. Get Togepi Egg from Elm's aide in the Violet Mart (need a free party slot).
+2. Route 32 opens (aide checks Zephyr Badge + egg). Catch Mareep (Electric).
+3. Beat Route 32 trainers for money; Union Cave → Route 33 → Azalea Town.
+4. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
+5. Later: catch Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
 
 ## Rules from user
 - No Potions bought. Heal at Pokémon Centers.
-- Potion in battle only near death (~22% or less); otherwise Potions only between fights.
+- Potion in battle only near death; otherwise Potions only between fights.
 - Poké Balls only when the wild Pokémon is in the red zone (<=22% HP).
-- Prefer typed attacks (Water Gun, Bite) over Scratch.
+- Prefer typed attacks (Water Gun, Bite) over Scratch. Scratch = 0 damage on Ghosts.
+- When learning moves: upgrade elemental attacks; skip Normal status like needed.
 - Save often. Keep commands/scripts to about 1 minute.
 
 ## Game settings

@@ -1,0 +1,50 @@
+{
+ "play_time": "1:19",
+ "money": 5366,
+ "badges": [
+  "Zephyr"
+ ],
+ "bag": {
+  "key_items": "item:468 Apricorn Box x1, item:465 Vs. Recorder x1",
+  "tms_hms": "item:378 TM51 x1, item:397 TM70 x1",
+  "medicine": "item:18 Antidote x1",
+  "balls": "item:4 Poké Ball x8"
+ },
+ "team": [
+  {
+   "id": "mon:2d333836.58e26295",
+   "name": "TOTODILE",
+   "level": 16,
+   "hp": "42/42",
+   "types": "Water",
+   "moves": [
+    "Scratch 35/35",
+    "Bite 25/25",
+    "Water Gun 25/25",
+    "Scary Face 10/10"
+   ],
+   "exp": 2978,
+   "exp_to_next_level": 142
+  },
+  {
+   "id": "mon:526664dd.58e26295",
+   "name": "BELLSPROUT",
+   "level": 3,
+   "hp": "16/16",
+   "types": "Grass/Poison",
+   "moves": [
+    "Vine Whip 15/15"
+   ],
+   "exp": 73,
+   "exp_to_next_level": 23
+  }
+ ],
+ "position": {
+  "map": "Violet City (Violet Pokecenter 1F)",
+  "x": 8,
+  "y": 13,
+  "facing": "north",
+  "movement": "walk",
+  "height": 0
+ }
+}
