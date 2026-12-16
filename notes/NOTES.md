@@ -4,7 +4,7 @@ Last updated: 2026-12-16 10:00
 
 ## Status
 - Location: Route 32 Pokémon Center (healed, saved).
-- Badges: 1 / 8 (Zephyr Badge). Money: 5870.
+- Badges: 1 / 8 (Zephyr Badge). Money: 6098.
 - Player: BOND (boy). Rival: SILVER.
 - In-game clock: morning. Gastly only appears at night (20:00–03:59).
 - In-game saved. Backup (not in git):
@@ -13,15 +13,17 @@ Last updated: 2026-12-16 10:00
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- TOTODILE Lv17, 45/45 HP, Water (lead).
+- CROCONAW Lv18, 52/52 HP, Water (lead). Evolved from Totodile at Lv18.
   Moves: Scratch (35/35), Bite (25/25), Water Gun (22/25), Scary Face (10/10).
 - BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (15/15).
+- GEODUDE Lv6, 20/20 HP, Rock/Ground. Moves: Tackle (35/35), Defense Curl (40/40),
+  Mud Sport (15/15). Caught in Union Cave 1F.
 - Egg (Togepi Egg from Elm's aide) — hatches by walking.
 - Boxed in PC (Violet Center): 1 extra Bellsprout Lv3 (redundant).
 
 ## Bag
 - Antidote x1
-- Poké Ball x8
+- Poké Ball x7
 - Miracle Seed x1 (Grass power +20%)
 - TM51 Roost, TM70 Flash
 
@@ -36,12 +38,12 @@ leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
 return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32.
 
 ## Next steps (walkthrough order)
-1. Beat remaining Route 32 trainers: Fisherman Ralph (468,387), Camper Roland
-   (452,385), Youngster Gordon (460,403), Bird Keeper Peter (468,433).
-2. Union Cave → Route 33 → Azalea Town; heal at Azalea Center.
-3. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
-4. Later: Mareep was skipped (Scratch too strong, Vine Whip too weak). Gastly at
-   night in Sprout Tower (Water Gun to red, then Poké Ball).
+1. FARM (user): level Geodude (Tackle; never vs wild Bellsprout — Grass 4x) and
+   Bellsprout near Route 32 Center grass / Union Cave. Heal at Route 32 Center.
+2. Beat remaining Route 32 trainers: Fisherman Ralph (468,387), Bird Keeper Peter (468,433).
+3. Union Cave → Route 33 → Azalea Town; heal at Azalea Center.
+4. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
+5. Later: Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
 
 ## Rules from user
 - No Potions bought. Heal at Pokémon Centers.

@@ -17,9 +17,10 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. TOTODILE Lv17 45/45 (Scratch, Bite,
-  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); Togepi Egg. 1 Antidote,
-  8 Poké Balls, TM51 Roost, TM70 Flash, Miracle Seed; ¥5870; 1 badge (Zephyr).
+- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv18 52/52 (Scratch, Bite,
+  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv6 20/20
+  (Tackle, Defense Curl, Mud Sport); Togepi Egg. 1 Antidote, 7 Poké Balls,
+  TM51 Roost, TM70 Flash, Miracle Seed; ¥6098; 1 badge (Zephyr).
   Location: Route 32 Pokémon Center (healed). In-game saved.
   Backup: `evidence/saves/heartgold-us-2026-12-16-route32.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge1-state.json`.
@@ -28,10 +29,9 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
   togepi_egg, route_32.
-- **Next step:** beat the rest of the Route 32 trainers (Ralph, Roland, Gordon, Peter),
-  then Union Cave → Route 33 → Azalea Town → Bugsy (badge 2). Mareep catch is skipped
-  for now (user choice): Totodile's Scratch is too strong for the Lv6 Mareep.
-  Gastly is night-only in Sprout Tower; in-game clock is morning (next night 20:00).
+- **Next step (user):** farm the team (Geodude first) before Team Rocket / Bugsy.
+  Then the rest of Route 32 trainers (Ralph, Peter) → Union Cave → Route 33 → Azalea.
+  Mareep catch skipped: Croconaw one-shots it now. Gastly is night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; prefer typed
   attacks (Water Gun, Bite) over Scratch; keep scripts short; save often.
@@ -57,6 +57,14 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Totodile evolved into Croconaw; GEODUDE caught in Union Cave
+- Beat Youngster Gordon ($160; Bite beat Wooper because Water Absorb blocked Water Gun)
+  and Camper Roland ($128). Totodile evolved into CROCONAW at Lv18 (52 HP).
+- Caught GEODUDE Lv6 in Union Cave 1F: Scratch x3 to 4/20 HP (red) → Poké Ball.
+  Party: Croconaw Lv18, Bellsprout Lv3, Geodude Lv6, Egg. 7 Poké Balls left.
+- Healed + saved at Route 32 Pokécenter. User: capture another Pokémon, then farm
+  the team before the next badge / Team Rocket.
 
 ### 2026-12-16 — Route 32: Togepi Egg, Miracle Seed, 4 trainers beaten, healed at Route 32 Center
 - Got the Togepi Egg from Elm's aide in the Violet Mart (party: Totodile, Bellsprout, Egg).
