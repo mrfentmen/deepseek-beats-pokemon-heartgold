@@ -1,20 +1,21 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 11:05 (play time 2:14)
+Last updated: 2026-12-16 11:40 (play time 2:28)
 
 ## Status
-- Location: Route 32 Pokémon Center (healed, saved).
-- Badges: 1 / 8 (Zephyr Badge). Money: 6098.
+- Location: Azalea Town Pokémon Center (healed, saved).
+- Badges: 1 / 8 (Zephyr Badge). Money: 8048.
 - Player: BOND (boy). Rival: SILVER.
 - In-game clock: morning. Gastly only appears at night (20:00–03:59).
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-route32.dsv`
+  `evidence/saves/heartgold-us-2026-12-16-well.dsv`
 - State proof (badge 1): `evidence/2026-12-16-badge1-state.json`
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- CROCONAW Lv20, 57/57 HP, Water (lead). Evolved from Totodile at Lv18.
-  Moves: Scratch (35/35), Bite (25/25), Water Gun (21/25), Scary Face (10/10).
+- CROCONAW Lv22, 62/62 HP, Water (lead). Evolved from Totodile at Lv18.
+  Moves: Scratch (35/35), Bite (24/25), Water Gun (11/25), Ice Fang (11/15).
+  (Learned Ice Fang at Lv21 — Scary Face was replaced by the auto rule.)
 - BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (15/15).
 - GEODUDE Lv9, 26/26 HP, Rock/Ground. Moves: Tackle, Defense Curl, Mud Sport,
   Rock Polish. Caught in Union Cave 1F.
@@ -25,27 +26,31 @@ Last updated: 2026-12-16 11:05 (play time 2:14)
 
 ## Bag
 - Antidote x1
-- Poké Ball x4
+- Poké Ball x4, Fast Ball x1
 - Miracle Seed x1 (Grass power +20%)
 - TM51 Roost, TM70 Flash
 
 ## Key items / unlocks
 - Bag, Trainer Card, save (Mom saves some prize money).
-- Pokégear (Elm, Oak, Youngster Joey), Map Card, Apricorn Box, Vs. Recorder.
+- Pokégear (Elm, Oak, Joey, Kurt), Map Card, Apricorn Box, Vs. Recorder.
 - Pokédex. Zephyr Badge (1/8).
 
 ## Story steps done (walkthrough chapters 1–2)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
 leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
-return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32.
+return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32,
+union_cave, azalea_scene, kurt_house, slowpoke_well, proton.
 
 ## Next steps (walkthrough order)
-1. Farm spot: Union Cave 1F (warp:2 at 462,430, 1 tile from Route 32).
-   Route 32 Center (warp:3 at 468,418) is 6 tiles away. Exit cave = warp:0.
-2. Beat remaining Route 32 trainers: Fisherman Ralph (468,387), Bird Keeper Peter (468,433).
-3. Union Cave → Route 33 → Azalea Town; heal at Azalea Center.
-4. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
+1. Azalea Gym (warp:2 at 405,471) → Bugsy (badge 2).
+2. Ilex Forest gatehouse (warp:0/1 at 392,462) → Farfetch'd puzzle → HM01 Cut.
+3. Rival battle at Ilex exit → Route 34 → Goldenrod; heal.
+4. Radio Tower quiz → Radio Card; Goldenrod Gym → Whitney (badge 3).
 5. Later: Gastly at night in Sprout Tower (Water Gun to red, then Poké Ball).
+
+## Farm spots
+- Union Cave 1F (warp:2 at 462,430 area, near Route 32).
+- Route 32 Center warp:3 at 468,418 (heal + save).
 
 ## Rules from user
 - No Potions bought. Heal at Pokémon Centers.

@@ -17,22 +17,21 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv20 57/57 (Scratch, Bite,
-  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv9 26/26
+- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv22 62/62 (Scratch, Bite,
+  Water Gun, Ice Fang); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv9 26/26
   (Tackle, Defense Curl, Mud Sport, Rock Polish); Togepi Egg. 1 Antidote,
-  4 Poké Balls, TM51 Roost, TM70 Flash, Miracle Seed; ¥6098; 1 badge (Zephyr);
-  play time 2:14.
-  Location: Route 32 Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-farm2.dsv` (not in git).
+  4 Poké Balls, 1 Fast Ball, TM51 Roost, TM70 Flash, Miracle Seed; ¥8048;
+  1 badge (Zephyr); play time 2:28.
+  Location: Azalea Town Pokémon Center (healed). In-game saved.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-well.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge1-state.json`.
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
   togepi_egg, route_32.
-- **Next step:** Union Cave → Route 33 → Azalea Town → heal → Kurt / Slowpoke Well
-  (Team Rocket) → Bugsy (badge 2). Route 32 trainers left: Ralph, Peter.
-  Mareep skip. Gastly is night-only (20:00+).
+- **Next step:** Azalea Gym → Bugsy (badge 2) + proof; then Ilex Forest (HM Cut),
+  rival battle, Route 34 → Goldenrod. Mareep skip. Gastly is night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
@@ -59,6 +58,16 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Azalea Town, Slowpoke Well cleared (Team Rocket beaten)
+- Union Cave on the way: Hiker Russel ($256) and Poké Maniac Larry ($704) beaten;
+  Route 33 → Azalea Town. CROCONAW hit Lv21 + Lv22 and learned Ice Fang
+  (Scary Face replaced by the auto rule: it drops status moves).
+- Azalea: Kurt scene at the well → Kurt's house → Slowpoke Well B1F: 3 Team Rocket
+  grunts + Executive Proton beaten (Zubat fall to Ice Fang; Rattata/Ekans/Koffing to
+  Water Gun). Got Kurt's number + 1 Fast Ball.
+- Healed + saved at Azalea Center. Money ¥8048, play time 2:28.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-well.dsv` (not in git).
 
 ### 2026-12-16 — Farm continued: Geodude Lv9; healed + saved
 - Union Cave 1F (beside Route 32 Center): Geodude Lv8 → Lv9 (26 HP), Croconaw Lv20.
