@@ -34,8 +34,9 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   → Azalea Town → Kurt / Slowpoke Well → Bugsy (badge 2). Route 32 trainers left:
   Ralph, Peter. Mareep skip. Gastly is night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
-  only near death; Poké Balls only when the wild is in the red zone; prefer typed
-  attacks (Water Gun, Bite) over Scratch; keep scripts short; save often.
+  only near death; Poké Balls only when the wild is in the red zone; after 2 failed
+  Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
+  over Scratch; keep scripts short; save often.
 - **Open question for user:** none.
 
 ## Files
@@ -58,6 +59,11 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Onix attempt: 2 balls failed, Scratch finished it (user rule)
+- Wild Onix Lv6 (21 HP): Scratch x2 → 8 HP, Scratch → 1 HP (red). Threw 2 Poké Balls,
+  both broke free. User: stop after 2 failed balls, finish with Scratch → Onix fainted
+  (92 EXP for Croconaw). 4 Poké Balls left.
 
 ### 2026-12-16 — Training camp near Route 32 Center (Union Cave 1F)
 - Per user: farm the team before Team Rocket / Bugsy, stay near the Route 32 Center.

@@ -322,7 +322,7 @@ def walk(target, max_loops=25, verbose=True, yes=True, avoid_tall_grass=None, **
     return p.state(), False, last
 
 
-def catch_current(targets, max_throws=3, verbose=True):
+def catch_current(targets, max_throws=2, verbose=True):
     """In a wild battle_command: catch only `targets` (set of species names). Weaken until the foe is in the red
     (<=22% HP) first, then throw. Run from anything else. Returns (state, caught_name_or_None)."""
     targets = {t.upper() for t in targets}

@@ -51,6 +51,7 @@ return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32.
 - No Potions bought. Heal at Pokémon Centers.
 - Potion in battle only near death; otherwise Potions only between fights.
 - Poké Balls only when the wild Pokémon is in the red zone (<=22% HP).
+- After 2 failed Poké Balls, stop throwing — finish the wild with Scratch.
 - Prefer typed attacks (Water Gun, Bite) over Scratch. Scratch = 0 damage on Ghosts.
 - When learning moves: upgrade elemental attacks; skip Normal status like needed.
 - Save often. Keep commands/scripts to about 1 minute.
