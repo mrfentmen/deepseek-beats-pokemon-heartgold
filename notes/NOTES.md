@@ -1,6 +1,6 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 10:45 (play time 2:08)
+Last updated: 2026-12-16 11:05 (play time 2:14)
 
 ## Status
 - Location: Route 32 Pokémon Center (healed, saved).
@@ -16,8 +16,8 @@ Last updated: 2026-12-16 10:45 (play time 2:08)
 - CROCONAW Lv20, 57/57 HP, Water (lead). Evolved from Totodile at Lv18.
   Moves: Scratch (35/35), Bite (25/25), Water Gun (21/25), Scary Face (10/10).
 - BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (15/15).
-- GEODUDE Lv8, 24/24 HP, Rock/Ground. Moves: Tackle (27/35), Defense Curl (40/40),
-  Mud Sport (15/15), Rock Polish (20/20). Caught in Union Cave 1F.
+- GEODUDE Lv9, 26/26 HP, Rock/Ground. Moves: Tackle, Defense Curl, Mud Sport,
+  Rock Polish. Caught in Union Cave 1F.
   Training: only vs Rattata/Zubat. Never vs Bellsprout (4x grass) or
   Geodude/Sandshrew (Defense Curl stall) — Croconaw handles those.
 - Egg (Togepi Egg from Elm's aide) — hatches by walking.
@@ -25,7 +25,7 @@ Last updated: 2026-12-16 10:45 (play time 2:08)
 
 ## Bag
 - Antidote x1
-- Poké Ball x7
+- Poké Ball x4
 - Miracle Seed x1 (Grass power +20%)
 - TM51 Roost, TM70 Flash
 

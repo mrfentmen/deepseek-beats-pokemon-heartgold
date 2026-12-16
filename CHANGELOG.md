@@ -18,21 +18,21 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
 - **Game:** player BOND (boy), rival SILVER. CROCONAW Lv20 57/57 (Scratch, Bite,
-  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv8 24/24
+  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv9 26/26
   (Tackle, Defense Curl, Mud Sport, Rock Polish); Togepi Egg. 1 Antidote,
-  7 Poké Balls, TM51 Roost, TM70 Flash, Miracle Seed; ¥6098; 1 badge (Zephyr);
-  play time 2:08.
+  4 Poké Balls, TM51 Roost, TM70 Flash, Miracle Seed; ¥6098; 1 badge (Zephyr);
+  play time 2:14.
   Location: Route 32 Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-farm.dsv` (not in git).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-farm2.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge1-state.json`.
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
   togepi_egg, route_32.
-- **Next step:** keep farming a little (Geodude → Lv9) or move on: Union Cave → Route 33
-  → Azalea Town → Kurt / Slowpoke Well → Bugsy (badge 2). Route 32 trainers left:
-  Ralph, Peter. Mareep skip. Gastly is night-only (20:00+).
+- **Next step:** Union Cave → Route 33 → Azalea Town → heal → Kurt / Slowpoke Well
+  (Team Rocket) → Bugsy (badge 2). Route 32 trainers left: Ralph, Peter.
+  Mareep skip. Gastly is night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
@@ -59,6 +59,12 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Farm continued: Geodude Lv9; healed + saved
+- Union Cave 1F (beside Route 32 Center): Geodude Lv8 → Lv9 (26 HP), Croconaw Lv20.
+  Lost 3 Poké Balls to the Onix attempt (4 left).
+- Healed + saved at Route 32 Center, play time 2:14, money ¥6098.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-farm2.dsv` (not in git).
 
 ### 2026-12-16 — Onix attempt: 2 balls failed, Scratch finished it (user rule)
 - Wild Onix Lv6 (21 HP): Scratch x2 → 8 HP, Scratch → 1 HP (red). Threw 2 Poké Balls,
