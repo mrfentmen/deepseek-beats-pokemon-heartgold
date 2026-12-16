@@ -1,0 +1,136 @@
+ai-plays-online: heartgold-us.nds
+Downloading libretro core from https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/desmume_libretro.dylib.zip
+2026-12-16 01:47:39.408 java[65895:46082085] Persistent UI failed to open file file:///Users/dtaxk/Library/Saved%20Application%20State/net.java.openjdk.java.savedState/window_1.data: No such file or directory (2)
+ai-plays-online: Pokémon HeartGold (TYPED) on DeSmuME git 95b4d79
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory
+Microphone successfully inited.
+DeSmuME 0.9.12 git#0 x64 SSSE3
+SoftRasterizer: Running directly on the emulation thread. (Multithreading disabled.)
+
+ROM game code: IPKE
+ROM crc: C180A0E9
+ROM serial: NTR-IPKE-USA
+ROM chipID: 00007FC2
+ROM internal name: POKEMON HG
+ROM developer: Nintendo
+
+Slot1 auto-selected device type: Retail MC+ROM
+Slot2 auto-selected device type: None (0xFF)
+BackupDevice: DeSmuME .dsv save file not found. Trying to load a .sav file.
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Autodetecting with autodetect_size=4
+Microphone successfully inited.
+DeSmuME 0.9.12 git#0 x64 SSSE3
+SoftRasterizer: Running directly on the emulation thread. (Multithreading disabled.)
+
+ROM game code: IPKE
+ROM crc: C180A0E9
+ROM serial: NTR-IPKE-USA
+ROM chipID: 00007FC2
+ROM internal name: POKEMON HG
+ROM developer: Nintendo
+
+Slot1 auto-selected device type: Retail MC+ROM
+Slot2 auto-selected device type: None (0xFF)
+BackupDevice: DeSmuME .dsv save file not found. Trying to load a .sav file.
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Slot1 auto-selected device type: Retail MC+ROM
+Slot2 auto-selected device type: None (0xFF)
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Slot 2: None
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:48:24
+Slot1 auto-selected device type: Retail MC+ROM
+Slot2 auto-selected device type: None (0xFF)
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Slot 2: None
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:48:24
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:48:43
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:48:43
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:48:49
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:48:49
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:49:14
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:49:14
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:49:25
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:49:25
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulation level is OFF.
+Savestate info:
+	DeSmuME version: 0.9.12 svn 0
+	Save created: 2026-DEC-16 Wed 01:50:05
+Slot1 auto-selected device type: Retail MC+ROM
+BackupDevice: size = 4 Mbit
+Already decrypted.
+WIFI: MAC Address = 00:09:BF:12:34:56
+WIFI: Emulatio

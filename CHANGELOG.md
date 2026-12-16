@@ -1,0 +1,75 @@
+# HeartGold Challenge — Changelog
+
+Read this file first in any new chat. It says where we are and what comes next.
+
+**Rule: after every work session or big step, add an entry at the TOP of the log and
+update "Current status" below.** Keep it short: date, done, next. The in-game notes
+(team, places, badges, goals) live in `notes/NOTES.md`.
+
+## Current status (updated 2026-12-16)
+
+- **Phase:** 3 of 6 — app running, new game in progress.
+- **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
+  134,217,728 bytes (128 MiB),
+  sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
+  Not in git.
+- **Tools:** Java 21 in `tools/java/`; app `tools/app/ai-plays-online-1.0.1-universal.jar`;
+  MCP client `tools/mcp_client.py`. App runs in background (`pgrep -fl ai-plays-online`),
+  MCP on `http://127.0.0.1:3333/mcp`. App log: `evidence/app-2026-12-16.log`.
+- **Game:** new game started. Title + Professor Oak intro passed; boy chosen.
+  0 badges. No save file yet.
+- **Next step:** finish name entry, pick Totodile, save the game, then play toward
+  Violet City (badge 1).
+- **Open question for user:** none.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `README.md` | Public repo front page |
+| `PLAN.md` | The whole plan, rules, phases |
+| `CONTINUE_PROMPT.md` | Prompt to paste into a new chat to continue |
+| `CHANGELOG.md` | This file — status + history |
+| `notes/NOTES.md` | In-game notes: team, places, badges, next goal |
+| `evidence/` | Proof: logs, screenshots, save backups, result |
+| `run.sh` | Starts the app: `./run.sh rom/heartgold-us.nds` |
+| `rom/heartgold-us.nds` | User's HeartGold USA dump |
+| `tools/` | Local Java 21 + app jar |
+
+App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
+
+## Log (newest first)
+
+### 2026-12-16 — First launch, MCP connected, new game started; public repo created
+- Launched `./run.sh rom/heartgold-us.nds` (background). App downloaded the DeSmuME
+  core and loaded "Pokémon HeartGold (TYPED)". MCP listening on `127.0.0.1:3333`.
+- Wrote `tools/mcp_client.py` (Python stdlib MCP client). `init`, `get_state`,
+  `act` work. Server reports `ai-plays-pokemon 0.2.0`; 4 tools: `get_state`, `act`,
+  `lookup`, `screenshot`.
+- Passed intro movie, title screen, NO INFO NEEDED, Professor Oak intro. Picked
+  boy character. Next: name entry.
+- One `act` got `HUMAN_DRIVING` (human was using the window); it cleared when the
+  human stopped.
+- Wrote `README.md`, `.gitignore`, created public repo
+  https://github.com/mrfentmen/deepseek-beats-pokemon-heartgold . ROM, saves,
+  Java and jar are ignored; only docs + client are pushed.
+
+### 2026-12-16 — Changelog + prompt added; ROM received
+- Added `CHANGELOG.md` and `CONTINUE_PROMPT.md`; added rule to update this file
+  every session.
+- User put HeartGold dump in `~/Downloads/Pokemon_ HeartGold Version.zip`.
+- Extracted to `rom/heartgold-us.nds` (renamed from `Pokemon - HeartGold Version (USA).nds`).
+- ROM check: 128 MiB, title `POKEMON HG`, code `IPKE`, sha256
+  `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
+- Not launched yet. Next: first launch + new game.
+
+### 2026-12-15 — Setup
+- Chose HeartGold: no public AI win found on 2026-12-15 (checked aivgsames.com
+  records and web search). Public AI wins found only for Red, Blue, Crystal, Gold,
+  Emerald, FireRed and two hacks.
+- Machine: macOS 12.7.6, Intel x86_64, 27 GB free, no Java.
+- Installed Java 21 (Temurin 21.0.13.1 JRE x64) to `tools/java/`, checksum OK.
+- Installed `ai-plays-online` 1.0.1 (fork of `kotlinds/ai-plays-pokemon`,
+  https://github.com/SamurAI-Official/ai-plays-online) to `tools/app/`, checksum OK.
+- Wrote `PLAN.md`, `run.sh`, `notes/NOTES.md`.
+- Emulator core link checked (HTTP 200): app downloads it on first launch.

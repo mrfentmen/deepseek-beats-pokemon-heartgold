@@ -1,0 +1,9 @@
+# Local only: ROM, Java runtime, harness jar, MCP session, saves
+rom/
+tools/java/
+tools/app/
+tools/.mcp_session
+*.sav
+*.dsv
+*.state
+.DS_Store
