@@ -6,9 +6,9 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16 18:05)
+## Current status (updated 2026-12-16, after Glacier Badge)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 6 of 12 (badge 6 done, 6/8; Surf, Fly, SecretPotion done).
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 7 of 12 (badge 7 done, 7/8; Surf, Fly, SecretPotion, Rocket HQ done).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
@@ -17,14 +17,15 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. FERALIGATR Lv39 121/121 (Surf, Bite,
+- **Game:** player BOND (boy), rival SILVER. FERALIGATR Lv43 133/133 (Surf, Bite,
   Water Gun, Ice Fang); BELLSPROUT Lv8 26/26 (Cut); TOGEPI Lv7 23/23; GEODUDE Lv11 30/30.
   4 Poké Balls, 1 Fast Ball, 3 Pecha Berry, 3 Oran Berry, Miracle Seed, SquirtBottle,
-  Berry Pots, Apricorn Box, Vs. Recorder; TMs: 01 Focus Punch, 23 Iron Tail, 30 Shadow Ball,
-  45 Attract, 51, 70, 89; HM01 Cut (on Bellsprout), HM02 Fly (not taught), HM03 Surf
-  (on Feraligatr); ¥37169; 6 badges (Zephyr, Hive, Plain, Fog, Storm, Mineral); play time 10:56.
-  Location: Olivine City Pokecenter 1F (saved).
-  Backup: `evidence/saves/heartgold-us-2026-12-16-olivine6-mineral.dsv` (not in git).
+  Berry Pots, Apricorn Box, Vs. Recorder, Red Scale; TMs: 01 Focus Punch, 07 Hail,
+  23 Iron Tail, 30 Shadow Ball, 45 Attract, 51, 70, 89; HM01 Cut (on Bellsprout),
+  HM02 Fly (not taught), HM03 Surf (on Feraligatr), HM04 Strength, HM05 Whirlpool;
+  ¥51461; 7 badges (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier); play time 11:45.
+  Location: Mahogany Town Pokecenter 1F (saved).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-glacier7.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge2-state.json` (badge 1: `…-badge1-state.json`).
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
@@ -35,9 +36,11 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   route_34, togepi_hatch, radio_card, goldenrod_gym, badge_plain, squirtbottle,
   sudowoodo, route_37, ecruteak, burned_tower, rival_burned_tower, badge_fog, hm_surf,
   dance_theater_grunt, route_38, route_39, olivine, cianwood, cianwood_gym, badge_storm,
-  hm_fly, secret_potion, lighthouse_cure, olivine_gym, badge_mineral.
-- **Next step:** Route 39 → Route 38 → Ecruteak → Route 42 → Mahogany Town → Lake of Rage
-  (Red Gyarados) → Rocket hideout → Mahogany Gym (Pryce, badge 7, Glacier).
+  hm_fly, secret_potion, lighthouse_cure, olivine_gym, badge_mineral, lake_of_rage,
+  red_gyarados, rocket_hq, slowpoketail_password, murkrow_door, electrode_room,
+  mahogany_gym, badge_glacier.
+- **Next step:** Route 44 → Ice Path → Blackthorn City → Dragon's Den → Blackthorn Gym
+  → Clair (Rising Badge, 8/8) → Pokémon League.
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
@@ -66,6 +69,27 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Glacier Badge (7/8), Lake of Rage, Team Rocket HQ
+- Route 42 → Mahogany Town; healed + saved. Route 43 → Lake of Rage: **Red Gyarados**
+  beaten (Surf ×3 + Twister), Lance gave **Red Scale**, asked for help with the
+  Mahogany Souvenir Shop.
+- Rocket HQ (shop warp:1 → B1F): 2 ambush pairs, 4 grunts; B2F warps → B3F; grunts →
+  passwords **SLOWPOKETAIL** + **RATICATETAIL**; gate at (23,15) opened; Executive
+  Petrel beaten (Zubat, Koffing, Raticate). Murkrow scene "Hail Giovanni" opened the
+  double doors at (29,22) on B2F; Ariana + Grunt double battle with Lance's Dragonite
+  (Arbok, Murkrow, Gloom, Drowzee, Grimer) → +$2960.
+- 3 Electrodes in the left room (21,12 / 21,14 / 21,16) fainted: Surf ×1 (OHKO) each
+  for the first two, then Surf ran out of PP (0/15) → Water Gun ×2 on the third.
+  FERALIGATR → Lv42. Lance finished the other room; radio signal stopped.
+- Healed + saved at Mahogany Center (play time 11:35; backup `…-hqdone.dsv`).
+- Mahogany Gym (ice-block puzzle; go_to pushes the blocks): Room 1 → Room 2 (Skier
+  Diana: Jynx, one Surf) → Leader Room (Boarder Gerardo: Shellder, Cloyster, Seel;
+  Skier Jill: Dewgong, Rest → woke and fainted; Boarder Deandre skipped) → **Pryce**:
+  Seel (Hail + Rest), Piloswine (crit Surf), Dewgong → **Glacier Badge (7/8)**, TM07
+  Hail. FERALIGATR Lv43, ¥51461.
+- Healed + saved at Mahogany Center (play time 11:45).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-glacier7.dsv` (not in git).
 
 ### 2026-12-16 — Storm Badge, Mineral Badge, Fly (6/8)
 - Cianwood Gym winch puzzle: sign:0 (winch) at 10,2 on the top platform → "turn it?" YES →

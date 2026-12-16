@@ -1,19 +1,19 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 18:05 (play time 10:56)
+Last updated: 2026-12-16 (play time 11:45)
 
 ## Status
-- Location: Olivine City Pokecenter 1F (saved).
-- Badges: 6 / 8 (Zephyr, Hive, Plain, Fog, Storm, Mineral). Money: 37169.
+- Location: Mahogany Town Pokecenter 1F (saved).
+- Badges: 7 / 8 (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier). Money: 51461.
 - Player: BOND (boy). Rival: SILVER.
 - In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-olivine6-mineral.dsv`
+  `evidence/saves/heartgold-us-2026-12-16-glacier7.dsv`
 - State proof (badge 2): `evidence/2026-12-16-badge2-state.json`
   (badge 1: `evidence/2026-12-16-badge1-state.json`)
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- FERALIGATR Lv39, 121/121 HP, Water (lead). Evolved from Croconaw at Lv30.
+- FERALIGATR Lv43, 133/133 HP, Water (lead). Evolved from Croconaw at Lv30.
   Moves: Surf, Bite, Water Gun, Ice Fang. (Surf (HM03) replaced Scratch at Lv34.)
   Items: none held. Miracle Seed is in the bag.
 - BELLSPROUT Lv8, 26/26 HP, Grass/Poison. Moves: Vine Whip, Cut (HM01), Growth.
@@ -27,16 +27,17 @@ Last updated: 2026-12-16 18:05 (play time 10:56)
 - Poké Ball x4, Fast Ball x1
 - Pecha Berry x3, Oran Berry x3
 - Miracle Seed x1 (Grass power +20%)
-- SquirtBottle, Berry Pots, Apricorn Box, Vs. Recorder
-- TMs: 01 Focus Punch, 23 Iron Tail, 30 Shadow Ball, 45 Attract, 51, 70, 89;
-  HM01 Cut (on Bellsprout), HM02 Fly (not taught yet), HM03 Surf (on Feraligatr)
+- SquirtBottle, Berry Pots, Apricorn Box, Vs. Recorder, Red Scale
+- TMs: 01 Focus Punch, 07 Hail, 23 Iron Tail, 30 Shadow Ball, 45 Attract, 51, 70, 89;
+  HM01 Cut (on Bellsprout), HM02 Fly (not taught yet), HM03 Surf (on Feraligatr),
+  HM04 Strength, HM05 Whirlpool
 
 ## Key items / unlocks
 - Bag, Trainer Card, save (Mom saves some prize money).
 - Pokégear (Elm, Oak, Joey, Kurt, Baoba...), Map Card, Radio Card, Apricorn Box,
   Vs. Recorder, SquirtBottle, Berry Pots.
 - Pokédex. Zephyr Badge, Hive Badge, Plain Badge, Fog Badge, Storm Badge,
-  Mineral Badge (6/8).
+  Mineral Badge, Glacier Badge (7/8).
 
 ## Story steps done (walkthrough chapters 1–6)
 talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide, leave_lab, pokegear,
@@ -47,14 +48,13 @@ rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl, route_34, togepi
 radio_card, goldenrod_gym, badge_plain, squirtbottle, sudowoodo, route_37, ecruteak,
 burned_tower, rival_burned_tower, badge_fog, hm_surf, dance_theater_grunt, route_38,
 route_39, olivine, cianwood, cianwood_gym, badge_storm, hm_fly, secret_potion,
-lighthouse_cure, olivine_gym, badge_mineral.
+lighthouse_cure, olivine_gym, badge_mineral, lake_of_rage, red_gyarados, rocket_hq,
+slowpoketail_password, murkrow_door, electrode_room, mahogany_gym, badge_glacier.
 
 ## Next steps (walkthrough order)
-1. Route 39 → Route 38 → Ecruteak City → Route 42 → Mahogany Town.
-2. Lake of Rage (east of Mahogany): Red Gyarados event → Lance → Rocket hideout
-   (Mahogany) → Mahogany Gym → Pryce (Glacier Badge, 7/8).
-3. Ice Path → Blackthorn City → Dragon's Den → Blackthorn Gym → Clair
-   (Rising Badge, 8/8).
+1. Route 44 (east of Mahogany) → Ice Path → Blackthorn City.
+2. Dragon's Den → Blackthorn Gym → Clair (Rising Badge, 8/8).
+3. Pokémon League → Victory Road → Elite Four → Champion → Hall of Fame.
 
 ## Useful map notes
 - Ecruteak: Pokecenter warp:5 (397,183), Gym warp:7 (376,183), Dance Theater warp:4
@@ -79,6 +79,21 @@ lighthouse_cure, olivine_gym, badge_mineral.
   Chuck at (13,10). Chuck's wife outside at (173,360) → HM02 Fly.
 - Route 41: exit:north → Route 40 (224..253,320). Route 40: exit:east → Olivine City
   (255,258..283), exit:south → Route 41, gatehouse warps:0/1 (237/238,266).
+- Mahogany Town: Pokecenter warp:3 (534,183), Gym warp:2 (523,183), Mart warp:1;
+  Souvenir Shop warp:5 (528,174) → Rocket HQ B1F (51,4) via warp:1. Route 42 west →
+  Ecruteak. Route 43 east (528,175..) → Lake of Rage.
+- Lake of Rage: Red Gyarados (Surf ×3 + Twister); Lance at (528,83) after; then back
+  to the Mahogany Souvenir Shop.
+- Rocket HQ: B1F (51,4) → warp:1 → B2F (10,29); B1F warp:0 (51,4) → shop. B2F warps:
+  warp:1 (51,29) → B3F (51,29) [grunts, passwords]; warp:0 (10,29) ↔ B1F.
+  B3F: gate (23,15) opens with both passwords; Executive Petrel behind it. Murkrow
+  unlock scene at B2F (30,27) opens doors at (29,22). Electrodes (left room):
+  21,12 / 21,14 / 21,16 — interact; wait for them to faint. Right room: Lance's job.
+- Mahogany Gym (ice blocks; go_to pushes them): Room 1 warp:0 (4,19) ↔ town;
+  warp:1 (3,2) → Room 2 (6,15); Room 2 warp:0 (6,15) → Room 1 (3,2); warp:1 (6,2) →
+  Leader Room (5,19); Leader Room warp:0 (5,19) → Room 2 (6,3). Pryce at (7,4).
+  Trainers: Skier Diana (2,12), Boarder Patton (11,12), Boarder Deandre (2,16),
+  Boarder Gerardo (9,12), Skier Jill (3,9).
 
 ## Rules from user
 - No Potions bought. Heal at Pokémon Centers.

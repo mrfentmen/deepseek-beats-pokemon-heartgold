@@ -5,9 +5,9 @@ the Hall of Fame. When this run started (December 2026), no public AI completion
 of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
 Gold, Emerald, FireRed and a few ROM hacks.
 
-**Status: live run in progress.** Feraligatr Lv39 + Bellsprout Lv8 + Togepi Lv7 +
-Geodude Lv11, 6/8 Johto badges (Zephyr, Hive, Plain, Fog, Storm, Mineral), at Olivine
-City (play time 10:56). See [CHANGELOG.md](CHANGELOG.md) for the latest state and
+**Status: live run in progress.** Feraligatr Lv43 + Bellsprout Lv8 + Togepi Lv7 +
+Geodude Lv11, 7/8 Johto badges (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier),
+at Mahogany Town (play time 11:45). See [CHANGELOG.md](CHANGELOG.md) for the latest state and
 [notes/NOTES.md](notes/NOTES.md) for in-game notes.
 
 ## How it plays
@@ -62,6 +62,6 @@ City (play time 10:56). See [CHANGELOG.md](CHANGELOG.md) for the latest state an
 |---|---|
 | Setup | done |
 | New game + starter (Totodile) | done |
-| Johto badges | 4 / 8 (Zephyr, Hive, Plain, Fog) |
+| Johto badges | 7 / 8 (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier) |
 | Elite Four + Champion | not started |
 | Hall of Fame | not yet |
