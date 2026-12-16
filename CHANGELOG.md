@@ -17,21 +17,22 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv18 52/52 (Scratch, Bite,
-  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv6 20/20
-  (Tackle, Defense Curl, Mud Sport); Togepi Egg. 1 Antidote, 7 Poké Balls,
-  TM51 Roost, TM70 Flash, Miracle Seed; ¥6098; 1 badge (Zephyr).
+- **Game:** player BOND (boy), rival SILVER. CROCONAW Lv20 57/57 (Scratch, Bite,
+  Water Gun, Scary Face); BELLSPROUT Lv3 16/16 (Vine Whip); GEODUDE Lv8 24/24
+  (Tackle, Defense Curl, Mud Sport, Rock Polish); Togepi Egg. 1 Antidote,
+  7 Poké Balls, TM51 Roost, TM70 Flash, Miracle Seed; ¥6098; 1 badge (Zephyr);
+  play time 2:08.
   Location: Route 32 Pokémon Center (healed). In-game saved.
-  Backup: `evidence/saves/heartgold-us-2026-12-16-route32.dsv` (not in git).
+  Backup: `evidence/saves/heartgold-us-2026-12-16-farm.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge1-state.json`.
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
 - **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
   leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
   rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
   togepi_egg, route_32.
-- **Next step (user):** farm the team (Geodude first) before Team Rocket / Bugsy.
-  Then the rest of Route 32 trainers (Ralph, Peter) → Union Cave → Route 33 → Azalea.
-  Mareep catch skipped: Croconaw one-shots it now. Gastly is night-only (20:00+).
+- **Next step:** keep farming a little (Geodude → Lv9) or move on: Union Cave → Route 33
+  → Azalea Town → Kurt / Slowpoke Well → Bugsy (badge 2). Route 32 trainers left:
+  Ralph, Peter. Mareep skip. Gastly is night-only (20:00+).
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; prefer typed
   attacks (Water Gun, Bite) over Scratch; keep scripts short; save often.
@@ -57,6 +58,15 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-16 — Training camp near Route 32 Center (Union Cave 1F)
+- Per user: farm the team before Team Rocket / Bugsy, stay near the Route 32 Center.
+- Farmed in Union Cave 1F (right beside the Center): Croconaw Lv18 → Lv20 (57 HP);
+  Geodude Lv6 → Lv8 (24 HP, learned Rock Polish). Bellsprout still Lv3.
+- Training rule: Geodude only fights Rattata/Zubat (Croconaw one-shots the rest;
+  wild Geodude/Sandshrew stall with Defense Curl, wild Bellsprout hits Geodude 4x).
+- Healed + saved at Route 32 Center. Play time 2:08, money ¥6098.
+  Backup: `evidence/saves/heartgold-us-2026-12-16-farm.dsv` (not in git).
 
 ### 2026-12-16 — Totodile evolved into Croconaw; GEODUDE caught in Union Cave
 - Beat Youngster Gordon ($160; Bite beat Wooper because Water Absorb blocked Water Gun)

@@ -1,6 +1,6 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 10:00
+Last updated: 2026-12-16 10:45 (play time 2:08)
 
 ## Status
 - Location: Route 32 Pokémon Center (healed, saved).
@@ -13,11 +13,13 @@ Last updated: 2026-12-16 10:00
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
 ## Team
-- CROCONAW Lv18, 52/52 HP, Water (lead). Evolved from Totodile at Lv18.
-  Moves: Scratch (35/35), Bite (25/25), Water Gun (22/25), Scary Face (10/10).
+- CROCONAW Lv20, 57/57 HP, Water (lead). Evolved from Totodile at Lv18.
+  Moves: Scratch (35/35), Bite (25/25), Water Gun (21/25), Scary Face (10/10).
 - BELLSPROUT Lv3, 16/16 HP, Grass/Poison. Moves: Vine Whip (15/15).
-- GEODUDE Lv6, 20/20 HP, Rock/Ground. Moves: Tackle (35/35), Defense Curl (40/40),
-  Mud Sport (15/15). Caught in Union Cave 1F.
+- GEODUDE Lv8, 24/24 HP, Rock/Ground. Moves: Tackle (27/35), Defense Curl (40/40),
+  Mud Sport (15/15), Rock Polish (20/20). Caught in Union Cave 1F.
+  Training: only vs Rattata/Zubat. Never vs Bellsprout (4x grass) or
+  Geodude/Sandshrew (Defense Curl stall) — Croconaw handles those.
 - Egg (Togepi Egg from Elm's aide) — hatches by walking.
 - Boxed in PC (Violet Center): 1 extra Bellsprout Lv3 (redundant).
 
@@ -38,8 +40,8 @@ leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call, rival_cherrygrove,
 return_egg, catching_tutorial, sprout_tower, badge_zephyr, togepi_egg, route_32.
 
 ## Next steps (walkthrough order)
-1. FARM (user): level Geodude (Tackle; never vs wild Bellsprout — Grass 4x) and
-   Bellsprout near Route 32 Center grass / Union Cave. Heal at Route 32 Center.
+1. Farm spot: Union Cave 1F (warp:2 at 462,430, 1 tile from Route 32).
+   Route 32 Center (warp:3 at 468,418) is 6 tiles away. Exit cave = warp:0.
 2. Beat remaining Route 32 trainers: Fisherman Ralph (468,387), Bird Keeper Peter (468,433).
 3. Union Cave → Route 33 → Azalea Town; heal at Azalea Center.
 4. Kurt + Slowpoke Well (Team Rocket) → Bugsy (`badge_hive`, badge 2).
