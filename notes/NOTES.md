@@ -1,36 +1,33 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-16 (play time 11:45)
+Last updated: 2026-12-17 (play time 33:14+)
 
 ## Status
-- Location: Mahogany Town Pokecenter 1F (saved).
-- Badges: 7 / 8 (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier). Money: 51461.
-- Player: BOND (boy). Rival: SILVER.
-- In-game saved. Backup (not in git):
-  `evidence/saves/heartgold-us-2026-12-16-glacier7.dsv`
+- Location: Victory Road 3F / Pokémon League entrance (nurse, shop, PC; saved at the nurse).
+- Badges: 8 / 8 Johto (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier, Rising).
+- Player: BOND (boy). Rival: SILVER (beaten on Victory Road 3F).
+- Ho-Oh Lv45 caught with Master Ball #1 (Bell Tower roof, Clear Bell).
+- In-game saved at the League nurse after healing.
 - State proof (badge 2): `evidence/2026-12-16-badge2-state.json`
   (badge 1: `evidence/2026-12-16-badge1-state.json`)
 - Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
 
-## Team
-- FERALIGATR Lv43, 133/133 HP, Water (lead). Evolved from Croconaw at Lv30.
-  Moves: Surf, Bite, Water Gun, Ice Fang. (Surf (HM03) replaced Scratch at Lv34.)
-  Items: none held. Miracle Seed is in the bag.
-- BELLSPROUT Lv8, 26/26 HP, Grass/Poison. Moves: Vine Whip, Cut (HM01), Growth.
-  Cut picked up for field use.
-- TOGEPI Lv7, 23/23 HP. Moves: Growl, Charm, Extrasensory, Metronome.
-- GEODUDE Lv11, 30/30 HP, Rock/Ground. Moves: Tackle, Rock Throw, Mud Sport,
-  Rock Polish. Caught in Union Cave 1F.
-- Boxed in PC: 1 extra Bellsprout Lv3.
+## Team (farming Victory Road to Lv45+)
+- FERALIGATR Lv58, Water (lead). Surf, Waterfall, Whirlpool, Ice Fang.
+- WEEPINBELL Lv35, Grass/Poison. Cut for field use.
+- TOGETIC Lv43, Normal/Flying. Fly (HM02) for field use.
+- GRAVELER Lv35, Rock/Ground. Strength (HM04) for field use.
+- HO-OH Lv45, Fire/Flying. Extrasensory, Sunny Day, Fire Blast, Sacred Fire.
+- Exp. Share moves to the lowest-level trainee.
 
 ## Bag (useful)
-- Poké Ball x4, Fast Ball x1
+- Rare Candy x4, PP Up x2, Ether, Full Restore, Full Heal x2, HP Up
+- Poké Ball x4, Ultra Ball x2, Fast Ball x1
 - Pecha Berry x3, Oran Berry x3
-- Miracle Seed x1 (Grass power +20%)
-- SquirtBottle, Berry Pots, Apricorn Box, Vs. Recorder, Red Scale
-- TMs: 01 Focus Punch, 07 Hail, 23 Iron Tail, 30 Shadow Ball, 45 Attract, 51, 70, 89;
-  HM01 Cut (on Bellsprout), HM02 Fly (not taught yet), HM03 Surf (on Feraligatr),
-  HM04 Strength, HM05 Whirlpool
+- Miracle Seed, Nugget, Destiny Knot, Escape Rope
+- Key items: Rainbow Wing, Clear Bell, Apricorn Box, SquirtBottle, Berry Pots,
+  Vs. Recorder, PokéGear, Pokédex
+- HM03 Surf, HM04 Strength, HM05 Whirlpool, HM07 Waterfall, HM01 Cut, HM02 Fly (taught)
 
 ## Key items / unlocks
 - Bag, Trainer Card, save (Mom saves some prize money).

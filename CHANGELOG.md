@@ -6,9 +6,9 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-16, after Glacier Badge)
+## Current status (updated 2026-12-17, after Rising Badge + Ho-Oh)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 7 of 12 (badge 7 done, 7/8; Surf, Fly, SecretPotion, Rocket HQ done).
+- **Phase:** 4 of 6 — playing. Walkthrough chapter 8 of 12 (8/8 Johto badges, Ho-Oh caught, Victory Road crossed to the Pokémon League; farming to Lv45+ before the Elite Four).
 - **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
   134,217,728 bytes (128 MiB),
   sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
@@ -17,14 +17,14 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
   (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
   App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. FERALIGATR Lv43 133/133 (Surf, Bite,
-  Water Gun, Ice Fang); BELLSPROUT Lv8 26/26 (Cut); TOGEPI Lv7 23/23; GEODUDE Lv11 30/30.
-  4 Poké Balls, 1 Fast Ball, 3 Pecha Berry, 3 Oran Berry, Miracle Seed, SquirtBottle,
-  Berry Pots, Apricorn Box, Vs. Recorder, Red Scale; TMs: 01 Focus Punch, 07 Hail,
-  23 Iron Tail, 30 Shadow Ball, 45 Attract, 51, 70, 89; HM01 Cut (on Bellsprout),
-  HM02 Fly (not taught), HM03 Surf (on Feraligatr), HM04 Strength, HM05 Whirlpool;
-  ¥51461; 7 badges (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier); play time 11:45.
-  Location: Mahogany Town Pokecenter 1F (saved).
+- **Game:** player BOND (boy), rival SILVER. FERALIGATR Lv58 177/177 (Surf, Waterfall,
+  Whirlpool, Ice Fang); WEEPINBELL Lv35 93/93; TOGETIC Lv43 110/110 (Fly);
+  GRAVELER Lv35 85/85 (Strength); HO-OH Lv45 164/164. Exp. Share on the trainee.
+  Bag: Rare Candy x4, PP Up x2, Ether, Full Restore, Full Heal x2, HP Up, Pecha x3,
+  Oran x3, Poké Ball x4, Ultra Ball x2, Fast Ball x1; key items incl. Rainbow Wing,
+  Clear Bell, Apricorn Box. 8 badges (Zephyr, Hive, Plain, Fog, Storm, Mineral,
+  Glacier, Rising); play time 33:14+.
+  Location: Victory Road 3F / Pokémon League entrance (nurse + shop + PC; saved there).
   Backup: `evidence/saves/heartgold-us-2026-12-16-glacier7.dsv` (not in git).
   State proof: `evidence/2026-12-16-badge2-state.json` (badge 1: `…-badge1-state.json`).
   Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
@@ -39,8 +39,9 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
   hm_fly, secret_potion, lighthouse_cure, olivine_gym, badge_mineral, lake_of_rage,
   red_gyarados, rocket_hq, slowpoketail_password, murkrow_door, electrode_room,
   mahogany_gym, badge_glacier.
-- **Next step:** Route 44 → Ice Path → Blackthorn City → Dragon's Den → Blackthorn Gym
-  → Clair (Rising Badge, 8/8) → Pokémon League.
+- **Next step:** farm Victory Road to Lv45+ (Weepinbell, Graveler, Togetic), get 2 more
+  Rare Candies (6+), use 1 on each Pokémon, then Elite Four (Will, Koga, Bruno, Karen,
+  Lance) → Kanto (8 gyms) → Master Ball #2 + Lugia.
 - **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
   only near death; Poké Balls only when the wild is in the red zone; after 2 failed
   Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
@@ -69,6 +70,19 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-17 — Rising Badge (8/8), Ho-Oh, Victory Road, Rival SILVER
+- Ice Path → Blackthorn City → Dragon's Den quiz (ALLY, STRATEGY, ANYONE, LOVE, BOTH) →
+  **Rising Badge (8/8 Johto)** after Clair (Weepinbell beat her Gyarados).
+- Kimono Girls (Ecruteak Dance Theater) all 5 beaten → **Clear Bell**; Bell Tower 1F→10F
+  → Roof → **HO-OH Lv45 caught with Master Ball #1**.
+- Route 27 (Rare Candy, Destiny Knot) → Tohjo Falls (Waterfall) → Route 26 (trainers) →
+  Pokémon League gate → Victory Road 1F → 2F → 3F.
+- Victory Road items: 2F Ultra Ball, Full Restore, HP Up; 3F **Rare Candy** (now 4).
+  Rival SILVER beaten on 3F (Meganium, Magneton, Haunter, Kadabra, Golbat, Sneasel) → +$2560.
+- Indigo Plateau: Pokémon League entrance has a **nurse, shop and PC** (heal + save).
+- Options: text speed fast, battle scene off. Farming Victory Road wilds to Lv45+
+  (Exp. Share on the lowest trainee; Feraligatr leads).
 
 ### 2026-12-16 — Glacier Badge (7/8), Lake of Rage, Team Rocket HQ
 - Route 42 → Mahogany Town; healed + saved. Route 43 → Lake of Rage: **Red Gyarados**
