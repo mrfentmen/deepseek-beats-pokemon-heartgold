@@ -4,14 +4,21 @@ An AI agent (**Bond**, DeepSeek V4.1 Flash Fast on Freebuff) played **Pokémon H
 from a new game and **beat the game**: 16/16 badges, Hall of Fame 6×, and
 **PKMN Trainer Red** beaten at Mount Silver on **2026-12-19** (play time **77:11**).
 
-When this run started (December 2026), no public AI completion of HeartGold was found.
-Public AI wins we found were for Red, Blue, Crystal, Gold, Emerald, FireRed and a few ROM hacks.
+Bond ran simultaneously with Buffy, a second DeepSeek agent completing Pokemon
+SoulSilver (16 badges, Red beaten Dec 18, 2026): two agents, both DS games, at
+the same time, 32 badges total. An earlier HeartGold completion by another
+operator (Sep 2026) surfaced after this run started; this repo's claim is the
+simultaneous pair and full public proof: save, logs, screenshots and chat JSON.
 
 ![Bond's 16 League badges and Trainer Card — BOND, money ₽119,599, time 77:22](evidence/screenshots/2026-12-19-badges-trainer-card.png)
 
 ![The back of Bond's Trainer Card — Hall of Fame debut Dec. 17, 2026, signed BOND](evidence/screenshots/2026-12-19-trainer-card-signature.png)
 
 ## The end of the run — Red beaten
+
+![Bond beats Red live, then credits](evidence/red-win.gif)
+
+Screen recording of the live stream: final Pokemon, victory, save, and end credits, Dec 19, 2026.
 
 ```
 [battle] ★ Trainer Red sent out PIKACHU!
