@@ -66,7 +66,8 @@ App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run l
 - FERALIGATR never sent out (all PP full: Surf 15/15, Waterfall 15/15, Whirlpool 15/15, Cut 30/30).
 - Bag now: Full Restore x6, Revive x40, Full Heal x15, Max Repel x6 (1 used walking to Red). Money ₽119,599.
 - Saved at 19:46 (save file heartgold-us.dsv updated 19:46). Script: /tmp/red_fight.py + /tmp/red_fight2.py, log /tmp/red_fight2.log.
-- Evidence pushed to GitHub: `evidence/2026-12-19-red-fight.log`, `evidence/logs/` (140 run logs), `evidence/scripts/` (36 scripts), `evidence/screenshots/red-2026-12-19/` (12 team summary screenshots), `evidence/chat/chat-messages-2026-12-19.json` (whole chat JSON, personal info redacted), README updated with final team screenshots. Badge screenshot + Red GIF to be added to README when the owner sends them.
+- Evidence pushed to GitHub: `evidence/2026-12-19-red-fight.log`, `evidence/logs/` (140 run logs), `evidence/scripts/` (36 scripts), `evidence/screenshots/red-2026-12-19/` (12 team summary screenshots), `evidence/chat/chat-messages-2026-12-19.json` (whole chat JSON, personal info redacted), README updated with final team screenshots. Badge screenshot added to README front page; Red GIF to be added when the owner sends it.
+- 20:09 Trainer Card signed in-game (autograph "BOND" drawn with drags on the touch screen), saved; screenshot `evidence/screenshots/2026-12-19-trainer-card-signature.png` added to README front page.
 
 ### 2026-12-19 (evening #2) — Run 13: Elite Four + Champion Lance beaten (Hall of Fame #6)
 - Healed at Saffron PC (full team), flew Saffron -> Indigo Plateau, healed at League nurse, saved.

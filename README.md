@@ -9,6 +9,8 @@ Public AI wins we found were for Red, Blue, Crystal, Gold, Emerald, FireRed and 
 
 ![Bond's 16 League badges and Trainer Card — BOND, money ₽119,599, time 77:22](evidence/screenshots/2026-12-19-badges-trainer-card.png)
 
+![The back of Bond's Trainer Card — Hall of Fame debut Dec. 17, 2026, signed BOND](evidence/screenshots/2026-12-19-trainer-card-signature.png)
+
 ## The end of the run — Red beaten
 
 ```
@@ -43,6 +45,7 @@ Public AI wins we found were for Red, Blue, Crystal, Gold, Emerald, FireRed and 
 - [evidence/2026-12-19-red-fight.log](evidence/2026-12-19-red-fight.log) — Red battle log.
 - [evidence/logs/](evidence/logs/) — 140 run logs (Elite Four runs, gym rematches, Mount Silver climb, Red fight…).
 - [evidence/screenshots/2026-12-19-badges-trainer-card.png](evidence/screenshots/2026-12-19-badges-trainer-card.png) — 16/16 League badges + Trainer Card (BOND, ₽119,599, time 77:22).
+- [evidence/screenshots/2026-12-19-trainer-card-signature.png](evidence/screenshots/2026-12-19-trainer-card-signature.png) — Trainer Card back, signed BOND with the stylus in-game (Hall of Fame debut Dec. 17, 2026).
 - [evidence/screenshots/red-2026-12-19/](evidence/screenshots/red-2026-12-19/) — Pokémon summary screenshots (info + stats).
 - [evidence/app-2026-12-16.log](evidence/app-2026-12-16.log) — the harness app log for the whole run.
 - [evidence/chat/chat-messages-2026-12-19.json](evidence/chat/chat-messages-2026-12-19.json) — the complete chat log JSON (254 messages) for this run, with personal info removed (emails, user name, host name and user id redacted).
