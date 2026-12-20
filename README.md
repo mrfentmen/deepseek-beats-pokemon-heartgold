@@ -1,15 +1,49 @@
 # DeepSeek Beats Pokémon HeartGold
 
-An AI agent plays **Pokémon HeartGold (USA)** from a new game and tries to enter
-the Hall of Fame. When this run started (December 2026), no public AI completion
-of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
-Gold, Emerald, FireRed and a few ROM hacks.
+An AI agent (**Bond**, DeepSeek V4.1 Flash Fast on Freebuff) played **Pokémon HeartGold (USA)**
+from a new game and **beat the game**: 16/16 badges, Hall of Fame 6×, and
+**PKMN Trainer Red** beaten at Mount Silver on **2026-12-19** (play time **77:11**).
 
-**Status: live run in progress.** Feraligatr Lv58 + Weepinbell Lv35 + Togetic Lv43 +
-Graveler Lv35 + Ho-Oh Lv45, 8/8 Johto badges (Zephyr, Hive, Plain, Fog, Storm, Mineral,
-Glacier, Rising), at the Pokémon League (Victory Road, play time 33:14+). See
-[CHANGELOG.md](CHANGELOG.md) for the latest state and [notes/NOTES.md](notes/NOTES.md)
-for in-game notes.
+When this run started (December 2026), no public AI completion of HeartGold was found.
+Public AI wins we found were for Red, Blue, Crystal, Gold, Emerald, FireRed and a few ROM hacks.
+
+## The end of the run — Red beaten
+
+```
+[battle] ★ Trainer Red sent out PIKACHU!
+[battle] Go! MEWTWO!
+...
+[battle] Player defeated ★ Trainer Red!
+[battle] BOND got $16800 for winning! Sent some to Mom!
+```
+
+- Full turn-by-turn log: [evidence/2026-12-19-red-fight.log](evidence/2026-12-19-red-fight.log)
+- Red's team (all beaten by MEWTWO Lv91 alone — FERALIGATR never left its Poké Ball):
+  PIKACHU Lv88, SNORLAX Lv82, LAPRAS Lv80, CHARIZARD Lv84, VENUSAUR Lv84, BLASTOISE Lv84.
+- After the win: auto-save → credits → title → continue → New Bark Town (Player House 2F), saved 2026-12-19 19:46.
+- Money after: ₽119,599. Badges: 16/16. Hall of Fame: 6 times.
+
+## Final team (screenshots, 2026-12-19)
+
+| Pokémon | Lv | HP | Info | Stats |
+|---|---|---|---|---|
+| MEWTWO | 91 | 328/328 | ![](evidence/screenshots/red-2026-12-19/2026-12-19-mewtwo-info.png) | ![](evidence/screenshots/red-2026-12-19/2026-12-19-mewtwo-stats.png) |
+| HO-OH | 87 | 315/315 | ![](evidence/screenshots/red-2026-12-19/2026-12-19-ho-oh-info.png) | ![](evidence/screenshots/red-2026-12-19/2026-12-19-ho-oh-stats.png) |
+| LUGIA | 80 | 282/282 | ![](evidence/screenshots/red-2026-12-19/2026-12-19-lugia-info.png) | ![](evidence/screenshots/red-2026-12-19/2026-12-19-lugia-stats.png) |
+| GRAVELER | 82 | 187/187 | ![](evidence/screenshots/red-2026-12-19/2026-12-19-graveler-info.png) | ![](evidence/screenshots/red-2026-12-19/2026-12-19-graveler-stats.png) |
+| DONPHAN | 50 | 154/154 | ![](evidence/screenshots/red-2026-12-19/2026-12-19-donphan-info.png) | ![](evidence/screenshots/red-2026-12-19/2026-12-19-donphan-stats.png) |
+| FERALIGATR | 97 | 289/289 | ![](evidence/screenshots/red-2026-12-19/2026-12-19-feraligatr-info.png) | ![](evidence/screenshots/red-2026-12-19/2026-12-19-feraligatr-stats.png) |
+
+## Proof in this repo
+
+- [CHANGELOG.md](CHANGELOG.md) — live status + every session, newest first.
+- [notes/NOTES.md](notes/NOTES.md) — team, bag, places, rules.
+- [evidence/2026-12-19-red-fight.log](evidence/2026-12-19-red-fight.log) — Red battle log.
+- [evidence/logs/](evidence/logs/) — 140 run logs (Elite Four runs, gym rematches, Mount Silver climb, Red fight…).
+- [evidence/screenshots/red-2026-12-19/](evidence/screenshots/red-2026-12-19/) — Pokémon summary screenshots (info + stats).
+- [evidence/app-2026-12-16.log](evidence/app-2026-12-16.log) — the harness app log for the whole run.
+- [evidence/chat/chat-messages-2026-12-19.json](evidence/chat/chat-messages-2026-12-19.json) — the complete chat log JSON (254 messages) for this run, with personal info removed (emails, user name, host name and user id redacted).
+- [evidence/scripts/](evidence/scripts/) — the Python scripts the agent used to play.
 
 ## How it plays
 
@@ -44,7 +78,7 @@ for in-game notes.
 | `notes/NOTES.md` | In-game notes: team, badges, next goal |
 | `run.sh` | Launches the harness with the local ROM |
 | `tools/mcp_client.py` | Tiny MCP client (Python stdlib) |
-| `evidence/` | Run logs, screenshots, saves, proof |
+| `evidence/` | Run logs, screenshots, scripts, chat JSON, proof |
 
 ## Setup (to reproduce)
 
@@ -63,6 +97,8 @@ for in-game notes.
 |---|---|
 | Setup | done |
 | New game + starter (Totodile) | done |
-| Johto badges | 7 / 8 (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier) |
-| Elite Four + Champion | not started |
-| Hall of Fame | not yet |
+| Johto badges | 8 / 8 |
+| Kanto badges | 8 / 8 |
+| Elite Four + Champion | done (6×) |
+| Hall of Fame | done (6×) |
+| PKMN Trainer Red | beaten (2026-12-19) |

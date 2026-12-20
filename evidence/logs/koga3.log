@@ -1,0 +1,26 @@
+0s start Pokémon League (Pokemon League Koga Room) 6 16 | team: [('FERALIGATR', 83, '189/249'), ('MEWTWO', 71, '242/242'), ('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('HO-OH', 63, '0/231')]
+0s target: person:0 Elite Four Koga (trainer, not beaten) at 6,11 (5 north) facing south
+1s adjacent: (6, 12)
+2s interact: True now: dialogue:field
+   [battle] You are challenged by Elite Four Koga! 
+   [battle] Elite Four Koga sent out SKUNTANK!
+   [battle] Go! FERALIGATR!
+   [battle] What will FERALIGATR do?
+26s screen=battle_command
+26s   FERALIGATR 189/249 vs SKUNTANK 214/214 (turn 1)
+       [battle] The foe’s SKUNTANK used Sucker Punch!
+       [battle] FERALIGATR used Surf!
+       [battle] What will FERALIGATR do?
+35s   FERALIGATR 143/249 vs SKUNTANK 37/214 (turn 2)
+       [battle] Elite Four Koga used one Full Restore!
+       [battle] FERALIGATR used Surf!
+       [battle] A critical hit!
+       [battle] The foe’s SKUNTANK fainted! 
+       [battle] FERALIGATR gained 2731 Exp. Points! 
+       [battle] Elite Four Koga sent out TOXICROAK!
+56s screen=dialogue:battle
+182s screen=overworld
+182s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Koga Room)', 'x': 6, 'y': 12, 'facing': 'north', 'movement': 'walk', 'height': 0}
+182s team: [('FERALIGATR', 83, '0/249'), ('MEWTWO', 72, '246/246'), ('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('HO-OH', 63, '0/231')]
+182s money: 184065
+199s save: True

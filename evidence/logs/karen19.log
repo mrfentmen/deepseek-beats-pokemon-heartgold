@@ -1,0 +1,74 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('FERALIGATR', 88, '131/263'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will FERALIGATR do?
+26s   FERALIGATR 131/263 vs WEAVILE 177/177 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s WEAVILE used Night Slash!
+       [battle] What will FERALIGATR do?
+37s   FERALIGATR 89/263 vs WEAVILE 50/177 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] FERALIGATR gained 2643 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] What will FERALIGATR do?
+53s   FERALIGATR 89/263 vs HONCHKROW 221/221 (turn 3)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HONCHKROW used Drill Peck!
+       [battle] What will FERALIGATR do?
+66s   FERALIGATR 28/263 vs HONCHKROW 43/221 (turn 4)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] FERALIGATR gained 2563 Exp. Points! 
+       [battle] Elite Four Karen sent out SPIRITOMB!
+     [battle] The foe’s SPIRITOMB is exerting its Pressure!
+     [battle] What will FERALIGATR do?
+99s   FERALIGATR 28/263 vs SPIRITOMB 152/152 (turn 1)
+       [battle] FERALIGATR used Waterfall!
+       [battle] A critical hit!
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] FERALIGATR gained 2232 Exp. Points! 
+       [battle] Elite Four Karen sent out UMBREON!
+       [battle] What will FERALIGATR do?
+120s   FERALIGATR 28/263 vs UMBREON 214/214 (turn 2)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s UMBREON restored its health using its Sitrus Berry!
+       [battle] The foe’s UMBREON flinched!
+       [battle] What will FERALIGATR do?
+133s   FERALIGATR 28/263 vs UMBREON 105/214 (turn 3)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s UMBREON fainted! 
+       [battle] FERALIGATR gained 2701 Exp. Points! 
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will FERALIGATR do?
+151s   FERALIGATR 28/263 vs HOUNDOOM 186/186 (turn 4)
+       [battle] It’s super effective!
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] FERALIGATR gained 2754 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will FERALIGATR do?
+177s   FERALIGATR 28/263 vs ABSOL 171/171 (turn 5)
+       [battle] The foe’s ABSOL fainted! 
+       [battle] FERALIGATR gained 2311 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+207s screen=overworld
+207s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+207s team: [('FERALIGATR', 88, '28/263'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+207s money: 181645
+223s save: True

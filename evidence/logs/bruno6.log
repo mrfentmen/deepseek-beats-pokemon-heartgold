@@ -1,0 +1,66 @@
+0s start Pokémon League (Pokemon League Bruno Room) 6 16 | team: [('MEWTWO', 75, '259/259'), ('LUGIA', 74, '259/259'), ('GRAVELER', 78, '179/179'), ('HO-OH', 65, '238/238'), ('FERALIGATR', 84, '251/251')]
+0s target: person:0 Elite Four Bruno (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Bruno: overwhelming power! Hoo hah!
+     [battle] You are challenged by Elite Four Bruno! 
+     [battle] Elite Four Bruno sent out HITMONTOP!
+     [battle] Go! MEWTWO!
+     [battle] MEWTWO is exerting its Pressure!
+     [battle] What will MEWTWO do?
+28s   MEWTWO 259/259 vs HITMONTOP 152/152 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s HITMONTOP fainted! 
+       [battle] MEWTWO gained 916 Exp. Points! 
+       [battle] HO-OH gained 916 Exp. Points! 
+       [battle] Elite Four Bruno sent out HARIYAMA!
+       [battle] What will MEWTWO do?
+47s   MEWTWO 259/259 vs HARIYAMA 269/269 (turn 2)
+       [battle] It’s super effective!
+       [battle] The foe’s HARIYAMA fainted! 
+       [battle] MEWTWO gained 1221 Exp. Points! 
+       [battle] HO-OH gained 1221 Exp. Points! 
+       [battle] Elite Four Bruno sent out MACHAMP!
+       [battle] What will MEWTWO do?
+70s   MEWTWO 259/259 vs MACHAMP 208/208 (turn 3)
+       [battle] It’s super effective!
+       [battle] The foe’s MACHAMP fainted! 
+       [battle] MEWTWO gained 1323 Exp. Points! 
+       [battle] HO-OH gained 1323 Exp. Points! 
+       [battle] Elite Four Bruno sent out LUCARIO!
+       [battle] What will MEWTWO do?
+92s   MEWTWO 259/259 vs LUCARIO 182/182 (turn 4)
+       [battle] MEWTWO used Psychic!
+       [battle] The foe’s LUCARIO used Iron Tail!
+       [battle] A critical hit!
+       [battle] What will MEWTWO do?
+106s   MEWTWO 64/259 vs LUCARIO 13/182 (turn 5)
+       [battle] Elite Four Bruno used one Full Restore!
+       [battle] MEWTWO used Psychic!
+       [battle] The foe’s LUCARIO fainted! 
+       [battle] MEWTWO gained 1398 Exp. Points! 
+       [battle] HO-OH gained 1398 Exp. Points! 
+       [battle] HO-OH grew to Lv. 66! 
+     HO-OH Lv66: Max HP 241 (+3), Attack 201 (+3), Defense 135 (+1), Sp. Atk 196 (+2), Sp. Def 219 (+3), Speed 144 (+2)
+     HO-OH Lv66: Max HP 241 (+3), Attack 201 (+3), Defense 135 (+1), Sp. Atk 196 (+2), Sp. Def 219 (+3), Speed 144 (+2)
+134s   MEWTWO 64/259 vs HITMONLEE 150/150 (turn 1)
+       [battle] The foe’s HITMONLEE fainted! 
+       [battle] MEWTWO gained 907 Exp. Points! 
+       [battle] HO-OH gained 907 Exp. Points! 
+       [battle] Elite Four Bruno sent out HITMONCHAN!
+       [battle] Fight as hard as you can ’til you faint! 
+       [battle] What will MEWTWO do?
+154s   MEWTWO 64/259 vs HITMONCHAN 150/150 (turn 2)
+       [battle] MEWTWO used Psycho Cut!
+       [battle] It’s super effective!
+       [battle] The foe’s HITMONCHAN fainted! 
+       [battle] MEWTWO gained 915 Exp. Points! 
+       [battle] MEWTWO grew to Lv. 76! 
+     MEWTWO Lv76: Max HP 263 (+4), Attack 193 (+5), Defense 137 (+2), Sp. Atk 255 (+4), Sp. Def 176 (+5), Speed 227 (+3)
+     MEWTWO Lv76: Max HP 263 (+4), Attack 193 (+5), Defense 137 (+2), Sp. Atk 255 (+4), Sp. Def 176 (+5), Speed 227 (+3)
+     [field] Elite Four Bruno: Go face your next challenge!
+182s screen=overworld
+182s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Bruno Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+182s team: [('MEWTWO', 76, '68/263'), ('LUGIA', 74, '259/259'), ('GRAVELER', 78, '179/179'), ('HO-OH', 66, '241/241'), ('FERALIGATR', 84, '251/251')]
+182s money: 136325
+202s save: True

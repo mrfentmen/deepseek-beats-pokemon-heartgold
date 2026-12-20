@@ -1,0 +1,29 @@
+0s start Pokémon League (Pokemon League Koga Room) 6 12 | team: [('FERALIGATR', 82, '0/246'), ('LUGIA', 72, '63/251'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '0/227')]
+8s warp1 -> True Pokémon League (Pokemon League Bruno Room)
+8s target: person:0 Elite Four Bruno (trainer, not beaten) at 6,10
+10s adjacent: (6, 11)
+11s interact: True now: dialogue:field
+   [battle] Elite Four Bruno sent out HITMONTOP!
+   [battle] Go! LUGIA!
+   [battle] LUGIA is exerting its Pressure!
+   [battle] What will LUGIA do?
+32s screen=battle_command
+    [battle_command] LUGIA 63/251 vs HITMONTOP 152/152 (turn 1)
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] The foe’s HITMONTOP fainted! 
+       [battle] LUGIA gained 1833 Exp. Points! 
+       [battle] Elite Four Bruno sent out HARIYAMA!
+       [battle] What will LUGIA do?
+    [battle_command] LUGIA 42/251 vs HARIYAMA 269/269 (turn 2)
+       [battle] LUGIA used AncientPower!
+       [battle] It’s not very effective...
+       [battle] The foe’s HARIYAMA used Payback!
+       [battle] It’s super effective!
+       [battle] LUGIA fainted! 
+61s screen=party:battle_replace_fainted
+163s screen=overworld
+163s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Bruno Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+163s team: [('FERALIGATR', 82, '0/246'), ('LUGIA', 72, '0/251'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '0/227')]
+163s money: 181425
+179s save: True

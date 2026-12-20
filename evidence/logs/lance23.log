@@ -1,0 +1,274 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 96, '286/286'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+13s adjacent: None
+13s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+65s   FERALIGATR 286/286 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+82s   FERALIGATR 228/286 vs SALAMENCE 199/240 (turn 2)
+       [battle] FERALIGATR used Cut!
+       [battle] A critical hit!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+109s   FERALIGATR 161/286 vs SALAMENCE 69/240 (turn 3)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] The foe’s SALAMENCE’s Lum Berry woke it up!
+       [battle] What will FERALIGATR do?
+148s   FERALIGATR 161/286 vs SALAMENCE 240/240 (turn 4)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+166s   FERALIGATR 103/286 vs SALAMENCE 196/240 (turn 5)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+185s   FERALIGATR 36/286 vs SALAMENCE 157/240 (turn 6)
+228s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+228s   FERALIGATR 247/286 vs SALAMENCE 157/240 (turn 7)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+245s   FERALIGATR 186/286 vs SALAMENCE 112/240 (turn 8)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] What will FERALIGATR do?
+272s   FERALIGATR 186/286 vs SALAMENCE 240/240 (turn 9)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+284s   FERALIGATR 186/286 vs SALAMENCE 200/240 (turn 10)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+297s   FERALIGATR 186/286 vs SALAMENCE 157/240 (turn 11)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+318s   FERALIGATR 122/286 vs SALAMENCE 115/240 (turn 12)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] What will FERALIGATR do?
+345s   FERALIGATR 122/286 vs SALAMENCE 240/240 (turn 13)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+355s   FERALIGATR 122/286 vs SALAMENCE 195/240 (turn 14)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+365s   FERALIGATR 122/286 vs SALAMENCE 152/240 (turn 15)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+383s   FERALIGATR 56/286 vs SALAMENCE 111/240 (turn 16)
+423s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+423s   FERALIGATR 226/286 vs SALAMENCE 111/240 (turn 17)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] What will FERALIGATR do?
+447s   FERALIGATR 226/286 vs SALAMENCE 240/240 (turn 18)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+458s   FERALIGATR 226/286 vs SALAMENCE 194/240 (turn 19)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+468s   FERALIGATR 226/286 vs SALAMENCE 151/240 (turn 20)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+484s   FERALIGATR 168/286 vs SALAMENCE 109/240 (turn 21)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] What will FERALIGATR do?
+507s   FERALIGATR 168/286 vs SALAMENCE 240/240 (turn 22)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+517s   FERALIGATR 168/286 vs SALAMENCE 200/240 (turn 23)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] What will FERALIGATR do?
+527s   FERALIGATR 168/286 vs SALAMENCE 155/240 (turn 24)
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+554s   FERALIGATR 168/286 vs SALAMENCE 225/240 (turn 25)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+568s   FERALIGATR 168/286 vs SALAMENCE 198/240 (turn 26)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+582s   FERALIGATR 168/286 vs SALAMENCE 171/240 (turn 27)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] The foe’s SALAMENCE was freed from Whirlpool!
+       [battle] What will FERALIGATR do?
+603s   FERALIGATR 99/286 vs SALAMENCE 159/240 (turn 28)
+640s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+640s   FERALIGATR 208/286 vs SALAMENCE 159/240 (turn 29)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE was trapped in the vortex!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+662s   FERALIGATR 139/286 vs SALAMENCE 133/240 (turn 30)
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+686s   FERALIGATR 139/286 vs SALAMENCE 225/240 (turn 31)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+700s   FERALIGATR 139/286 vs SALAMENCE 198/240 (turn 32)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+714s   FERALIGATR 139/286 vs SALAMENCE 171/240 (turn 33)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+734s   FERALIGATR 72/286 vs SALAMENCE 144/240 (turn 34)
+775s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+775s   FERALIGATR 225/286 vs SALAMENCE 144/240 (turn 35)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE was trapped in the vortex!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+801s   FERALIGATR 165/286 vs SALAMENCE 116/240 (turn 36)
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+832s   FERALIGATR 165/286 vs SALAMENCE 225/240 (turn 37)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] FERALIGATR’s attack missed!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] The foe’s SALAMENCE was freed from Whirlpool!
+       [battle] What will FERALIGATR do?
+846s   FERALIGATR 165/286 vs SALAMENCE 225/240 (turn 38)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE was trapped in the vortex!
+       [battle] The foe’s SALAMENCE is fast asleep.
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+865s   FERALIGATR 165/286 vs SALAMENCE 199/240 (turn 39)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE woke up!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] The foe’s SALAMENCE is hurt by Whirlpool!
+       [battle] What will FERALIGATR do?
+890s   FERALIGATR 104/286 vs SALAMENCE 173/240 (turn 40)
+       [battle] FERALIGATR used Whirlpool!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE used Flamethrower!
+       [battle] It’s not very effective...
+       [battle] The foe’s SALAMENCE was freed from Whirlpool!
+       [battle] What will FERALIGATR do?
+910s   FERALIGATR 81/286 vs SALAMENCE 161/240 (turn 41)
+954s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+954s   FERALIGATR 262/286 vs SALAMENCE 161/240 (turn 42)
+Traceback (most recent call last):
+  File "/tmp/e4_battle.py", line 133, in <module>
+    bot.settle(verbose=True, max_steps=220)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/bot.py", line 340, in settle
+    st = battle_loop(verbose=verbose, use_potion_at=use_potion_at)
+  File "/tmp/e4_battle.py", line 84, in battle_loop2
+    r = p.act({"type": "attack", "move": mv["id"]}, "Use %s." % mv.get("name"))
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 39, in act
+    r = call("act", args)
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 17, in call
+    res = m._with_session(
+        lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+    )
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 105, in _with_session
+    return fn()
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 18, in <lambda>
+    lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 78, in _rpc
+    msg, sid = _post(payload, session)
+               ~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 36, in _post
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+EXIT=1

@@ -1,0 +1,11 @@
+[   0] start overworld Indigo Plateau (912,201)
+[ 133] goto: True arrived at 831,277 on Mt. Silver (Mount Silver) (took warp:0 at 912,218 (Indigo Plateau) → Victory Road (Victory Road 3F) (38,14); took hole:4 at 20,18 (Victory
+[ 133] now: overworld Mt. Silver (Mount Silver) (831,277)
+[ 143]   goto warp:1 ok: took warp:1 at 820,265 (Mt. Silver (Mount Silver)) → Mt. Silver (Mount Silver Pokecenter 1F) (8,19)
+[ 143] in: Mt. Silver (Mount Silver Pokecenter 1F) (8,19)
+[ 163] heal: True party healed
+[ 163] team: [('DONPHAN', 50, '154/154', ['Fury Attack 20/20', 'Assurance 10/10', 'Scary Face 10/10', 'Earthquake 10/10']), ('MEWTWO', 91, '328/328', ['Psycho Cut 20/20', 'Shock Wave 20/20', 'Psychic 10/10', 'Rock Slide 10/10']), ('LUGIA', 80, '282/282', ['Aeroblast 5/5', 'Punishment 5/5', 'AncientPower 5/5', 'Fly 15/15']), ('HO-OH', 87, '315/315', ['Extrasensory 30/30', 'Shadow Ball 15/15', 'Fire Blast 5/5', 'Sacred Fire 5/5']), ('GRAVELER', 82, '187/187', ['Rock Climb 20/20', 'Rock Throw 15/15', 'Strength 15/15', 'Rock Smash 15/15']), ('FERALIGATR', 97, '289/289', ['Surf 15/15', 'Waterfall 15/15', 'Whirlpool 15/15', 'Cut 30/30'])]
+[ 179] save: True
+[ 179] FINAL: overworld Mt. Silver (Mount Silver Pokecenter 1F) (8,13)
+[ 179] EXIT
+EXIT=0

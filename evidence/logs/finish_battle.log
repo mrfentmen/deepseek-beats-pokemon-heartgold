@@ -1,0 +1,10 @@
+start: battle_command 
+  heal-item Full Restore item:23 on MEWTWO True
+    dlg: [field] My Pokémon are so weak, it makes me frustrated...
+    dlg: [field] But I can feel that they are getting better after each battle...
+    dlg: [field] .................. Tch!
+    dlg: [field] They’re still too weak! I need to give them more training...
+    dlg: [field] I know! I should take them to Dragon’s Den!
+    dlg: [field] See ya, BOND!
+END: overworld Mt. Moon (Mount Moon) (5,4) [('MEWTWO', 86, '139/311'), ('FERALIGATR', 89, '266/266'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] 57409
+save: True

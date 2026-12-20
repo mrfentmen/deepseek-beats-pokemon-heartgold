@@ -1,0 +1,77 @@
+ho-oh id: mon:a44f938d.58e26295
+switch: True null
+    [battle_command] HO-OH 154/164 vs MEGANIUM 33/121 (turn 1)
+       [battle] The foe’s MEGANIUM fainted! 
+       [battle] FERALIGATR gained 445 Exp. Points! 
+       [battle] TOGETIC gained 891 Exp. Points! 
+       [battle] HO-OH gained 445 Exp. Points! 
+       [battle] Rival SILVER sent out MAGNETON!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 154/164 vs MAGNETON 91/91 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s MAGNETON used Thunder Wave!
+       [battle] HO-OH is paralyzed! It may be unable to move!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 154/164 vs MAGNETON 91/91 (turn 3)
+       [battle] The foe’s MAGNETON used Spark!
+       [battle] It’s super effective!
+       [battle] HO-OH is paralyzed! It can’t move!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 116/164 vs MAGNETON 91/91 (turn 4)
+       [battle] It’s super effective!
+       [battle] The foe’s MAGNETON fainted! 
+       [battle] TOGETIC gained 637 Exp. Points! 
+       [battle] HO-OH gained 637 Exp. Points! 
+       [battle] Rival SILVER sent out HAUNTER!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 74/164 vs HAUNTER 87/87 (turn 5)
+       [battle] The foe’s HAUNTER used Shadow Ball!
+       [battle] HO-OH’s Sp. Def fell!
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s HAUNTER fainted! 
+       [battle] TOGETIC gained 499 Exp. Points! 
+       [battle] TOGETIC grew to Lv. 43! 
+     TOGETIC Lv43: Max HP 110 (+3), Attack 49 (+1), Defense 116 (+2), Sp. Atk 71 (+2), Sp. Def 108 (+3), Speed 47 (+1)
+     TOGETIC Lv43: Max HP 110 (+3), Attack 49 (+1), Defense 116 (+2), Sp. Atk 71 (+2), Sp. Def 108 (+3), Speed 47 (+1)
+    [battle_command] HO-OH 52/164 vs KADABRA 83/83 (turn 1)
+       [battle] The foe’s KADABRA used Disable!
+       [battle] HO-OH’s Fire Blast was disabled!
+       [battle] HO-OH’s Fire Blast is disabled! 
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 52/164 vs KADABRA 83/83 (turn 2)
+      ERR: {"code": "NOT_AVAILABLE", "message": "Fire Blast is disabled (2 more turns). use another move"}
+    [battle_command] HO-OH 52/164 vs KADABRA 83/83 (turn 2)
+       [battle] The foe’s KADABRA fainted! 
+       [battle] TOGETIC gained 574 Exp. Points! 
+       [battle] HO-OH gained 574 Exp. Points! 
+       [battle] Rival SILVER sent out GOLBAT!
+       [battle] I see. Seems it wasn’t just luck that’s gotten you this far. 
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 52/164 vs GOLBAT 112/112 (turn 3)
+       [battle] The foe’s GOLBAT used Air Cutter!
+       [battle] A critical hit!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s super effective!
+       [battle] Humph! You were too strong... 
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 16/164 vs GOLBAT 4/112 (turn 4)
+       [battle] Used the Max Potion!
+       [battle] HO-OH’s HP was restored by 148 point(s).
+       [battle] The foe’s GOLBAT used Bite!
+       [battle] HO-OH is no longer disabled!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 147/164 vs GOLBAT 4/112 (turn 5)
+       [battle] The foe’s GOLBAT fainted! 
+       [battle] TOGETIC gained 696 Exp. Points! 
+       [battle] HO-OH gained 696 Exp. Points! 
+       [battle] Player defeated Rival SILVER!
+       [battle] ...I couldn’t win... I gave it everything I had... What you possess, and what I lack... I’m beginning
+       [battle] BOND got $2560 for winning! Sent some to Mom! 
+     [field] ..................
+     [field] I haven’t given up on becoming the greatest Trainer...
+     [field] I’m going to find out why I can’t win and become stronger...
+     [field] become stronger... When I do, I will challenge you.
+     [field] I’ll beat you down with all my power. ...Humph! You keep at it until then.
+kind: overworld pos: {"map": "Victory Road (Victory Road 3F)", "x": 38, "y": 22, "facing": "south", "movement":
+team: [('FERALIGATR', 57, '26/174'), ('WEEPINBELL', 35, '93/93'), ('TOGETIC', 43, '110/110'), ('GRAVELER', 34, '83/83'), ('HO-OH', 45, '131/164')]

@@ -1,0 +1,140 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 64, '234/234'), ('FERALIGATR', 83, '249/249'), ('LUGIA', 73, '255/255'), ('MEWTWO', 74, '254/254'), ('GRAVELER', 77, '177/177')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+23s   HO-OH 234/234 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG used Gravity!
+       [battle] Gravity intensified!
+       [battle] HO-OH couldn’t stay airborne because of gravity!
+       [battle] What will HO-OH do?
+30s   HO-OH 234/234 vs BRONZONG 59/163 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+43s   HO-OH 234/234 vs GRUMPIG 181/181 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Confuse Ray!
+       [battle] HO-OH became confused!
+       [battle] What will HO-OH do?
+49s   HO-OH 234/234 vs GRUMPIG 69/181 (turn 4)
+       [battle] HO-OH is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+56s   HO-OH 114/234 vs GRUMPIG 69/181 (turn 5)
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Gravity returned to normal!
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+       [battle] What will HO-OH do?
+70s   HO-OH 114/234 vs GARDEVOIR 172/172 (turn 6)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GARDEVOIR used Psychic!
+       [battle] A critical hit!
+       [battle] HO-OH fainted! 
+86s   FERALIGATR 249/249 vs GARDEVOIR 67/172 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] FERALIGATR gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Surf!
+       [battle] What will FERALIGATR do?
+99s   FERALIGATR 249/249 vs JYNX 166/166 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX used Lovely Kiss!
+       [battle] FERALIGATR fell asleep!
+       [battle] What will FERALIGATR do?
+105s   FERALIGATR 249/249 vs JYNX 43/166 (turn 3)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+111s   FERALIGATR 179/249 vs JYNX 78/166 (turn 4)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] A critical hit!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+120s   FERALIGATR 29/249 vs JYNX 153/166 (turn 5)
+       [battle] FERALIGATR woke up!
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX fainted! 
+       [battle] FERALIGATR gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will FERALIGATR do?
+136s   FERALIGATR 29/249 vs SLOWBRO 202/202 (turn 6)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Body Slam!
+       [battle] A critical hit!
+       [battle] FERALIGATR fainted! 
+151s   LUGIA 255/255 vs SLOWBRO 99/202 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] LUGIA gained 2107 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will LUGIA do?
+167s   LUGIA 255/255 vs XATU 171/171 (turn 2)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s XATU restored its health using its Sitrus Berry!
+       [battle] The foe’s XATU used Confuse Ray!
+       [battle] LUGIA became confused!
+       [battle] What will LUGIA do?
+175s   LUGIA 255/255 vs XATU 107/171 (turn 3)
+       [battle] LUGIA is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Shadow Ball!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+183s   LUGIA 193/255 vs XATU 107/171 (turn 4)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s XATU used Shadow Ball!
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] Until we hit zero, our power is limitless. I’m not giving up yet! 
+       [battle] What will LUGIA do?
+195s   LUGIA 95/255 vs XATU 2/171 (turn 5)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] LUGIA is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] What will LUGIA do?
+204s   LUGIA 76/255 vs XATU 171/171 (turn 6)
+       [battle] LUGIA is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Shadow Ball!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+211s   LUGIA 14/255 vs XATU 171/171 (turn 7)
+       [battle] LUGIA snapped out of confusion!
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s XATU used Psychic!
+       [battle] It’s not very effective...
+       [battle] LUGIA fainted! 
+228s   MEWTWO 254/254 vs XATU 68/171 (turn 1)
+       [battle] The foe’s XATU fainted! 
+       [battle] MEWTWO gained 2271 Exp. Points! 
+       [battle] Player defeated Elite Four Will!
+       [battle] I... I can’t...believe it... 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+       [field] Elite Four Will: Even though I was defeated, I won’t change my course.
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+247s screen=overworld
+247s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+247s team: [('HO-OH', 64, '0/234'), ('FERALIGATR', 83, '0/249'), ('LUGIA', 73, '0/255'), ('MEWTWO', 74, '254/254'), ('GRAVELER', 77, '177/177')]
+247s money: 192405
+264s save: True

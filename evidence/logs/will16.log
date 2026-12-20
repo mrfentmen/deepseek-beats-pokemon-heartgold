@@ -1,0 +1,126 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 76, '276/276'), ('FERALIGATR', 86, '257/257'), ('LUGIA', 76, '266/266'), ('MEWTWO', 80, '282/282'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+26s   HO-OH 276/276 vs BRONZONG 163/163 (turn 1)
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+44s   HO-OH 276/276 vs GRUMPIG 181/181 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+55s   HO-OH 192/276 vs GRUMPIG 15/181 (turn 3)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] What will HO-OH do?
+64s   HO-OH 192/276 vs GRUMPIG 181/181 (turn 4)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+75s   HO-OH 120/276 vs GRUMPIG 16/181 (turn 5)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] HO-OH grew to Lv. 77! 
+     HO-OH Lv77: Max HP 280 (+4), Attack 233 (+3), Defense 157 (+2), Sp. Atk 229 (+3), Sp. Def 255 (+3), Speed 167 (+2)
+     HO-OH Lv77: Max HP 280 (+4), Attack 233 (+3), Defense 157 (+2), Sp. Atk 229 (+3), Sp. Def 255 (+3), Speed 167 (+2)
+94s   HO-OH 124/280 vs GARDEVOIR 172/172 (turn 1)
+       [battle] HO-OH used Sacred Fire!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] HO-OH gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Fire Blast!
+       [battle] What will HO-OH do?
+111s   HO-OH 124/280 vs JYNX 166/166 (turn 2)
+       [battle] HO-OH used Sacred Fire!
+       [battle] It’s super effective!
+       [battle] The foe’s JYNX fainted! 
+       [battle] HO-OH gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will HO-OH do?
+129s   HO-OH 124/280 vs SLOWBRO 202/202 (turn 3)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+138s   HO-OH 124/280 vs SLOWBRO 136/202 (turn 4)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+146s   HO-OH 124/280 vs SLOWBRO 93/202 (turn 5)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+154s   HO-OH 124/280 vs SLOWBRO 46/202 (turn 6)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] HO-OH gained 2106 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will HO-OH do?
+173s   HO-OH 124/280 vs XATU 171/171 (turn 7)
+       [battle] HO-OH used Extrasensory!
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU restored its health using its Sitrus Berry!
+       [battle] The foe’s XATU used Psychic!
+       [battle] What will HO-OH do?
+184s   HO-OH 90/280 vs XATU 122/171 (turn 8)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU used Psychic!
+       [battle] Until we hit zero, our power is limitless. I’m not giving up yet! 
+       [battle] What will HO-OH do?
+192s   HO-OH 53/280 vs XATU 70/171 (turn 9)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU used Psychic!
+       [battle] What will HO-OH do?
+198s   HO-OH 17/280 vs XATU 22/171 (turn 10)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] What will HO-OH do?
+207s   HO-OH 17/280 vs XATU 125/171 (turn 11)
+       [battle] The foe’s XATU used Quick Attack!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] What will HO-OH do?
+213s   HO-OH 2/280 vs XATU 73/171 (turn 12)
+       [battle] The foe’s XATU used Quick Attack!
+       [battle] HO-OH fainted! 
+223s   FERALIGATR 257/257 vs XATU 73/171 (turn 1)
+       [battle] The foe’s XATU fainted! 
+       [battle] FERALIGATR gained 2271 Exp. Points! 
+       [battle] Player defeated Elite Four Will!
+       [battle] I... I can’t...believe it... 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+       [field] Elite Four Will: Even though I was defeated, I won’t change my course.
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+242s screen=overworld
+242s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+242s team: [('HO-OH', 77, '0/280'), ('FERALIGATR', 86, '257/257'), ('LUGIA', 76, '266/266'), ('MEWTWO', 80, '282/282'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+242s money: 142915
+261s save: True

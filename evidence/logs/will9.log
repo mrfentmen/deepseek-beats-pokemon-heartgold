@@ -1,0 +1,149 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 66, '241/241'), ('FERALIGATR', 84, '251/251'), ('LUGIA', 74, '259/259'), ('MEWTWO', 76, '263/263'), ('GRAVELER', 78, '179/179'), ('TOGETIC', 46, '117/117')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+25s   HO-OH 241/241 vs BRONZONG 163/163 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG was burned!
+       [battle] The foe’s BRONZONG used Reflect!
+       [battle] The foe’s Reflect raised its team’s Defense!
+       [battle] The foe’s BRONZONG is hurt by its burn!
+       [battle] What will HO-OH do?
+34s   HO-OH 241/241 vs BRONZONG 25/163 (turn 2)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+43s   HO-OH 241/241 vs BRONZONG 47/163 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s BRONZONG used Gravity!
+       [battle] Gravity intensified!
+       [battle] HO-OH couldn’t stay airborne because of gravity!
+       [battle] What will HO-OH do?
+48s   HO-OH 241/241 vs BRONZONG 47/163 (turn 4)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] HO-OH grew to Lv. 67! 
+     HO-OH Lv67: Max HP 245 (+4), Attack 203 (+2), Defense 137 (+2), Sp. Atk 200 (+4), Sp. Def 222 (+3), Speed 146 (+2)
+     HO-OH Lv67: Max HP 245 (+4), Attack 203 (+2), Defense 137 (+2), Sp. Atk 200 (+4), Sp. Def 222 (+3), Speed 146 (+2)
+67s   HO-OH 245/245 vs GRUMPIG 181/181 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] The foe’s Reflect wore off!
+       [battle] What will HO-OH do?
+75s   HO-OH 157/245 vs GRUMPIG 64/181 (turn 2)
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+       [battle] What will HO-OH do?
+88s   HO-OH 157/245 vs GARDEVOIR 172/172 (turn 3)
+       [battle] The foe’s GARDEVOIR used Calm Mind!
+       [battle] The foe’s GARDEVOIR’s Sp. Atk rose!
+       [battle] The foe’s GARDEVOIR’s Sp. Def rose!
+       [battle] Gravity returned to normal!
+       [battle] The foe’s GARDEVOIR is hurt by its burn!
+       [battle] What will HO-OH do?
+98s   HO-OH 157/245 vs GARDEVOIR 7/172 (turn 4)
+       [battle] HO-OH used Sacred Fire!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] HO-OH gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Fire Blast!
+       [battle] What will HO-OH do?
+109s   HO-OH 157/245 vs JYNX 166/166 (turn 5)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s JYNX used Blizzard!
+       [battle] What will HO-OH do?
+115s   HO-OH 93/245 vs JYNX 135/166 (turn 6)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s JYNX used Lovely Kiss!
+       [battle] HO-OH fell asleep!
+       [battle] What will HO-OH do?
+119s   HO-OH 93/245 vs JYNX 106/166 (turn 7)
+       [battle] HO-OH is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] HO-OH’s dream was eaten!
+       [battle] What will HO-OH do?
+124s   HO-OH 35/245 vs JYNX 135/166 (turn 8)
+       [battle] HO-OH is fast asleep.
+       [battle] The foe’s JYNX used Blizzard!
+       [battle] HO-OH fainted! 
+134s   FERALIGATR 251/251 vs JYNX 135/166 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX used Lovely Kiss!
+       [battle] FERALIGATR fell asleep!
+       [battle] What will FERALIGATR do?
+140s   FERALIGATR 251/251 vs JYNX 23/166 (turn 2)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Blizzard!
+       [battle] FERALIGATR avoided the attack!
+       [battle] What will FERALIGATR do?
+143s   FERALIGATR 251/251 vs JYNX 23/166 (turn 3)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+149s   FERALIGATR 178/251 vs JYNX 59/166 (turn 4)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+155s   FERALIGATR 108/251 vs JYNX 94/166 (turn 5)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+161s   FERALIGATR 42/251 vs JYNX 127/166 (turn 6)
+       [battle] FERALIGATR woke up!
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX fainted! 
+       [battle] FERALIGATR gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will FERALIGATR do?
+175s   FERALIGATR 42/251 vs SLOWBRO 202/202 (turn 7)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Psychic!
+       [battle] FERALIGATR fainted! 
+190s   LUGIA 259/259 vs SLOWBRO 109/202 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will LUGIA do?
+197s   LUGIA 259/259 vs SLOWBRO 13/202 (turn 2)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] LUGIA gained 2107 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will LUGIA do?
+210s   LUGIA 259/259 vs XATU 171/171 (turn 3)
+       [battle] The foe’s XATU fainted! 
+       [battle] LUGIA gained 2271 Exp. Points! 
+       [battle] Player defeated Elite Four Will!
+       [battle] I... I can’t...believe it... 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+       [field] Elite Four Will: Even though I was defeated, I won’t change my course.
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+231s screen=overworld
+231s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+231s team: [('HO-OH', 67, '0/245'), ('FERALIGATR', 84, '0/251'), ('LUGIA', 74, '259/259'), ('MEWTWO', 76, '263/263'), ('GRAVELER', 78, '179/179'), ('TOGETIC', 46, '117/117')]
+231s money: 137585
+247s save: True

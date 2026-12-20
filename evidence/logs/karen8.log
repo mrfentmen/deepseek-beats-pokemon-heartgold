@@ -1,0 +1,147 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 78, '179/179'), ('MEWTWO', 77, '267/267'), ('LUGIA', 74, '259/259'), ('TOGETIC', 46, '117/117'), ('FERALIGATR', 84, '0/251'), ('HO-OH', 69, '0/252')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+20s   GRAVELER 179/179 vs WEAVILE 177/177 (turn 1)
+       [battle] It’s super effective!
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 2643 Exp. Points! 
+       [battle] GRAVELER grew to Lv. 79! 
+     GRAVELER Lv79: Max HP 181 (+2), Attack 210 (+3), Defense 254 (+3), Sp. Atk 77 (+1), Sp. Def 84 (+1), Speed 90 (+1)
+     GRAVELER Lv79: Max HP 181 (+2), Attack 210 (+3), Defense 254 (+3), Sp. Atk 77 (+1), Sp. Def 84 (+1), Speed 90 (+1)
+44s   GRAVELER 103/181 vs ABSOL 171/171 (turn 1)
+       [battle] All Pokémon hearing the song will faint in three turns!
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s perish count fell to 3!
+       [battle] GRAVELER’s perish count fell to 3!
+       [battle] What will GRAVELER do?
+54s   GRAVELER 103/181 vs ABSOL 55/171 (turn 2)
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 2311 Exp. Points! 
+       [battle] GRAVELER’s perish count fell to 2!
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+72s   GRAVELER 30/181 vs HOUNDOOM 186/186 (turn 3)
+       [battle] The foe’s HOUNDOOM used Flamethrower!
+       [battle] It’s not very effective...
+       [battle] GRAVELER fainted! 
+86s   MEWTWO 267/267 vs HOUNDOOM 186/186 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] MEWTWO gained 2754 Exp. Points! 
+       [battle] Elite Four Karen sent out SPIRITOMB!
+       [battle] The foe’s SPIRITOMB is exerting its Pressure!
+       [battle] What will MEWTWO do?
+103s   MEWTWO 267/267 vs SPIRITOMB 152/152 (turn 2)
+       [battle] The foe’s SPIRITOMB used Sucker Punch!
+       [battle] It’s super effective!
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB avoided the attack!
+       [battle] What will MEWTWO do?
+112s   MEWTWO 151/267 vs SPIRITOMB 152/152 (turn 3)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Curse!
+       [battle] The foe’s SPIRITOMB cut its own HP and laid a curse on MEWTWO!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+122s   MEWTWO 85/267 vs SPIRITOMB 23/152 (turn 4)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] MEWTWO used Rock Slide!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+132s   MEWTWO 19/267 vs SPIRITOMB 95/152 (turn 5)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] MEWTWO fainted! 
+150s   LUGIA 259/259 vs SPIRITOMB 31/152 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] LUGIA gained 2232 Exp. Points! 
+       [battle] Elite Four Karen sent out UMBREON!
+       [battle] What will LUGIA do?
+162s   LUGIA 259/259 vs UMBREON 214/214 (turn 2)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+169s   LUGIA 259/259 vs UMBREON 142/214 (turn 3)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s UMBREON restored its health using its Sitrus Berry!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+181s   LUGIA 151/259 vs UMBREON 128/214 (turn 4)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+188s   LUGIA 151/259 vs UMBREON 64/214 (turn 5)
+       [battle] LUGIA used Fly!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+198s   LUGIA 151/259 vs UMBREON 24/214 (turn 6)
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s UMBREON fainted! 
+       [battle] LUGIA gained 2701 Exp. Points! 
+       [battle] LUGIA grew to Lv. 75! 
+     LUGIA Lv75: Max HP 262 (+3), Attack 162 (+4), Defense 221 (+3), Sp. Atk 139 (+2), Sp. Def 249 (+5), Speed 177 (+2)
+     LUGIA Lv75: Max HP 262 (+3), Attack 162 (+4), Defense 221 (+3), Sp. Atk 139 (+2), Sp. Def 249 (+5), Speed 177 (+2)
+220s   LUGIA 154/262 vs HONCHKROW 221/221 (turn 1)
+       [battle] The attack of the foe’s HONCHKROW missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s HONCHKROW used Whirlwind!
+       [battle] But it failed!
+       [battle] You’re no ordinary Trainer to have gotten this far. 
+       [battle] What will LUGIA do?
+232s   LUGIA 154/262 vs HONCHKROW 82/221 (turn 2)
+       [battle] The attack of the foe’s HONCHKROW missed!
+       [battle] LUGIA used Fly!
+       [battle] LUGIA’s attack missed!
+       [battle] The foe’s HONCHKROW used Thunder Wave!
+       [battle] LUGIA is paralyzed! It may be unable to move!
+       [battle] What will LUGIA do?
+240s   LUGIA 154/262 vs HONCHKROW 82/221 (turn 3)
+       [battle] The foe’s HONCHKROW used Whirlwind!
+       [battle] The attack of the foe’s HONCHKROW missed!
+       [battle] LUGIA is paralyzed! It can’t move!
+       [battle] The foe’s HONCHKROW used Whirlwind!
+       [battle] But it failed!
+       [battle] What will LUGIA do?
+248s   LUGIA 154/262 vs HONCHKROW 82/221 (turn 4)
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] LUGIA gained 2563 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+276s screen=overworld
+277s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+277s team: [('GRAVELER', 79, '0/181'), ('MEWTWO', 77, '0/267'), ('LUGIA', 75, '154/262'), ('TOGETIC', 46, '117/117'), ('FERALIGATR', 84, '0/251'), ('HO-OH', 69, '0/252')]
+277s money: 167285
+293s save: True

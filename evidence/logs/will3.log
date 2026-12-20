@@ -1,0 +1,119 @@
+0s start Pokémon League (Pokemon League Will Room) 6 3 | team: [('HO-OH', 62, '227/227'), ('FERALIGATR', 82, '246/246'), ('LUGIA', 72, '251/251'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 71, '242/242')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+3s adjacent: (6, 11)
+4s interact: True now: dialogue:field
+   [battle] Elite Four Will sent out BRONZONG!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+26s screen=battle_command
+26s   HO-OH 227/227 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s BRONZONG used Gravity!
+       [battle] Gravity intensified!
+       [battle] HO-OH couldn’t stay airborne because of gravity!
+       [battle] What will HO-OH do?
+31s   HO-OH 227/227 vs BRONZONG 163/163 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG used Reflect!
+       [battle] The foe’s Reflect raised its team’s Defense!
+       [battle] What will HO-OH do?
+37s   HO-OH 227/227 vs BRONZONG 59/163 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+50s   HO-OH 227/227 vs GRUMPIG 181/181 (turn 4)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+58s   HO-OH 143/227 vs GRUMPIG 69/181 (turn 5)
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Gravity returned to normal!
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+       [battle] What will HO-OH do?
+72s   HO-OH 143/227 vs GARDEVOIR 172/172 (turn 6)
+       [battle] HO-OH used Sacred Fire!
+       [battle] The foe’s GARDEVOIR used Calm Mind!
+       [battle] The foe’s GARDEVOIR’s Sp. Atk rose!
+       [battle] The foe’s GARDEVOIR’s Sp. Def rose!
+       [battle] The foe’s Reflect wore off!
+       [battle] What will HO-OH do?
+79s   HO-OH 143/227 vs GARDEVOIR 109/172 (turn 7)
+       [battle] HO-OH used Sacred Fire!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] HO-OH gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Fire Blast!
+       [battle] What will HO-OH do?
+95s   HO-OH 143/227 vs JYNX 166/166 (turn 8)
+       [battle] HO-OH used Sacred Fire!
+       [battle] It’s super effective!
+       [battle] The foe’s JYNX fainted! 
+       [battle] HO-OH gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will HO-OH do?
+114s   HO-OH 143/227 vs SLOWBRO 202/202 (turn 9)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+122s   HO-OH 143/227 vs SLOWBRO 169/202 (turn 10)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+130s   HO-OH 143/227 vs SLOWBRO 141/202 (turn 11)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+138s   HO-OH 143/227 vs SLOWBRO 110/202 (turn 12)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+146s   HO-OH 143/227 vs SLOWBRO 82/202 (turn 13)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+154s   HO-OH 143/227 vs SLOWBRO 51/202 (turn 14)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Body Slam!
+       [battle] What will HO-OH do?
+163s   HO-OH 7/227 vs SLOWBRO 21/202 (turn 15)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] What will HO-OH do?
+173s   HO-OH 7/227 vs SLOWBRO 170/202 (turn 16)
+       [battle] HO-OH used Extrasensory!
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Body Slam!
+       [battle] HO-OH fainted! 
+185s screen=party:battle_replace_fainted
+252s screen=overworld
+252s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+252s team: [('HO-OH', 62, '0/227'), ('FERALIGATR', 82, '192/246'), ('LUGIA', 72, '251/251'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 71, '242/242')]
+252s money: 177165
+270s save: True

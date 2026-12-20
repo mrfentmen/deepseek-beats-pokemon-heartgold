@@ -1,0 +1,151 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 83, '301/301'), ('FERALIGATR', 87, '260/260'), ('LUGIA', 76, '266/266'), ('MEWTWO', 82, '291/291'), ('GRAVELER', 80, '183/183'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+23s   HO-OH 301/301 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+37s   HO-OH 301/301 vs GRUMPIG 181/181 (turn 2)
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+       [battle] What will HO-OH do?
+55s   HO-OH 301/301 vs GARDEVOIR 172/172 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s GARDEVOIR used Calm Mind!
+       [battle] The foe’s GARDEVOIR’s Sp. Atk rose!
+       [battle] The foe’s GARDEVOIR’s Sp. Def rose!
+       [battle] What will HO-OH do?
+60s   HO-OH 301/301 vs GARDEVOIR 172/172 (turn 4)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GARDEVOIR used Psychic!
+       [battle] What will HO-OH do?
+69s   HO-OH 237/301 vs GARDEVOIR 52/172 (turn 5)
+       [battle] A critical hit!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] HO-OH gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Fire Blast!
+       [battle] What will HO-OH do?
+83s   HO-OH 237/301 vs JYNX 166/166 (turn 6)
+       [battle] HO-OH used Sacred Fire!
+       [battle] It’s super effective!
+       [battle] The foe’s JYNX fainted! 
+       [battle] HO-OH gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will HO-OH do?
+101s   HO-OH 237/301 vs SLOWBRO 202/202 (turn 7)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+110s   HO-OH 237/301 vs SLOWBRO 121/202 (turn 8)
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] The foe’s SLOWBRO is hurt by its burn!
+       [battle] What will HO-OH do?
+121s   HO-OH 237/301 vs SLOWBRO 42/202 (turn 9)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] What will HO-OH do?
+132s   HO-OH 237/301 vs SLOWBRO 149/202 (turn 10)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+140s   HO-OH 237/301 vs SLOWBRO 96/202 (turn 11)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will HO-OH do?
+149s   HO-OH 237/301 vs SLOWBRO 39/202 (turn 12)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] HO-OH gained 2106 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will HO-OH do?
+166s   HO-OH 237/301 vs XATU 171/171 (turn 13)
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU restored its health using its Sitrus Berry!
+       [battle] The foe’s XATU used Confuse Ray!
+       [battle] HO-OH became confused!
+       [battle] What will HO-OH do?
+177s   HO-OH 237/301 vs XATU 98/171 (turn 14)
+       [battle] HO-OH is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Psychic!
+       [battle] A critical hit!
+       [battle] What will HO-OH do?
+185s   HO-OH 122/301 vs XATU 98/171 (turn 15)
+       [battle] HO-OH is confused!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU used Psychic!
+       [battle] Until we hit zero, our power is limitless. I’m not giving up yet! 
+       [battle] What will HO-OH do?
+196s   HO-OH 88/301 vs XATU 38/171 (turn 16)
+211s   heal-item item:23 on HO-OH True used item:23 on mon:a44f938d.58e26295
+211s   HO-OH 301/301 vs XATU 171/171 (turn 17)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU used Confuse Ray!
+       [battle] HO-OH became confused!
+       [battle] What will HO-OH do?
+217s   HO-OH 301/301 vs XATU 114/171 (turn 18)
+       [battle] HO-OH is confused!
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU used Psychic!
+       [battle] HO-OH’s Sp. Def fell!
+       [battle] What will HO-OH do?
+224s   HO-OH 267/301 vs XATU 54/171 (turn 19)
+       [battle] HO-OH is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Psychic!
+       [battle] What will HO-OH do?
+230s   HO-OH 182/301 vs XATU 54/171 (turn 20)
+       [battle] HO-OH is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Psychic!
+       [battle] What will HO-OH do?
+236s   HO-OH 89/301 vs XATU 54/171 (turn 21)
+250s   heal-item item:23 on HO-OH True used item:23 on mon:a44f938d.58e26295
+250s   HO-OH 286/301 vs XATU 54/171 (turn 22)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s XATU fainted! 
+       [battle] HO-OH gained 2271 Exp. Points! 
+       [battle] HO-OH grew to Lv. 84! 
+     HO-OH Lv84: Max HP 304 (+3), Attack 254 (+3), Defense 171 (+1), Sp. Atk 249 (+3), Sp. Def 278 (+4), Speed 182 (+2)
+     HO-OH Lv84: Max HP 304 (+3), Attack 254 (+3), Defense 171 (+1), Sp. Atk 249 (+3), Sp. Def 278 (+4), Speed 182 (+2)
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+275s screen=overworld
+275s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+275s team: [('HO-OH', 84, '289/304'), ('FERALIGATR', 87, '260/260'), ('LUGIA', 76, '266/266'), ('MEWTWO', 82, '291/291'), ('GRAVELER', 80, '183/183'), ('DONPHAN', 50, '154/154')]
+275s money: 96685
+290s save: True

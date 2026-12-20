@@ -1,0 +1,83 @@
+0s start Pokémon League (Pokemon League Koga Room) 6 16 | team: [('MEWTWO', 71, '242/242'), ('FERALIGATR', 82, '192/246'), ('LUGIA', 72, '251/251'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '0/227')]
+0s target: person:0 Elite Four Koga (trainer, not beaten) at 6,11 (5 north) facing south
+1s adjacent: (6, 12)
+2s interact: True now: dialogue:field
+   [battle] Elite Four Koga sent out SKUNTANK!
+   [battle] Go! MEWTWO!
+   [battle] MEWTWO is exerting its Pressure!
+   [battle] What will MEWTWO do?
+22s screen=battle_command
+22s   MEWTWO 242/242 vs SKUNTANK 214/214 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] What will MEWTWO do?
+26s   MEWTWO 242/242 vs SKUNTANK 214/214 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] What will MEWTWO do?
+31s   MEWTWO 200/242 vs SKUNTANK 214/214 (turn 3)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK flinched!
+       [battle] What will MEWTWO do?
+35s   MEWTWO 200/242 vs SKUNTANK 150/214 (turn 4)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK flinched!
+       [battle] What will MEWTWO do?
+39s   MEWTWO 200/242 vs SKUNTANK 82/214 (turn 5)
+       [battle] The foe’s SKUNTANK used Sucker Punch!
+       [battle] The Colbur Berry weakened Sucker Punch’s power!
+       [battle] It’s super effective!
+       [battle] MEWTWO used Rock Slide!
+       [battle] What will MEWTWO do?
+47s   MEWTWO 140/242 vs SKUNTANK 13/214 (turn 6)
+       [battle] Elite Four Koga used one Full Restore!
+       [battle] MEWTWO used Rock Slide!
+       [battle] What will MEWTWO do?
+56s   MEWTWO 140/242 vs SKUNTANK 148/214 (turn 7)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] What will MEWTWO do?
+61s   MEWTWO 140/242 vs SKUNTANK 72/214 (turn 8)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] What will MEWTWO do?
+65s   MEWTWO 101/242 vs SKUNTANK 72/214 (turn 9)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] What will MEWTWO do?
+70s   MEWTWO 101/242 vs SKUNTANK 1/214 (turn 10)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] What will MEWTWO do?
+74s   MEWTWO 60/242 vs SKUNTANK 1/214 (turn 11)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] What will MEWTWO do?
+78s   MEWTWO 60/242 vs SKUNTANK 1/214 (turn 12)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] What will MEWTWO do?
+82s   MEWTWO 17/242 vs SKUNTANK 1/214 (turn 13)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] What will MEWTWO do?
+86s   MEWTWO 17/242 vs SKUNTANK 1/214 (turn 14)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def won’t go higher!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] MEWTWO fainted! 
+93s screen=party:battle_replace_fainted
+280s screen=animation:transition
+280s screen=animation:transition
+280s screen=overworld
+280s FINAL screen: dialogue:field | pos: {'map': 'Pokémon League (Pokemon League Koga Room)', 'x': 6, 'y': 12, 'facing': 'north', 'movement': 'walk', 'height': 0}
+280s team: [('MEWTWO', 71, '0/242'), ('FERALIGATR', 82, '0/246'), ('LUGIA', 73, '92/255'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '0/227')]
+280s money: 182745
+282s save: False

@@ -1,0 +1,124 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 64, '234/234'), ('FERALIGATR', 83, '249/249'), ('LUGIA', 73, '255/255'), ('MEWTWO', 74, '254/254'), ('GRAVELER', 78, '179/179')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+30s   HO-OH 234/234 vs BRONZONG 163/163 (turn 1)
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+48s   HO-OH 234/234 vs GRUMPIG 181/181 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+55s   HO-OH 138/234 vs GRUMPIG 181/181 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+64s   HO-OH 46/234 vs GRUMPIG 61/181 (turn 4)
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+       [battle] What will HO-OH do?
+80s   HO-OH 46/234 vs GARDEVOIR 172/172 (turn 5)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GARDEVOIR used Psychic!
+       [battle] A critical hit!
+       [battle] HO-OH fainted! 
+95s   FERALIGATR 249/249 vs GARDEVOIR 61/172 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] FERALIGATR gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Surf!
+       [battle] What will FERALIGATR do?
+110s   FERALIGATR 249/249 vs JYNX 166/166 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX used Lovely Kiss!
+       [battle] FERALIGATR fell asleep!
+       [battle] What will FERALIGATR do?
+117s   FERALIGATR 249/249 vs JYNX 49/166 (turn 3)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+125s   FERALIGATR 186/249 vs JYNX 80/166 (turn 4)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+133s   FERALIGATR 116/249 vs JYNX 115/166 (turn 5)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] FERALIGATR’s dream was eaten!
+       [battle] What will FERALIGATR do?
+141s   FERALIGATR 50/249 vs JYNX 148/166 (turn 6)
+       [battle] FERALIGATR woke up!
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX fainted! 
+       [battle] FERALIGATR gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will FERALIGATR do?
+159s   FERALIGATR 50/249 vs SLOWBRO 202/202 (turn 7)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Psychic!
+       [battle] FERALIGATR fainted! 
+175s   LUGIA 255/255 vs SLOWBRO 103/202 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will LUGIA do?
+183s   LUGIA 255/255 vs SLOWBRO 12/202 (turn 2)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+193s   LUGIA 255/255 vs SLOWBRO 103/202 (turn 3)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will LUGIA do?
+201s   LUGIA 255/255 vs SLOWBRO 7/202 (turn 4)
+       [battle] A critical hit!
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] LUGIA gained 2107 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will LUGIA do?
+216s   LUGIA 255/255 vs XATU 171/171 (turn 5)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s XATU restored its health using its Sitrus Berry!
+       [battle] The foe’s XATU used Confuse Ray!
+       [battle] LUGIA became confused!
+       [battle] What will LUGIA do?
+225s   LUGIA 255/255 vs XATU 102/171 (turn 6)
+       [battle] The foe’s XATU fainted! 
+       [battle] LUGIA gained 2271 Exp. Points! 
+       [battle] Player defeated Elite Four Will!
+       [battle] I... I can’t...believe it... 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+       [field] Elite Four Will: Even though I was defeated, I won’t change my course.
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+250s screen=overworld
+250s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+250s team: [('HO-OH', 64, '0/234'), ('FERALIGATR', 83, '0/249'), ('LUGIA', 73, '255/255'), ('MEWTWO', 74, '254/254'), ('GRAVELER', 78, '179/179')]
+250s money: 188025
+267s save: True

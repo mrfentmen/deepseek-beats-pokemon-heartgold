@@ -1,0 +1,123 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('FERALIGATR', 96, '234/286'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+4s adjacent: (6, 11)
+7s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will FERALIGATR do?
+56s   FERALIGATR 234/286 vs WEAVILE 177/177 (turn 1)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] FERALIGATR gained 2643 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] What will FERALIGATR do?
+97s   FERALIGATR 234/286 vs HONCHKROW 221/221 (turn 2)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HONCHKROW used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+121s   FERALIGATR 234/286 vs HONCHKROW 4/221 (turn 3)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+146s   FERALIGATR 234/286 vs HONCHKROW 221/221 (turn 4)
+       [battle] The foe’s HONCHKROW used Drill Peck!
+       [battle] FERALIGATR used Cut!
+       [battle] What will FERALIGATR do?
+166s   FERALIGATR 182/286 vs HONCHKROW 130/221 (turn 5)
+       [battle] FERALIGATR used Cut!
+       [battle] The foe’s HONCHKROW used Whirlwind!
+       [battle] LUGIA was dragged out! 
+       [battle] LUGIA is exerting its Pressure!
+       [battle] What will LUGIA do?
+193s   LUGIA 282/282 vs HONCHKROW 44/221 (turn 6)
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] FERALIGATR gained 1281 Exp. Points! 
+       [battle] LUGIA gained 1281 Exp. Points! 
+       [battle] Elite Four Karen sent out SPIRITOMB!
+       [battle] The foe’s SPIRITOMB is exerting its Pressure!
+       [battle] What will LUGIA do?
+234s   LUGIA 282/282 vs SPIRITOMB 152/152 (turn 7)
+       [battle] LUGIA used Aeroblast!
+       [battle] A critical hit!
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] LUGIA gained 2232 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will LUGIA do?
+275s   LUGIA 282/282 vs ABSOL 171/171 (turn 8)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s ABSOL used Night Slash!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+300s   LUGIA 208/282 vs ABSOL 18/171 (turn 9)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] LUGIA gained 2311 Exp. Points! 
+       [battle] Elite Four Karen sent out UMBREON!
+       [battle] What will LUGIA do?
+328s   LUGIA 208/282 vs UMBREON 214/214 (turn 10)
+       [battle] LUGIA used Fly!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+361s   LUGIA 208/282 vs UMBREON 144/214 (turn 11)
+       [battle] The foe’s UMBREON restored its health using its Sitrus Berry!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+396s   LUGIA 208/282 vs UMBREON 145/214 (turn 12)
+       [battle] The attack of the foe’s UMBREON missed!
+       [battle] LUGIA used Fly!
+       [battle] LUGIA’s attack missed!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+430s   LUGIA 38/282 vs UMBREON 145/214 (turn 13)
+481s   heal-item item:23 on LUGIA True used item:23 on mon:2f42f91f.58e26295: It’s super effective!
+481s   LUGIA 102/282 vs UMBREON 145/214 (turn 14)
+       [battle] LUGIA used Fly!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+508s   LUGIA 102/282 vs UMBREON 102/214 (turn 15)
+       [battle] LUGIA used Fly!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+539s   LUGIA 102/282 vs UMBREON 71/214 (turn 16)
+       [battle] A critical hit!
+       [battle] The foe’s UMBREON fainted! 
+       [battle] LUGIA gained 2701 Exp. Points! 
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will LUGIA do?
+597s   LUGIA 102/282 vs HOUNDOOM 186/186 (turn 17)
+       [battle] LUGIA used Fly!
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] LUGIA gained 2754 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+     [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+672s screen=overworld
+672s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+672s team: [('FERALIGATR', 96, '182/286'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '102/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+672s money: 95749
+707s save: True
+EXIT=0

@@ -1,0 +1,12 @@
+     0s start: Lake of Rage (536,90)
+    40s   fly Viridian City: True landed in Viridian City (flew via Indigo Plateau: Fly only reaches the other region from there)
+   101s go: True arrived at 37,10 on DIGLETT’s Cave (Diglett Cave) (took warp:2 at 1050,192 (Route 2) → Route 2 (Route 2 Southeast Gatehouse) (5,12); took warp:0 at 5,2 (Route 2 | err: {} | pos: Viridian City (1032,263)
+   101s after ok settle: DIGLETT’s Cave (Diglett Cave) (37,10)
+   101s PRE-END: overworld DIGLETT’s Cave (Diglett Cave) (37,10)
+   101s interact: ["person:0 = middle-aged man at 3,2", "item:2 = item ball at 10,58", "item:3 = item ball at 23,75"]
+   101s   EXIT: warp:7 at 37,10 (here) → Route 2 (Route 2 East) (1048,137) (step on it, then press south)
+   101s   EXIT: warp:6 at 43,6 (6 east, 4 north) → DIGLETT’s Cave (Diglett Cave) (10,38)
+   101s   EXIT: warp:0 at 4,6 (33 west, 4 north) → Route 11 (1354,302) (step on it, then press south) [requires_intermediate_warp]
+   101s   EXIT: warp:1 at 4,4 (33 west, 6 north) → DIGLETT’s Cave (Diglett Cave) (34,86) [requires_intermediate_warp]
+   101s   EXIT: warp:5 at 10,37 (27 west, 27 south) → DIGLETT’s Cave (Diglett Cave) (43,6) (double door with warp:4: the same doorway, test it once) (step on it, then
+   101s   EXIT: warp:4 at 10,38 (27 west, 28 south) → DIGLETT’s Cave (Diglett Cave) (43,6) (double door with warp:5: the same doorway, test it once) (step on it, then

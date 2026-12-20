@@ -1,0 +1,15 @@
+[   0] at overworld Route 27 (770,395) -> goto Route 26
+[ 287]   goto Route 26 ok: arrived at 896,405; used Surf at 852,399; used Surf at 873,405
+[ 287] now: overworld Route 26 (896,405)
+[ 287] exits: ["exit:west \u2192 Route 27 along 896,393..415 (nearest 896,405: here) (partly over water)", "warp:1 at 907,365 (11 east, 40 north) \u2192 Route 26 (Route 26 Week Siblings House) (7,14)", "warp:0 at 923,345 (27 east, 60 north) \u2192 Route 26 (Route 26 North House) (4,8)", "warp:2 at 909,296 (13 east, 109 north) \u2192 Route 26 (Route 22 Pokemon League Reception Gate) (11,23) (double door with warp:3: the same doorway, test it once)", "warp:3 at 910,296 (14 east, 109 north) \u2192 Route 26 (Route 22 Pokemon League Reception Gate) (11,23) (double door with warp:2: the same doorway, test it once
+[ 287] at overworld Route 26 (896,405) -> goto Route 28
+[ 530]   goto Route 28 ok: arrived at 887,266 on Route 28 (took warp:3 at 910,296 (Route 26) → Route 26 (Route 22 Pokemon League Receptio
+[ 530] now: overworld Route 28 (887,266)
+[ 530] exits: ["warp:0 at 887,266 (here) \u2192 Route 26 (Route 22 Pokemon League Reception Gate) (1,8) (double door with warp:1: the same doorway, test it once) (step on it, then press east)", "warp:1 at 887,267 (1 south) \u2192 Route 26 (Route 22 Pokemon League Reception Gate) (1,8) (double door with warp:0: the same doorway, test it once) (step on it, then press east)", "warp:2 at 851,263 (36 west, 3 north) \u2192 Route 28 (Route 28 House) (4,8) [requires_intermediate_warp]", "exit:west \u2192 Mt. Silver (Mount Silver) along 832,266..277 (nearest 832,266: 55 west)"]
+[ 530] at overworld Route 28 (887,266) -> goto Mt. Silver
+[ 683]   goto Mt. Silver ok: arrived at 831,277
+[ 683] now: overworld Mt. Silver (Mount Silver) (831,277)
+[ 683] exits: ["exit:east \u2192 Route 28 along 831,266..277 (nearest 831,277: here)", "warp:1 at 820,265 (11 west, 12 north) \u2192 Mt. Silver (Mount Silver Pokecenter 1F) (8,19)", "warp:0 at 811,260 (20 west, 17 north) \u2192 Mt. Silver Cave (Mount Silver Cave 1F) (40,61)"]
+[ 683] FINAL: overworld Mt. Silver (Mount Silver) (831,277) [('FERALIGATR', 96, '275/286'), ('MEWTWO', 91, '328/328'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+[ 716] save: True
+EXIT=0

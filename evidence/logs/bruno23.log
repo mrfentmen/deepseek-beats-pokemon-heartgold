@@ -1,0 +1,83 @@
+0s start Pokémon League (Pokemon League Bruno Room) 6 16 | team: [('FERALIGATR', 96, '118/286'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Bruno (trainer, not beaten) at 6,10
+3s adjacent: (6, 11)
+6s interact: True now: dialogue:field
+     [field] Elite Four Bruno: You will bow down to our overwhelming power!
+     [field] Elite Four Bruno: overwhelming power! Hoo hah!
+     [battle] You are challenged by Elite Four Bruno! 
+     [battle] Elite Four Bruno sent out HITMONTOP!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+53s   FERALIGATR 118/286 vs HITMONTOP 152/152 (turn 1)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HITMONTOP fainted! 
+       [battle] FERALIGATR gained 1833 Exp. Points! 
+       [battle] Elite Four Bruno sent out HITMONLEE!
+       [battle] What will FERALIGATR do?
+92s   FERALIGATR 118/286 vs HITMONLEE 150/150 (turn 2)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HITMONLEE fainted! 
+       [battle] FERALIGATR gained 1816 Exp. Points! 
+       [battle] Elite Four Bruno sent out HITMONCHAN!
+       [battle] What will FERALIGATR do?
+131s   FERALIGATR 118/286 vs HITMONCHAN 150/150 (turn 3)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HITMONCHAN fainted! 
+       [battle] FERALIGATR gained 1830 Exp. Points! 
+       [battle] Elite Four Bruno sent out MACHAMP!
+       [battle] What will FERALIGATR do?
+169s   FERALIGATR 118/286 vs MACHAMP 208/208 (turn 4)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s MACHAMP used DynamicPunch!
+       [battle] FERALIGATR became confused!
+       [battle] What will FERALIGATR do?
+196s   FERALIGATR 45/286 vs MACHAMP 45/208 (turn 5)
+240s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295: Elite Four Bruno used
+240s   FERALIGATR 286/286 vs MACHAMP 208/208 (turn 6)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s MACHAMP used DynamicPunch!
+       [battle] FERALIGATR became confused!
+       [battle] What will FERALIGATR do?
+272s   FERALIGATR 220/286 vs MACHAMP 34/208 (turn 7)
+       [battle] FERALIGATR is confused!
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s MACHAMP fainted! 
+       [battle] FERALIGATR gained 2646 Exp. Points! 
+       [battle] Elite Four Bruno sent out LUCARIO!
+       [battle] What will FERALIGATR do?
+313s   FERALIGATR 220/286 vs LUCARIO 182/182 (turn 8)
+       [battle] FERALIGATR is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s LUCARIO used Close Combat!
+       [battle] The foe’s LUCARIO’s Defense fell!
+       [battle] The foe’s LUCARIO’s Sp. Def fell!
+       [battle] What will FERALIGATR do?
+342s   FERALIGATR 108/286 vs LUCARIO 182/182 (turn 9)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s LUCARIO fainted! 
+       [battle] FERALIGATR gained 2797 Exp. Points! 
+       [battle] Elite Four Bruno sent out HARIYAMA!
+       [battle] Fight as hard as you can ’til you faint! 
+       [battle] What will FERALIGATR do?
+395s   FERALIGATR 108/286 vs HARIYAMA 269/269 (turn 10)
+       [battle] FERALIGATR snapped out of confusion!
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s HARIYAMA restored its health using its Sitrus Berry!
+       [battle] The foe’s HARIYAMA used Low Kick!
+       [battle] What will FERALIGATR do?
+436s   FERALIGATR 60/286 vs HARIYAMA 137/269 (turn 11)
+483s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+483s   FERALIGATR 234/286 vs HARIYAMA 137/269 (turn 12)
+       [battle] The foe’s HARIYAMA fainted! 
+       [battle] FERALIGATR gained 2443 Exp. Points! 
+       [battle] Player defeated Elite Four Bruno!
+       [battle] Why?! ...How could we lose? 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Bruno: Having lost, I have no right to say anything...
+     [field] Elite Four Bruno: Go face your next challenge!
+547s screen=overworld
+547s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Bruno Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+547s team: [('FERALIGATR', 96, '234/286'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+547s money: 89989
+588s save: True
+EXIT=0

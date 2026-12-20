@@ -1,0 +1,222 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 79, '181/181'), ('MEWTWO', 78, '272/272'), ('LUGIA', 75, '262/262'), ('HO-OH', 70, '255/255'), ('FERALIGATR', 85, '254/254'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+20s   GRAVELER 181/181 vs WEAVILE 177/177 (turn 1)
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 1321 Exp. Points! 
+       [battle] HO-OH gained 1321 Exp. Points! 
+       [battle] HO-OH grew to Lv. 71! 
+     HO-OH Lv71: Max HP 259 (+4), Attack 215 (+3), Defense 145 (+1), Sp. Atk 212 (+3), Sp. Def 235 (+3), Speed 154 (+2)
+     HO-OH Lv71: Max HP 259 (+4), Attack 215 (+3), Defense 145 (+1), Sp. Atk 212 (+3), Sp. Def 235 (+3), Speed 154 (+2)
+    YES/NO: Make it forget another move?
+       [battle] Which move should be forgotten?
+       [battle] Should this Pokémon give up on learning this new move?
+       [battle] HO-OH did not learn Recover. 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+54s   GRAVELER 145/181 vs ABSOL 171/171 (turn 1)
+       [battle] The foe’s ABSOL used Detect!
+       [battle] The foe’s ABSOL protected itself!
+       [battle] GRAVELER used Rock Smash!
+       [battle] The foe’s ABSOL protected itself!
+       [battle] What will GRAVELER do?
+58s   GRAVELER 145/181 vs ABSOL 171/171 (turn 2)
+       [battle] All Pokémon hearing the song will faint in three turns!
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s perish count fell to 3!
+       [battle] GRAVELER’s perish count fell to 3!
+       [battle] What will GRAVELER do?
+67s   GRAVELER 145/181 vs ABSOL 65/171 (turn 3)
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 1155 Exp. Points! 
+       [battle] HO-OH gained 1155 Exp. Points! 
+       [battle] GRAVELER’s perish count fell to 2!
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+84s   GRAVELER 92/181 vs HOUNDOOM 186/186 (turn 4)
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] GRAVELER fainted! 
+96s   MEWTWO 272/272 vs HOUNDOOM 186/186 (turn 1)
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] MEWTWO gained 1377 Exp. Points! 
+       [battle] HO-OH gained 1377 Exp. Points! 
+       [battle] Elite Four Karen sent out SPIRITOMB!
+       [battle] The foe’s SPIRITOMB is exerting its Pressure!
+       [battle] What will MEWTWO do?
+114s   MEWTWO 272/272 vs SPIRITOMB 152/152 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Curse!
+       [battle] The foe’s SPIRITOMB cut its own HP and laid a curse on MEWTWO!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+123s   MEWTWO 204/272 vs SPIRITOMB 23/152 (turn 3)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] MEWTWO used Rock Slide!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+133s   MEWTWO 136/272 vs SPIRITOMB 94/152 (turn 4)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO became confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+140s   MEWTWO 68/272 vs SPIRITOMB 40/152 (turn 5)
+154s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295
+154s   MEWTWO 204/272 vs SPIRITOMB 40/152 (turn 6)
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] MEWTWO gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] Elite Four Karen sent out UMBREON!
+       [battle] What will MEWTWO do?
+170s   MEWTWO 136/272 vs UMBREON 214/214 (turn 7)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+178s   MEWTWO 68/272 vs UMBREON 161/214 (turn 8)
+196s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: MEWTWO is afflicted b
+196s   MEWTWO 22/272 vs UMBREON 161/214 (turn 9)
+215s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: It’s super effective!
+215s   MEWTWO 42/272 vs UMBREON 161/214 (turn 10)
+233s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: It’s super effective!
+233s   MEWTWO 34/272 vs UMBREON 161/214 (turn 11)
+252s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: It’s super effective!
+252s   MEWTWO 42/272 vs UMBREON 161/214 (turn 12)
+270s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: It’s super effective!
+270s   MEWTWO 36/272 vs UMBREON 161/214 (turn 13)
+286s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295: MEWTWO is afflicted b
+286s   MEWTWO 204/272 vs UMBREON 161/214 (turn 14)
+       [battle] The foe’s UMBREON used Sucker Punch!
+       [battle] But it failed!
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+292s   MEWTWO 136/272 vs UMBREON 161/214 (turn 15)
+       [battle] The foe’s UMBREON used Sucker Punch!
+       [battle] But it failed!
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+298s   MEWTWO 68/272 vs UMBREON 161/214 (turn 16)
+314s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295
+314s   MEWTWO 204/272 vs UMBREON 161/214 (turn 17)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+321s   MEWTWO 136/272 vs UMBREON 161/214 (turn 18)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+329s   MEWTWO 68/272 vs UMBREON 161/214 (turn 19)
+344s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295
+344s   MEWTWO 204/272 vs UMBREON 161/214 (turn 20)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def won’t go higher!
+       [battle] The foe’s UMBREON used Confuse Ray!
+       [battle] MEWTWO became confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+351s   MEWTWO 136/272 vs UMBREON 161/214 (turn 21)
+       [battle] The foe’s UMBREON used Sucker Punch!
+       [battle] But it failed!
+       [battle] MEWTWO is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+358s   MEWTWO 31/272 vs UMBREON 161/214 (turn 22)
+373s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295
+373s   MEWTWO 204/272 vs UMBREON 161/214 (turn 23)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def won’t go higher!
+       [battle] The foe’s UMBREON used Confuse Ray!
+       [battle] MEWTWO is already confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+380s   MEWTWO 136/272 vs UMBREON 161/214 (turn 24)
+       [battle] MEWTWO is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s UMBREON used Confuse Ray!
+       [battle] MEWTWO is already confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+388s   MEWTWO 30/272 vs UMBREON 161/214 (turn 25)
+402s   heal-item item:25 on MEWTWO True used item:25 on mon:ba58a395.58e26295
+402s   MEWTWO 162/272 vs UMBREON 161/214 (turn 26)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed won’t go lower!
+       [battle] The foe’s UMBREON’s Attack won’t go higher!
+       [battle] The foe’s UMBREON’s Defense won’t go higher!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+412s   MEWTWO 94/272 vs UMBREON 161/214 (turn 27)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed won’t go lower!
+       [battle] The foe’s UMBREON’s Attack won’t go higher!
+       [battle] The foe’s UMBREON’s Defense won’t go higher!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+421s   MEWTWO 26/272 vs UMBREON 161/214 (turn 28)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed won’t go lower!
+       [battle] The foe’s UMBREON’s Attack won’t go higher!
+       [battle] The foe’s UMBREON’s Defense won’t go higher!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] MEWTWO fainted! 
+437s   LUGIA 262/262 vs UMBREON 161/214 (turn 1)
+       [battle] The foe’s UMBREON restored its health using its Sitrus Berry!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed won’t go lower!
+       [battle] The foe’s UMBREON’s Attack won’t go higher!
+       [battle] The foe’s UMBREON’s Defense won’t go higher!
+       [battle] What will LUGIA do?
+449s   LUGIA 262/262 vs UMBREON 60/214 (turn 2)
+       [battle] The foe’s UMBREON fainted! 
+       [battle] LUGIA gained 1350 Exp. Points! 
+       [battle] HO-OH gained 1350 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will LUGIA do?
+466s   LUGIA 262/262 vs HONCHKROW 221/221 (turn 3)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s HONCHKROW used Thunder Wave!
+       [battle] LUGIA is paralyzed! It may be unable to move!
+       [battle] You’re no ordinary Trainer to have gotten this far. 
+       [battle] What will LUGIA do?
+476s   LUGIA 262/262 vs HONCHKROW 74/221 (turn 4)
+       [battle] LUGIA gained 1281 Exp. Points! 
+       [battle] HO-OH gained 1281 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+505s screen=overworld
+505s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+505s team: [('GRAVELER', 79, '0/181'), ('MEWTWO', 78, '0/272'), ('LUGIA', 75, '210/262'), ('HO-OH', 71, '259/259'), ('FERALIGATR', 85, '254/254'), ('DONPHAN', 50, '154/154')]
+505s money: 152885
+523s save: True

@@ -1,0 +1,2 @@
+     0s START Cerulean Cave (Cerulean Cave 1F) 49 31 | team: [('FERALIGATR', 81, '243/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | money: 164505
+   214s   battle err TimeoutError('timed out')

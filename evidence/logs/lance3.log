@@ -1,0 +1,142 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 84, '251/251'), ('MEWTWO', 76, '0/263'), ('LUGIA', 74, '204/259'), ('HO-OH', 68, '248/248'), ('GRAVELER', 78, '89/179'), ('TOGETIC', 46, '117/117')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+5s adjacent: None
+5s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+26s   FERALIGATR 251/251 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+36s   FERALIGATR 185/251 vs SALAMENCE 88/240 (turn 2)
+       [battle] FERALIGATR’s attack missed!
+       [battle] The foe’s SALAMENCE used Rest!
+       [battle] The foe’s SALAMENCE went to sleep!
+       [battle] The foe’s SALAMENCE regained health!
+       [battle] The foe’s SALAMENCE’s Lum Berry woke it up!
+       [battle] What will FERALIGATR do?
+45s   FERALIGATR 185/251 vs SALAMENCE 240/240 (turn 3)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+54s   FERALIGATR 113/251 vs SALAMENCE 88/240 (turn 4)
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+       [battle] What will FERALIGATR do?
+71s   FERALIGATR 113/251 vs GYARADOS 227/227 (turn 5)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+77s   FERALIGATR 113/251 vs GYARADOS 172/227 (turn 6)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+84s   FERALIGATR 113/251 vs GYARADOS 113/227 (turn 7)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+91s   FERALIGATR 66/251 vs GYARADOS 36/227 (turn 8)
+       [battle] Champion Lance used one Full Restore!
+       [battle] FERALIGATR used Surf!
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+104s   FERALIGATR 66/251 vs GYARADOS 56/227 (turn 9)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR flinched!
+       [battle] What will FERALIGATR do?
+109s   FERALIGATR 18/251 vs GYARADOS 56/227 (turn 10)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR fainted! 
+121s   LUGIA 204/259 vs GYARADOS 56/227 (turn 1)
+       [battle] LUGIA used Fly!
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] LUGIA gained 1558 Exp. Points! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] Champion Lance sent out GARCHOMP!
+       [battle] What will LUGIA do?
+141s   LUGIA 116/259 vs GARCHOMP 259/259 (turn 2)
+       [battle] LUGIA flew up high!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] What will LUGIA do?
+151s   LUGIA 16/259 vs GARCHOMP 181/259 (turn 3)
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+       [battle] LUGIA used Fly!
+       [battle] LUGIA’s attack missed!
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] LUGIA fainted! 
+172s   HO-OH 248/248 vs GARCHOMP 181/259 (turn 1)
+       [battle] The foe’s GARCHOMP snapped out of confusion!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] HO-OH used Extrasensory!
+       [battle] What will HO-OH do?
+182s   HO-OH 91/248 vs GARCHOMP 122/259 (turn 2)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] HO-OH fainted! 
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+197s   GRAVELER 89/179 vs GARCHOMP 122/259 (turn 1)
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] GRAVELER used Strength!
+       [battle] What will GRAVELER do?
+205s   GRAVELER 89/179 vs GARCHOMP 26/259 (turn 2)
+       [battle] The foe’s GARCHOMP fainted! 
+       [battle] GRAVELER gained 3363 Exp. Points! 
+       [battle] GRAVELER used Strength!
+       [battle] But there was no target...
+       [battle] Champion Lance sent out DRAGONITE!
+       [battle] What will GRAVELER do?
+221s   GRAVELER 89/179 vs DRAGONITE 244/244 (turn 3)
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] GRAVELER fainted! 
+235s   TOGETIC 117/117 vs DRAGONITE 244/244 (turn 1)
+       [battle] The foe’s team became cloaked in a mystical veil!
+       [battle] TOGETIC flew up high!
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The attack of the foe’s DRAGONITE missed!
+       [battle] TOGETIC used Fly!
+       [battle] What will TOGETIC do?
+243s   TOGETIC 117/117 vs DRAGONITE 229/244 (turn 2)
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] TOGETIC flew up high!
+       [battle] The foe’s DRAGONITE used Fire Blast!
+       [battle] The attack of the foe’s DRAGONITE missed!
+       [battle] TOGETIC used Fly!
+       [battle] What will TOGETIC do?
+256s   TOGETIC 26/117 vs DRAGONITE 214/244 (turn 3)
+       [battle] TOGETIC fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10080 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+288s screen=overworld
+288s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+288s team: [('FERALIGATR', 84, '251/251'), ('MEWTWO', 76, '263/263'), ('LUGIA', 74, '259/259'), ('HO-OH', 68, '248/248'), ('GRAVELER', 78, '179/179'), ('TOGETIC', 46, '117/117')]
+288s money: 144605
+306s save: True

@@ -1,0 +1,101 @@
+0s   MEWTWO 325/325 vs SALAMENCE 240/240
+22s       [battle] MEWTWO used Psychic!
+22s       [battle] The foe’s SALAMENCE is fast asleep.
+22s       [battle] What will MEWTWO do?
+22s   MEWTWO 325/325 vs SALAMENCE 18/240
+56s       [battle] Champion Lance used one Full Restore!
+56s       [battle] MEWTWO used Psychic!
+56s       [battle] What will MEWTWO do?
+56s   MEWTWO 325/325 vs SALAMENCE 27/240
+89s       [battle] MEWTWO used Psychic!
+89s       [battle] The foe’s SALAMENCE fainted! 
+89s       [battle] FERALIGATR gained 1681 Exp. Points! 
+89s       [battle] MEWTWO gained 1681 Exp. Points! 
+89s       [battle] Champion Lance sent out GARCHOMP!
+89s       [battle] What will MEWTWO do?
+89s   MEWTWO 325/325 vs GARCHOMP 259/259
+111s       [battle] MEWTWO used Psychic!
+111s       [battle] The foe’s GARCHOMP’s Sp. Def fell!
+111s       [battle] The foe’s GARCHOMP used Swords Dance!
+111s       [battle] The foe’s GARCHOMP’s Attack sharply rose!
+111s       [battle] What will MEWTWO do?
+111s   MEWTWO 325/325 vs GARCHOMP 73/259
+141s       [battle] MEWTWO used Psychic!
+141s       [battle] The foe’s GARCHOMP fainted! 
+141s       [battle] MEWTWO gained 3363 Exp. Points! 
+141s       [battle] Champion Lance sent out CHARIZARD!
+141s       [battle] What will MEWTWO do?
+141s   MEWTWO 325/325 vs CHARIZARD 204/204
+190s       [battle] MEWTWO used Rock Slide!
+190s       [battle] It’s super effective!
+190s       [battle] The foe’s CHARIZARD fainted! 
+190s       [battle] MEWTWO gained 3045 Exp. Points! 
+190s       [battle] Champion Lance sent out DRAGONITE!
+190s       [battle] What will MEWTWO do?
+190s   MEWTWO 325/325 vs DRAGONITE 244/244
+247s       [battle] A critical hit!
+247s       [battle] The foe’s DRAGONITE fainted! 
+247s       [battle] MEWTWO gained 3502 Exp. Points! 
+247s       [battle] Champion Lance sent out GYARADOS!
+247s       [battle] The foe’s GYARADOS’s Intimidate cuts MEWTWO’s  Attack!
+247s       [battle] What will MEWTWO do?
+247s   MEWTWO 325/325 vs GYARADOS 227/227
+273s       [battle] MEWTWO used Psychic!
+273s       [battle] The foe’s GYARADOS used Thunder Wave!
+273s       [battle] MEWTWO is paralyzed! It may be unable to move!
+273s       [battle] What will MEWTWO do?
+273s   MEWTWO 325/325 vs GYARADOS 11/227
+310s       [battle] Champion Lance used one Full Restore!
+310s       [battle] MEWTWO used Psychic!
+310s       [battle] What will MEWTWO do?
+310s   MEWTWO 325/325 vs GYARADOS 25/227
+352s       [battle] Champion Lance used one Full Restore!
+352s       [battle] MEWTWO used Psychic!
+352s       [battle] What will MEWTWO do?
+352s   MEWTWO 325/325 vs GYARADOS 7/227
+395s       [battle] The foe’s GYARADOS used Waterfall!
+395s       [battle] MEWTWO used Psychic!
+395s       [battle] The foe’s GYARADOS fainted! 
+395s       [battle] MEWTWO gained 3117 Exp. Points! 
+395s       [battle] MEWTWO grew to Lv. 91! 
+396s press a: press_to_continue:level_up_stats True
+415s press a: press_to_continue:level_up_stats True
+415s   MEWTWO 243/328 vs ALTARIA 214/214
+445s       [battle] The foe’s ALTARIA used Double Team!
+445s       [battle] The foe’s ALTARIA’s evasiveness rose!
+445s       [battle] MEWTWO used Rock Slide!
+445s       [battle] It’s super effective!
+445s       [battle] I never give up, no matter what. You must be the same? 
+445s       [battle] What will MEWTWO do?
+445s   MEWTWO 243/328 vs ALTARIA 98/214
+465s       [battle] All Pokémon hearing the song will faint in three turns!
+465s       [battle] MEWTWO used Rock Slide!
+465s       [battle] The foe’s ALTARIA avoided the attack!
+465s       [battle] The foe’s ALTARIA’s perish count fell to 3!
+465s       [battle] MEWTWO’s perish count fell to 3!
+465s       [battle] What will MEWTWO do?
+465s   MEWTWO 243/328 vs ALTARIA 98/214
+482s       [battle] The foe’s ALTARIA used DragonBreath!
+482s       [battle] MEWTWO is paralyzed! It can’t move!
+482s       [battle] The foe’s ALTARIA’s perish count fell to 2!
+482s       [battle] MEWTWO’s perish count fell to 2!
+482s       [battle] What will MEWTWO do?
+482s   MEWTWO 209/328 vs ALTARIA 98/214
+499s       [battle] The foe’s ALTARIA used DragonBreath!
+499s       [battle] MEWTWO is paralyzed! It can’t move!
+499s       [battle] The foe’s ALTARIA’s perish count fell to 1!
+499s       [battle] MEWTWO’s perish count fell to 1!
+499s       [battle] What will MEWTWO do?
+499s   MEWTWO 173/328 vs ALTARIA 98/214
+562s       [battle] It’s super effective!
+562s       [battle] The foe’s ALTARIA fainted! 
+562s       [battle] MEWTWO gained 2940 Exp. Points! 
+562s       [battle] Player defeated Champion Lance!
+562s       [battle] ...It’s over. But it’s an odd feeling. I’m not angry that I lost. In fact, I feel happy. Happy that I witnessed
+562s       [battle] BOND got $15000 for winning! Sent some to Mom! 
+562s OVERWORLD Pokémon League (Pokemon League Lance Room) (6,8)
+562s FINAL kind: overworld | pos: Pokémon League (Pokemon League Lance Room) (6,8)
+562s team: [('FERALIGATR', 96, '168/286'), ('MEWTWO', 91, '137/328'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+562s money: 106999
+566s save: False
+EXIT=0

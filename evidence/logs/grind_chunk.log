@@ -1,0 +1,31 @@
+    0s START Cerulean Cave (Cerulean Cave 1F) 49 31 | team: [('FERALIGATR', 81, '243/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')]
+   29s battle#1 PRIMEAPE 38 | team: [('FERALIGATR', 81, '243/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 54
+   59s battle#2 WOBBUFFET 37 | team: [('FERALIGATR', 81, '243/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 53
+   88s battle#3 PARASECT 38 | team: [('FERALIGATR', 81, '243/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 52
+  111s battle#4 DITTO 40 | team: [('FERALIGATR', 81, '242/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 51
+  138s battle#5 PARASECT 38 | team: [('FERALIGATR', 81, '240/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 50
+  154s   saved
+  180s battle#6 PARASECT 38 | team: [('FERALIGATR', 81, '239/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 49
+  205s battle#7 MACHOKE 39 | team: [('FERALIGATR', 81, '237/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 48
+  232s battle#8 DITTO 39 | team: [('FERALIGATR', 81, '234/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 47
+  256s battle#9 ELECTRODE 40 | team: [('FERALIGATR', 81, '233/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 46
+  281s battle#10 GOLBAT 38 | team: [('FERALIGATR', 81, '233/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 45
+  297s   saved
+  326s battle#11 PARASECT 38 | team: [('FERALIGATR', 81, '230/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 44
+  350s battle#12 MACHOKE 39 | team: [('FERALIGATR', 81, '229/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 43
+  350s END battles=12 | team: [('FERALIGATR', 81, '229/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | heal_needed: False
+    0s START Cerulean Cave (Cerulean Cave 1F) 49 30 | team: [('FERALIGATR', 81, '229/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')]
+   30s battle#1 PRIMEAPE 38 | team: [('FERALIGATR', 81, '227/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 42
+   63s battle#2 PARASECT 38 | team: [('FERALIGATR', 81, '225/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 41
+   90s battle#3 MACHOKE 39 | team: [('FERALIGATR', 81, '223/243'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 40
+  118s battle#4 GOLBAT 38 | team: [('FERALIGATR', 82, '226/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 39
+  145s battle#5 PRIMEAPE 38 | team: [('FERALIGATR', 82, '223/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 38
+  162s   saved
+  188s battle#6 WOBBUFFET 37 | team: [('FERALIGATR', 82, '222/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 37
+  218s battle#7 PARASECT 38 | team: [('FERALIGATR', 82, '219/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 36
+  245s battle#8 PARASECT 38 | team: [('FERALIGATR', 82, '217/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 35
+  271s battle#9 MACHOKE 39 | team: [('FERALIGATR', 82, '215/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 34
+  297s battle#10 ELECTRODE 40 | team: [('FERALIGATR', 82, '213/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 33
+  314s   saved
+  344s battle#11 MACHOKE 39 | team: [('FERALIGATR', 82, '210/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | pp 32
+  344s END battles=11 | team: [('FERALIGATR', 82, '210/246'), ('HO-OH', 61, '224/224'), ('GRAVELER', 77, '177/177'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242')] | heal_needed: False

@@ -1,0 +1,41 @@
+0s start Pokémon League (Pokemon League Koga Room) 7 3 | team: [('FERALIGATR', 83, '249/249'), ('MEWTWO', 73, '250/250'), ('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('HO-OH', 64, '0/234')]
+0s target: person:0 Elite Four Koga (trainer, not beaten) at 6,11
+3s adjacent: (6, 12)
+4s interact: True now: dialogue:field
+   [battle] You are challenged by Elite Four Koga! 
+   [battle] Elite Four Koga sent out SKUNTANK!
+   [battle] Go! FERALIGATR!
+   [battle] What will FERALIGATR do?
+26s screen=battle_command
+26s   FERALIGATR 249/249 vs SKUNTANK 214/214 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] A critical hit!
+       [battle] The foe’s SKUNTANK fainted! 
+       [battle] FERALIGATR gained 2731 Exp. Points! 
+       [battle] Elite Four Koga sent out TOXICROAK!
+       [battle] What will FERALIGATR do?
+48s   FERALIGATR 207/249 vs TOXICROAK 187/187 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Surf  useless!
+       [battle] The foe’s TOXICROAK used Swagger!
+       [battle] FERALIGATR’s Attack sharply rose!
+       [battle] FERALIGATR became confused!
+       [battle] What will FERALIGATR do?
+54s   FERALIGATR 207/249 vs TOXICROAK 187/187 (turn 3)
+       [battle] FERALIGATR is confused!
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Waterfall  useless!
+       [battle] The foe’s TOXICROAK used Cross Chop!
+       [battle] A critical hit!
+       [battle] What will FERALIGATR do?
+65s   FERALIGATR 75/249 vs TOXICROAK 187/187 (turn 4)
+       [battle] FERALIGATR snapped out of confusion!
+       [battle] FERALIGATR used Ice Fang!
+       [battle] The foe’s TOXICROAK used Gunk Shot!
+       [battle] FERALIGATR fainted! 
+79s screen=party:battle_replace_fainted
+181s screen=overworld
+181s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Koga Room)', 'x': 6, 'y': 12, 'facing': 'north', 'movement': 'walk', 'height': 0}
+181s team: [('FERALIGATR', 83, '0/249'), ('MEWTWO', 73, '250/250'), ('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('HO-OH', 64, '0/234')]
+181s money: 191025
+197s save: True

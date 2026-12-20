@@ -1,0 +1,46 @@
+walk: True arrived at 6,12
+interact: True
+   [battle] You are challenged by Elite Four Koga! 
+   [battle] Elite Four Koga sent out SKUNTANK!
+   [battle] Go! FERALIGATR!
+   [battle] What will FERALIGATR do?
+22s screen=battle_command
+    [battle_command] FERALIGATR 246/246 vs SKUNTANK 214/214 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SKUNTANK used Toxic!
+       [battle] FERALIGATR was badly poisoned!
+       [battle] FERALIGATR is hurt by poison!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 231/246 vs SKUNTANK 46/214 (turn 2)
+       [battle] Elite Four Koga used one Full Restore!
+       [battle] FERALIGATR used Surf!
+       [battle] FERALIGATR is hurt by poison!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 201/246 vs SKUNTANK 54/214 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SKUNTANK fainted! 
+       [battle] FERALIGATR gained 2731 Exp. Points! 
+       [battle] FERALIGATR is hurt by poison!
+       [battle] Elite Four Koga sent out TOXICROAK!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 156/246 vs TOXICROAK 187/187 (turn 4)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Surf  useless!
+       [battle] The foe’s TOXICROAK used Swagger!
+       [battle] The attack of the foe’s TOXICROAK missed!
+       [battle] FERALIGATR is hurt by poison!
+       [battle] What will FERALIGATR do?
+       Surf is useless here; blocked for this battle
+    [battle_command] FERALIGATR 96/246 vs TOXICROAK 187/187 (turn 5)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Waterfall  useless!
+       [battle] The foe’s TOXICROAK used Gunk Shot!
+       [battle] FERALIGATR is hurt by poison!
+       [battle] FERALIGATR fainted! 
+       Waterfall is useless here; blocked for this battle
+77s screen=party:battle_replace_fainted
+396s screen=overworld
+396s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Koga Room)', 'x': 6, 'y': 12, 'facing': 'north', 'movement': 'walk', 'height': 0}
+team: [('FERALIGATR', 82, '0/246'), ('LUGIA', 72, '63/251'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '0/227')]
+money: 175665
+save: True

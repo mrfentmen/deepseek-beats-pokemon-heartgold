@@ -1,0 +1,56 @@
+[   0] at overworld Mt. Silver Cave (Mount Silver Cave Lower Mountainside) (16,27) -> goto Mount Silver Cave 2F
+[ 289]   goto Mount Silver Cave 2F ok: arrived at 20,22 on Mt. Silver Cave (Mount Silver Cave 2F) (took warp:6 at 32,9 (Mt. Silver Cave (Mount Silver
+[ 289] now: overworld Mt. Silver Cave (Mount Silver Cave 2F) (20,22)
+[ 289] exits: ["warp:0 at 20,22 (here) \u2192 Mt. Silver Cave (Mount Silver Cave 1F) (32,9) (step on it, then press south)", "warp:6 at 20,38 (16 south) \u2192 Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (18,51) (step on it, then press south) [requires_intermediate_warp]", "warp:3 at 38,20 (18 east, 2 north) \u2192 Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (39,31) (step on it, then press east) [requires_intermediate_warp]", "warp:1 at 20,1 (21 north) \u2192 Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (24,12)", "warp:4 at 38,32 (18 east, 10 south) \u2192 Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (39,43) (step on it, then press east) [requires_intermediate_warp]", "warp:5 at 34,38 (14 east, 16 south) \u2192 Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (32,51) (step on it, then press south) [requires_intermediate_warp]", "warp:2 at 38,8 (18 east, 
+[ 289] people: None | off: None
+[ 289] FINAL: overworld Mt. Silver Cave (Mount Silver Cave 2F) (20,22) [('FERALIGATR', 97, '289/289'), ('MEWTWO', 91, '328/328'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+Traceback (most recent call last):
+  File "/tmp/red_climb.py", line 18, in <module>
+    log("save:", g.p.act({"type": "save_game"}, "Save.").get("ok"))
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 39, in act
+    r = call("act", args)
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 17, in call
+    res = m._with_session(
+        lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+    )
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 105, in _with_session
+    return fn()
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 18, in <lambda>
+    lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 78, in _rpc
+    msg, sid = _post(payload, session)
+               ~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 36, in _post
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+EXIT=1

@@ -1,0 +1,5 @@
+55s walk exit:west True {"map": "Route 39", "x": 287, "y": 171, "facing": "west", "movement": "walk", "height": 8} overworld
+55s END pos: {"map": "Route 39", "x": 287, "y": 171, "facing": "west", "movement": "walk", "height": 8} kind: overworld
+55s team: [('FERALIGATR', 34, '106/106'), ('BELLSPROUT', 8, '26/26'), ('TOGEPI', 7, '23/23'), ('GEODUDE', 11, '30/30')] money: 24305
+55s people: null
+55s exits: ["exit:east \u2192 Route 38 along 287,171..190 (nearest 287,171: here)", "warp:0 at 265,164 (22 west, 7 north) \u2192 Route 39 (Route 39 Moomoo Farm House) (6,10) [blocked_by_scene: trigger:0]", "warp:1 at 260,164 (27 west, 7 north) \u2192 Route 39 (Route 39 Moomoo Farm Stable) (7,9) [blocked_by_scene: trigger:0]", "exit:south \u2192 Olivine City along 277..281,223 (nearest 281,223: 6 west, 52 south) [blocked_by_scene: trigger:0]"]

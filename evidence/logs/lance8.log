@@ -1,0 +1,101 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 86, '65/257'), ('MEWTWO', 80, '141/282'), ('LUGIA', 76, '133/266'), ('HO-OH', 76, '138/276'), ('GRAVELER', 79, '90/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+27s   FERALIGATR 65/257 vs SALAMENCE 240/240 (turn 1)
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] FERALIGATR fainted! 
+40s   MEWTWO 141/282 vs SALAMENCE 240/240 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SALAMENCE avoided the attack!
+       [battle] The foe’s SALAMENCE used Shadow Claw!
+       [battle] It’s super effective!
+       [battle] What will MEWTWO do?
+47s   MEWTWO 25/282 vs SALAMENCE 240/240 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE flinched!
+       [battle] What will MEWTWO do?
+54s   MEWTWO 25/282 vs SALAMENCE 98/240 (turn 3)
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] MEWTWO gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out GARCHOMP!
+       [battle] What will MEWTWO do?
+70s   MEWTWO 25/282 vs GARCHOMP 259/259 (turn 4)
+       [battle] MEWTWO used Psycho Cut!
+       [battle] The foe’s GARCHOMP used Earthquake!
+       [battle] MEWTWO fainted! 
+84s   LUGIA 133/266 vs GARCHOMP 178/259 (turn 1)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] LUGIA used Fly!
+       [battle] A critical hit!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] What will LUGIA do?
+97s   LUGIA 33/266 vs GARCHOMP 15/259 (turn 2)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+       [battle] Champion Lance used one Full Restore!
+       [battle] LUGIA used Fly!
+       [battle] What will LUGIA do?
+111s   LUGIA 33/266 vs GARCHOMP 169/259 (turn 3)
+       [battle] LUGIA flew up high!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] LUGIA fainted! 
+129s   HO-OH 138/276 vs GARCHOMP 84/259 (turn 1)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP flinched!
+       [battle] What will HO-OH do?
+133s   HO-OH 138/276 vs GARCHOMP 16/259 (turn 2)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP fainted! 
+       [battle] HO-OH gained 3363 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts HO-OH’s  Attack!
+       [battle] What will HO-OH do?
+146s   HO-OH 138/276 vs GYARADOS 227/227 (turn 3)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s super effective!
+       [battle] HO-OH fainted! 
+162s   GRAVELER 90/181 vs GYARADOS 145/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s super effective!
+       [battle] GRAVELER fainted! 
+175s   DONPHAN 154/154 vs GYARADOS 145/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] The Passho Berry weakened Waterfall’s power!
+       [battle] It’s super effective!
+       [battle] DONPHAN flinched!
+       [battle] What will DONPHAN do?
+181s   DONPHAN 61/154 vs GYARADOS 145/227 (turn 2)
+       [battle] The foe’s GYARADOS used Ice Fang!
+       [battle] The attack of the foe’s GYARADOS missed!
+       [battle] DONPHAN used Assurance!
+       [battle] What will DONPHAN do?
+186s   DONPHAN 61/154 vs GYARADOS 123/227 (turn 3)
+       [battle] DONPHAN fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10320 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+215s screen=overworld
+215s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+215s team: [('FERALIGATR', 86, '257/257'), ('MEWTWO', 80, '282/282'), ('LUGIA', 76, '266/266'), ('HO-OH', 76, '276/276'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+215s money: 152335
+231s save: True

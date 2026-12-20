@@ -1,0 +1,73 @@
+0s start Pokémon League (Pokemon League Entrance) 6 21 | team: [('FERALIGATR', 82, '246/246'), ('LUGIA', 72, '251/251'), ('HO-OH', 62, '227/227'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 71, '242/242')]
+1s   blocked; interacting person:8
+7s   interact: True now: dialogue:field
+   [field] attendant: They are really tough! You cannot exit once you enter.
+   [field] attendant: Are you ready?
+   [field] attendant: Be courageous and go for it!
+18s warp1 -> True Pokémon League (Pokemon League Will Room)
+19s   blocked; interacting person:2
+26s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+27s   blocked; interacting person:2
+30s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+30s   blocked; interacting person:2
+33s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+33s   blocked; interacting person:2
+36s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+36s   blocked; interacting person:2
+39s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+39s   blocked; interacting person:2
+42s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+42s warp1 -> False Pokémon League (Pokemon League Will Room)
+42s   blocked; interacting person:2
+45s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+45s   blocked; interacting person:2
+47s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+48s   blocked; interacting person:2
+50s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+51s   blocked; interacting person:2
+53s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+53s   blocked; interacting person:2
+56s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+56s   blocked; interacting person:2
+59s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+59s warp1 -> False Pokémon League (Pokemon League Will Room)
+59s   blocked; interacting person:2
+62s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+62s   blocked; interacting person:2
+65s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+65s   blocked; interacting person:2
+68s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+68s   blocked; interacting person:2
+71s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+71s   blocked; interacting person:2
+74s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+74s   blocked; interacting person:2
+77s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+77s warp1 -> False Pokémon League (Pokemon League Will Room)
+77s   blocked; interacting person:2
+80s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+80s   blocked; interacting person:2
+82s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+83s   blocked; interacting person:2
+85s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+86s   blocked; interacting person:2
+88s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+89s   blocked; interacting person:2
+91s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+91s   blocked; interacting person:2
+94s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+94s warp1 -> False Pokémon League (Pokemon League Will Room)
+94s   blocked; interacting person:2
+97s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+97s   blocked; interacting person:2
+100s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+100s   blocked; interacting person:2
+103s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+103s   blocked; interacting person:2
+106s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+106s   blocked; interacting person:2
+109s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+109s   blocked; interacting person:2
+111s   interact: True faced person:2 and pressed A: no message (nothing to say, or nothing to do there
+112s warp1 -> False Pokémon League (Pokemon League Will Room)
+112s TARGET NOT FOUND. people: ["person:2 door at 6,2 (1 north) facing north [gate]"] | off: ["person:0 Elite Four Will (trainer, not beaten) at 6,10", "person:1 door at 6,20 [gate] [requires_intermediate_warp]"]

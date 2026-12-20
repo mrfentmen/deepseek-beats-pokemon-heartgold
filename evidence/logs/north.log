@@ -1,0 +1,15 @@
+16s walk north: True {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+20s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+24s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+28s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+32s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+35s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+38s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+42s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+45s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+49s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+52s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+56s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+59s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+63s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld
+67s walk north: False {"map": "Route 36", "x": 379, "y": 255, "facing": "north", "movement": "walk", "height": 2} overworld

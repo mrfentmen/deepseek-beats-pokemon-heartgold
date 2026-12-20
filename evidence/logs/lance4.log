@@ -1,0 +1,55 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('LUGIA', 75, '262/262'), ('TOGETIC', 46, '117/117'), ('GRAVELER', 79, '0/181'), ('MEWTWO', 77, '0/267'), ('FERALIGATR', 84, '0/251'), ('HO-OH', 69, '0/252')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! LUGIA!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts LUGIA’s  Attack!
+     [battle] LUGIA is exerting its Pressure!
+     [battle] What will LUGIA do?
+29s   LUGIA 262/262 vs SALAMENCE 240/240 (turn 1)
+       [battle] It’s super effective!
+       [battle] LUGIA flew up high!
+       [battle] The foe’s SALAMENCE used Shadow Claw!
+       [battle] The attack of the foe’s SALAMENCE missed!
+       [battle] LUGIA used Fly!
+       [battle] What will LUGIA do?
+40s   LUGIA 188/262 vs SALAMENCE 174/240 (turn 2)
+       [battle] The foe’s SALAMENCE used Shadow Claw!
+       [battle] The attack of the foe’s SALAMENCE missed!
+       [battle] LUGIA used Fly!
+       [battle] A critical hit!
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] LUGIA gained 3363 Exp. Points! 
+     [battle] Champion Lance sent out GYARADOS!
+     [battle] The foe’s GYARADOS’s Intimidate cuts LUGIA’s  Attack!
+     [battle] What will LUGIA do?
+71s   LUGIA 46/262 vs GYARADOS 227/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] The attack of the foe’s GYARADOS missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s GYARADOS used Ice Fang!
+       [battle] It’s super effective!
+       [battle] LUGIA fainted! 
+91s   TOGETIC 117/117 vs GYARADOS 175/227 (turn 1)
+       [battle] It’s super effective!
+       [battle] TOGETIC flew up high!
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] The attack of the foe’s GYARADOS missed!
+       [battle] TOGETIC used Fly!
+       [battle] What will TOGETIC do?
+104s   TOGETIC 7/117 vs GYARADOS 154/227 (turn 2)
+       [battle] TOGETIC fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10080 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+133s screen=overworld
+133s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+133s team: [('LUGIA', 75, '262/262'), ('TOGETIC', 46, '117/117'), ('GRAVELER', 79, '181/181'), ('MEWTWO', 77, '267/267'), ('FERALIGATR', 84, '251/251'), ('HO-OH', 69, '252/252')]
+133s money: 157205
+150s save: True

@@ -1,0 +1,69 @@
+12s out True {"map": "Goldenrod City", "x": 352, "y": 369, "facing": "south", "movement": "walk", "height": 2}
+31s gym True {"map": "Goldenrod City (Goldenrod Gym)", "x": 6, "y": 25, "facing": "north", "movement": "walk", "height": 0} overworld
+31s people ["person:5 man in sunglasses at 7,23 (1 east, 2 north) facing south"]
+  go_to person:3: ok=True | arrived at 6,12 | next=overworld
+39s walk person:3 True | overworld
+42s interact person:3 True dialogue:field
+     [battle] You are challenged by Beauty Victoria! 
+     [battle] Beauty Victoria sent out SENTRET!
+     [battle] Go! CROCONAW!
+     [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 69/69 vs SENTRET 25/25 (turn 1)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s SENTRET fainted! 
+       [battle] CROCONAW gained 109 Exp. Points! 
+       [battle] CROCONAW grew to Lv. 26! 
+     CROCONAW Lv26: Max HP 72 (+3), Attack 51 (+2), Defense 45 (+1), Sp. Atk 41 (+1), Sp. Def 44 (+3), Speed 46 (+2)
+     CROCONAW Lv26: Max HP 72 (+3), Attack 51 (+2), Defense 45 (+1), Sp. Atk 41 (+1), Sp. Def 44 (+3), Speed 46 (+2)
+    [battle_command] CROCONAW 72/72 vs SENTRET 32/32 (turn 1)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s SENTRET fainted! 
+       [battle] CROCONAW gained 157 Exp. Points! 
+       [battle] Beauty Victoria sent out SENTRET!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 72/72 vs SENTRET 37/37 (turn 2)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s SENTRET used Defense Curl!
+       [battle] The foe’s SENTRET’s Defense rose!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 72/72 vs SENTRET 9/37 (turn 3)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s SENTRET fainted! 
+       [battle] CROCONAW gained 195 Exp. Points! 
+       [battle] Player defeated Beauty Victoria!
+       [battle] Let’s see... Oops, it’s over? 
+       [battle] BOND got $896 for winning! Sent some to Mom! 
+112s settle -> overworld
+  go_to person:4: ok=True | arrived at 24,17 | next=overworld
+125s walk person:4 True | overworld
+128s interact person:4 True dialogue:field
+     [battle] You are challenged by Beauty Samantha! 
+     [battle] Beauty Samantha sent out MEOWTH!
+     [battle] Go! CROCONAW!
+     [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 72/72 vs MEOWTH 38/38 (turn 1)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s MEOWTH used Scratch!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 66/72 vs MEOWTH 7/38 (turn 2)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s MEOWTH fainted! 
+       [battle] CROCONAW gained 235 Exp. Points! 
+       [battle] Beauty Samantha sent out MEOWTH!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 66/72 vs MEOWTH 38/38 (turn 3)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s MEOWTH used Growl!
+       [battle] CROCONAW’s Attack fell!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 66/72 vs MEOWTH 1/38 (turn 4)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s MEOWTH fainted! 
+       [battle] CROCONAW gained 235 Exp. Points! 
+       [battle] Player defeated Beauty Samantha!
+       [battle] No! Oh, MEOWTH, I’m so sorry! 
+       [battle] BOND got $896 for winning! Sent some to Mom! 
+182s settle -> overworld
+182s FINAL {"map": "Goldenrod City (Goldenrod Gym)", "x": 24, "y": 17, "facing": "south", "movement": "walk", "height": 0} money 11570 badges ['Zephyr', 'Hive']
+182s team [('CROCONAW', 26, '66/72'), ('BELLSPROUT', 6, '22/22'), ('TOGEPI', 1, '11/11'), ('GEODUDE', 9, '26/26')]
+182s screen {"kind": "overworld", "awaiting": "input"}

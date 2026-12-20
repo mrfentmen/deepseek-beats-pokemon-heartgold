@@ -1,0 +1,5 @@
+123s walk exit:west True {"map": "Cianwood City", "x": 191, "y": 329, "facing": "west", "movement": "surf", "height": 1} overworld
+123s END pos: {"map": "Cianwood City", "x": 191, "y": 329, "facing": "west", "movement": "surf", "height": 1} kind: overworld
+123s team: [('FERALIGATR', 36, '93/112'), ('BELLSPROUT', 8, '26/26'), ('TOGEPI', 7, '23/23'), ('GEODUDE', 11, '30/30')] money: 29357
+123s people: null
+123s exits: ["exit:east \u2192 Route 41 along 191,320..379 (nearest 191,329: here) (partly over water)", "warp:7 at 167,335 (24 west, 6 south) \u2192 Cianwood City (Cianwood North House) (4,8)", "warp:5 at 181,354 (10 west, 25 south) \u2192 Cianwood City (Cianwood Camerons House) (4,8)", "warp:6 at 171,347 (20 west, 18 south) \u2192 Cliff Edge Gate (40,22) (step on it, then press west)", "warp:4 at 181,362 (10 west, 33 south) \u2192 Cianwood City (Cianwood Central House) (4,8)", "warp:1 at 187,369 (4 west, 40 south) \u2192 Cianwood City (Cianwood Pokecenter 1F) (8,19)", "warp:0 at 172,357 (19 west, 28 sou

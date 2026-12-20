@@ -1,0 +1,27 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 62, '227/227'), ('FERALIGATR', 82, '246/246'), ('LUGIA', 73, '255/255'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+   [battle] Elite Four Will sent out BRONZONG!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+24s screen=battle_command
+24s   HO-OH 227/227 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG used Reflect!
+       [battle] The foe’s Reflect raised its team’s Defense!
+       [battle] What will HO-OH do?
+32s   HO-OH 227/227 vs BRONZONG 47/163 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] HO-OH grew to Lv. 63! 
+45s screen=press_to_continue:level_up_stats
+251s screen=overworld
+251s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+251s team: [('HO-OH', 63, '0/231'), ('FERALIGATR', 83, '189/249'), ('LUGIA', 73, '255/255'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177')]
+251s money: 178485
+271s save: True

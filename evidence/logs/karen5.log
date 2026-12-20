@@ -1,0 +1,71 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 78, '179/179'), ('MEWTWO', 75, '259/259'), ('FERALIGATR', 83, '0/249'), ('LUGIA', 74, '0/259'), ('HO-OH', 64, '0/234')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+20s   GRAVELER 179/179 vs WEAVILE 177/177 (turn 1)
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 2643 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+38s   GRAVELER 107/179 vs ABSOL 171/171 (turn 2)
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s Defense fell!
+       [battle] The foe’s ABSOL’s perish count fell to 3!
+       [battle] GRAVELER’s perish count fell to 3!
+       [battle] What will GRAVELER do?
+48s   GRAVELER 107/179 vs ABSOL 57/171 (turn 3)
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 2311 Exp. Points! 
+       [battle] GRAVELER’s perish count fell to 2!
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+64s   GRAVELER 25/179 vs HOUNDOOM 186/186 (turn 4)
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] GRAVELER fainted! 
+74s   MEWTWO 259/259 vs HOUNDOOM 186/186 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s HOUNDOOM avoided the attack!
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] It’s super effective!
+       [battle] What will MEWTWO do?
+81s   MEWTWO 145/259 vs HOUNDOOM 186/186 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s HOUNDOOM avoided the attack!
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] It’s super effective!
+       [battle] What will MEWTWO do?
+88s   MEWTWO 35/259 vs HOUNDOOM 186/186 (turn 3)
+       [battle] It’s super effective!
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] MEWTWO gained 2754 Exp. Points! 
+       [battle] Elite Four Karen sent out SPIRITOMB!
+       [battle] The foe’s SPIRITOMB is exerting its Pressure!
+       [battle] What will MEWTWO do?
+104s   MEWTWO 35/259 vs SPIRITOMB 152/152 (turn 4)
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] MEWTWO fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $9960 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+123s screen=animation:transition
+123s screen=animation:transition
+123s screen=dialogue:field
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take car
+     [field] There! All happy and healthy! Good luck and take care!
+137s screen=overworld
+137s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+137s team: [('GRAVELER', 78, '179/179'), ('MEWTWO', 75, '259/259'), ('FERALIGATR', 83, '249/249'), ('LUGIA', 74, '259/259'), ('HO-OH', 64, '234/234')]
+137s money: 189405
+154s save: True

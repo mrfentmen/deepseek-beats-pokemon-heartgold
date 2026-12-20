@@ -1,0 +1,41 @@
+0s start Pokémon League (Pokemon League Bruno Room) 6 16 | team: [('LUGIA', 73, '92/255'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 71, '0/242'), ('FERALIGATR', 82, '0/246'), ('HO-OH', 62, '0/227')]
+0s target: person:0 Elite Four Bruno (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+   [battle] Elite Four Bruno sent out HITMONTOP!
+   [battle] Go! LUGIA!
+   [battle] LUGIA is exerting its Pressure!
+   [battle] What will LUGIA do?
+25s screen=battle_command
+25s   LUGIA 92/255 vs HITMONTOP 152/152 (turn 1)
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] The foe’s HITMONTOP fainted! 
+       [battle] LUGIA gained 1833 Exp. Points! 
+       [battle] Elite Four Bruno sent out HARIYAMA!
+       [battle] What will LUGIA do?
+45s   LUGIA 72/255 vs HARIYAMA 269/269 (turn 2)
+       [battle] It’s super effective!
+       [battle] The foe’s HARIYAMA restored its health using its Sitrus Berry!
+       [battle] The foe’s HARIYAMA used Payback!
+       [battle] The Colbur Berry weakened Payback’s power!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+65s   LUGIA 28/255 vs HARIYAMA 94/269 (turn 3)
+       [battle] LUGIA used Fly!
+       [battle] It’s super effective!
+       [battle] The foe’s HARIYAMA fainted! 
+       [battle] LUGIA gained 2443 Exp. Points! 
+       [battle] Elite Four Bruno sent out MACHAMP!
+       [battle] What will LUGIA do?
+83s   LUGIA 28/255 vs MACHAMP 208/208 (turn 4)
+       [battle] LUGIA flew up high!
+       [battle] The foe’s MACHAMP used Stone Edge!
+       [battle] It’s super effective!
+       [battle] LUGIA fainted! 
+93s screen=party:battle_replace_fainted
+137s screen=overworld
+137s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+137s team: [('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 71, '242/242'), ('FERALIGATR', 82, '246/246'), ('HO-OH', 62, '227/227')]
+137s money: 172905
+154s save: True

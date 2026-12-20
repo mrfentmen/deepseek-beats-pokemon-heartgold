@@ -1,0 +1,82 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 85, '127/254'), ('MEWTWO', 79, '138/276'), ('LUGIA', 76, '144/266'), ('HO-OH', 75, '138/273'), ('GRAVELER', 79, '90/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+27s   FERALIGATR 127/254 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+38s   FERALIGATR 57/254 vs SALAMENCE 60/240 (turn 2)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] FERALIGATR grew to Lv. 86! 
+     FERALIGATR Lv86: Max HP 257 (+3), Attack 210 (+2), Defense 191 (+2), Sp. Atk 173 (+2), Sp. Def 179 (+2), Speed 195 (+2)
+     FERALIGATR Lv86: Max HP 257 (+3), Attack 210 (+2), Defense 191 (+2), Sp. Atk 173 (+2), Sp. Def 179 (+2), Speed 195 (+2)
+62s   FERALIGATR 60/257 vs GYARADOS 227/227 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+69s   FERALIGATR 60/257 vs GYARADOS 138/227 (turn 2)
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] FERALIGATR gained 1558 Exp. Points! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] Champion Lance sent out GARCHOMP!
+       [battle] What will FERALIGATR do?
+87s   FERALIGATR 30/257 vs GARCHOMP 259/259 (turn 3)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] FERALIGATR fainted! 
+98s   MEWTWO 138/276 vs GARCHOMP 259/259 (turn 1)
+       [battle] MEWTWO used Psycho Cut!
+       [battle] A critical hit!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] MEWTWO fainted! 
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+116s   LUGIA 144/266 vs GARCHOMP 106/259 (turn 1)
+       [battle] The foe’s GARCHOMP snapped out of confusion!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] LUGIA is paralyzed! It can’t move!
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+       [battle] What will LUGIA do?
+127s   LUGIA 38/266 vs GARCHOMP 106/259 (turn 2)
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] LUGIA fainted! 
+139s   HO-OH 138/273 vs GARCHOMP 106/259 (turn 1)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] HO-OH fainted! 
+154s   GRAVELER 90/181 vs GARCHOMP 37/259 (turn 1)
+       [battle] Champion Lance used one Full Restore!
+       [battle] GRAVELER used Strength!
+       [battle] What will GRAVELER do?
+163s   GRAVELER 90/181 vs GARCHOMP 200/259 (turn 2)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] GRAVELER fainted! 
+175s   DONPHAN 154/154 vs GARCHOMP 200/259 (turn 1)
+       [battle] DONPHAN fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10320 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+204s screen=overworld
+204s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+204s team: [('FERALIGATR', 86, '257/257'), ('MEWTWO', 79, '276/276'), ('LUGIA', 76, '266/266'), ('HO-OH', 75, '273/273'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+204s money: 139975
+219s save: True

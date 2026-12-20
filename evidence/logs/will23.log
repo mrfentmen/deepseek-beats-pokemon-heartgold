@@ -1,0 +1,82 @@
+1s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('FERALIGATR', 95, '283/283'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+1s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+7s adjacent: (6, 11)
+9s interact: True now: dialogue:field
+     [field] Elite Four Will: I can only keep getting better!
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+48s   FERALIGATR 283/283 vs BRONZONG 163/163 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s BRONZONG used Reflect!
+       [battle] The foe’s Reflect raised its team’s Defense!
+       [battle] What will FERALIGATR do?
+60s   FERALIGATR 283/283 vs BRONZONG 25/163 (turn 2)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] FERALIGATR used Surf!
+       [battle] What will FERALIGATR do?
+74s   FERALIGATR 283/283 vs BRONZONG 36/163 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] FERALIGATR gained 2335 Exp. Points! 
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced FERALIGATR’s Torrent!
+       [battle] What will FERALIGATR do?
+121s   FERALIGATR 283/283 vs GARDEVOIR 172/172 (turn 4)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s GARDEVOIR used Psychic!
+       [battle] What will FERALIGATR do?
+138s   FERALIGATR 226/283 vs GARDEVOIR 36/172 (turn 5)
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] FERALIGATR gained 2718 Exp. Points! 
+       [battle] The foe’s Reflect wore off!
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Surf!
+       [battle] What will FERALIGATR do?
+172s   FERALIGATR 226/283 vs JYNX 166/166 (turn 6)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX used Fake Tears!
+       [battle] FERALIGATR’s Sp. Def harshly fell!
+       [battle] What will FERALIGATR do?
+199s   FERALIGATR 226/283 vs JYNX 13/166 (turn 7)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX fainted! 
+       [battle] FERALIGATR gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will FERALIGATR do?
+240s   FERALIGATR 226/283 vs GRUMPIG 181/181 (turn 8)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s GRUMPIG used Confuse Ray!
+       [battle] FERALIGATR became confused!
+       [battle] What will FERALIGATR do?
+262s   FERALIGATR 226/283 vs GRUMPIG 42/181 (turn 9)
+       [battle] FERALIGATR is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s GRUMPIG used Psychic!
+       [battle] What will FERALIGATR do?
+284s   FERALIGATR 96/283 vs GRUMPIG 42/181 (turn 10)
+327s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+327s   FERALIGATR 195/283 vs GRUMPIG 42/181 (turn 11)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] FERALIGATR gained 2073 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will FERALIGATR do?
+364s   FERALIGATR 195/283 vs SLOWBRO 202/202 (turn 12)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will FERALIGATR do?
+389s   FERALIGATR 195/283 vs SLOWBRO 118/202 (turn 13)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Psychic!
+       [battle] A critical hit!
+       [battle] What will FERALIGATR do?
+421s   FERALIGATR 3/283 vs SLOWBRO 38/202 (turn 14)
+463s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+463s   FERALIGATR 248/283 vs SLOWBRO 38/202 (turn 15)

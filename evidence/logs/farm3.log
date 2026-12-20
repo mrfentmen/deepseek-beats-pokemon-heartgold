@@ -1,0 +1,26 @@
+it 0 True now: dialogue:field | Picnicker Ginger | scr: dialogue:field
+   [battle] Picnicker Ginger sent out WHISMUR!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '67/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 3 True now: dialogue:field | Hiker Kenny | scr: dialogue:field
+   [battle] Hiker Kenny sent out SANDSLASH!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '67/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 6 False {'code': 'INTERRUPTED', 'message': 'Interrupted by trainer sight after: 74 step(s); seen b | Camper Clark | scr: dialogue:field
+   [battle] Camper Clark sent out BUIZEL!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '67/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 9 no trainers left
+FINAL pos: {'map': 'Route 13', 'x': 1347, 'y': 368, 'facing': 'south', 'movement': 'walk', 'height': 2} | screen: overworld
+team: [('HO-OH', 57, '67/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+money: 265187
+DONE

@@ -1,0 +1,4 @@
+8s    [field] BOND found an HP Up!
+8s    [field] BOND put the HP Up in the MEDICINE Pocket.
+8s DONE i= 1
+FINAL: {"map": "Victory Road (Victory Road 2F)", "x": 31, "y": 37, "facing": "north", "movement": "walk", "height": 6} overworld

@@ -1,0 +1,91 @@
+0s start Pokémon League (Pokemon League Koga Room) 6 16 | team: [('FERALIGATR', 85, '127/254'), ('MEWTWO', 78, '272/272'), ('LUGIA', 75, '214/262'), ('GRAVELER', 79, '181/181'), ('HO-OH', 74, '134/269'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Koga (trainer, not beaten) at 6,11 (5 north) facing south
+1s adjacent: (6, 12)
+2s interact: True now: dialogue:field
+     [field] Elite Four Koga: sinister techniques! Fwahahahaha!
+     [field] Elite Four Koga: Pokémon are not merely about brute force--you shall see soon enough!
+     [battle] You are challenged by Elite Four Koga! 
+     [battle] Elite Four Koga sent out SKUNTANK!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+21s   FERALIGATR 127/254 vs SKUNTANK 214/214 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] What will FERALIGATR do?
+29s   FERALIGATR 127/254 vs SKUNTANK 30/214 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] What will FERALIGATR do?
+33s   FERALIGATR 99/254 vs SKUNTANK 30/214 (turn 3)
+       [battle] Elite Four Koga used one Full Restore!
+       [battle] FERALIGATR used Surf!
+       [battle] What will FERALIGATR do?
+45s   FERALIGATR 99/254 vs SKUNTANK 24/214 (turn 4)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SKUNTANK fainted! 
+       [battle] FERALIGATR gained 1365 Exp. Points! 
+       [battle] HO-OH gained 1365 Exp. Points! 
+       [battle] Elite Four Koga sent out TOXICROAK!
+       [battle] What will FERALIGATR do?
+59s   FERALIGATR 99/254 vs TOXICROAK 187/187 (turn 5)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Surf  useless!
+       [battle] The foe’s TOXICROAK used Gunk Shot!
+       [battle] What will FERALIGATR do?
+65s   FERALIGATR 26/254 vs TOXICROAK 187/187 (turn 6)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Waterfall  useless!
+       [battle] The foe’s TOXICROAK used Cross Chop!
+       [battle] FERALIGATR fainted! 
+79s   MEWTWO 272/272 vs TOXICROAK 187/187 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s TOXICROAK fainted! 
+       [battle] MEWTWO gained 1162 Exp. Points! 
+       [battle] HO-OH gained 1162 Exp. Points! 
+       [battle] Elite Four Koga sent out VENOMOTH!
+       [battle] What will MEWTWO do?
+97s   MEWTWO 272/272 vs VENOMOTH 180/180 (turn 2)
+       [battle] MEWTWO used Psychic!
+       [battle] It’s super effective!
+       [battle] The foe’s VENOMOTH fainted! 
+       [battle] MEWTWO gained 931 Exp. Points! 
+       [battle] MEWTWO grew to Lv. 79! 
+     MEWTWO Lv79: Max HP 276 (+4), Attack 208 (+6), Defense 143 (+2), Sp. Atk 268 (+5), Sp. Def 185 (+4), Speed 238 (+3)
+     MEWTWO Lv79: Max HP 276 (+4), Attack 208 (+6), Defense 143 (+2), Sp. Atk 268 (+5), Sp. Def 185 (+4), Speed 238 (+3)
+    YES/NO: Make it forget another move?
+       [battle] Which move should be forgotten?
+       [battle] MEWTWO did not learn Me First. 
+       [battle] HO-OH gained 931 Exp. Points! 
+       [battle] Elite Four Koga sent out SWALOT!
+       [battle] What will MEWTWO do?
+131s   MEWTWO 276/276 vs SWALOT 214/214 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s SWALOT fainted! 
+       [battle] MEWTWO gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] Elite Four Koga sent out CROBAT!
+       [battle] What will MEWTWO do?
+149s   MEWTWO 276/276 vs CROBAT 202/202 (turn 2)
+       [battle] It’s super effective!
+       [battle] The foe’s CROBAT fainted! 
+       [battle] MEWTWO gained 1398 Exp. Points! 
+       [battle] HO-OH gained 1398 Exp. Points! 
+       [battle] Elite Four Koga sent out MUK!
+       [battle] One Pokémon left? Ha ha ha! I’ve been counting on this one from the very beginning! 
+     [battle] What will MEWTWO do?
+173s   MEWTWO 276/276 vs MUK 220/220 (turn 1)
+       [battle] The foe’s MUK fainted! 
+       [battle] MEWTWO gained 1042 Exp. Points! 
+       [battle] HO-OH gained 1042 Exp. Points! 
+       [battle] Player defeated Elite Four Koga!
+       [battle] Ah! You have proven your worth! 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+     [field] Elite Four Koga: I subjected you to everything I could muster. But my efforts failed.
+     [field] Elite Four Koga: muster. But my efforts failed. I must hone my skills.
+     [field] Elite Four Koga: Go on to the next room, and put your abilities to the test!
+200s screen=overworld
+200s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Koga Room)', 'x': 6, 'y': 12, 'facing': 'north', 'movement': 'walk', 'height': 0}
+200s team: [('FERALIGATR', 85, '0/254'), ('MEWTWO', 79, '276/276'), ('LUGIA', 75, '214/262'), ('GRAVELER', 79, '181/181'), ('HO-OH', 74, '134/269'), ('DONPHAN', 50, '154/154')]
+200s money: 138775
+220s save: True

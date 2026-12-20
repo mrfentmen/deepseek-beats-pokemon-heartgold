@@ -1,33 +1,42 @@
 # HeartGold Run Notes
 
-Last updated: 2026-12-17 (play time 33:14+)
+Last updated: 2026-12-19 night (post-game DONE: 16 badges, Hall of Fame 6x, RED BEATEN, team Lv 50-97)
 
 ## Status
-- Location: Victory Road 3F / Pokémon League entrance (nurse, shop, PC; saved at the nurse).
-- Badges: 8 / 8 Johto (Zephyr, Hive, Plain, Fog, Storm, Mineral, Glacier, Rising).
-- Player: BOND (boy). Rival: SILVER (beaten on Victory Road 3F).
-- Ho-Oh Lv45 caught with Master Ball #1 (Bell Tower roof, Clear Bell).
-- In-game saved at the League nurse after healing.
-- State proof (badge 2): `evidence/2026-12-16-badge2-state.json`
-  (badge 1: `evidence/2026-12-16-badge1-state.json`)
-- Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`
+- Location: New Bark Town (Player House 2F) (6,6), saved 19:46. Money ₽119,599. Play time 77:11.
+- RED: BEATEN 2026-12-19 ~19:45 at Mt. Silver Cave Summit. Mewtwo Lv91 soloed his team. Credits rolled.
+- Party order now: MEWTWO (lead), HO-OH, LUGIA, GRAVELER, DONPHAN, FERALIGATR (last — save his PP).
+  All 6 mons full HP/PP (healed after credits). Max Repel x6.
+- Badges: 16 / 16 (8 Johto + 8 Kanto). Hall of Fame 6x (E4 runs 9-13 done).
+- Player: BOND (boy). Rival: SILVER.
+- Legendaries caught: Lugia Lv70, Mewtwo Lv70, Ho-Oh Lv45.
+- Red is beaten. No Elite Four farming until the user says so.
+- Gym leader numbers held: Chuck (Wed 20:00-04:00), Pryce (Sat 06:00-10:00), Whitney (Sat 10:00-19:59),
+  Erika (Sun 04:00-10:00), Janine. Game clock = host clock (real time).
+- Gym leader number windows (meet them first): Pryce 06:00-10:00 Lake of Rage; Clair 06:00-10:00
+  Dragon's Den; Brock 12:00-15:00 Diglett's Cave (call Sat 20:00-04:00); Whitney 12:00-16:00 Goldenrod
+  Dept 6F (call Sat 10:00-20:00); Jasmine 13:00-14:00 Olivine restaurant; Erika Sat/Sun 15:00-17:00
+  Celadon fountain (call Sun 04:00-10:00); Janine 16:00-18:00 Reception Gate; Misty 16:00-18:00 Route 25;
+  Blue 15:00-16:00 Pallet Town (Daisy); Sabrina Fri Olivine harbour; Blaine Tue Cinnabar; Falkner Mon
+  Celadon Dept; Bugsy Thu Viridian Forest; Morty Mon/Tue Bell Tower; Surge 09:00-12:00 Route 10; Chuck wife anytime.
 
-## Team (farming Victory Road to Lv45+)
-- FERALIGATR Lv58, Water (lead). Surf, Waterfall, Whirlpool, Ice Fang.
-- WEEPINBELL Lv35, Grass/Poison. Cut for field use.
-- TOGETIC Lv43, Normal/Flying. Fly (HM02) for field use.
-- GRAVELER Lv35, Rock/Ground. Strength (HM04) for field use.
-- HO-OH Lv45, Fire/Flying. Extrasensory, Sunny Day, Fire Blast, Sacred Fire.
-- Exp. Share moves to the lowest-level trainee.
+## Team (post-game, healed)
+- MEWTWO Lv91, 328/328 (lead). Psycho Cut, Shock Wave, Psychic, Rock Slide.
+- HO-OH Lv87, 315/315. Extrasensory, Shadow Ball, Fire Blast, Sacred Fire.
+- LUGIA Lv80, 282/282. Aeroblast, Punishment, AncientPower, Fly (HM02).
+- GRAVELER Lv82, 187/187. Rock Climb, Rock Throw, Strength, Rock Smash.
+- DONPHAN Lv50, 154/154. Fury Attack, Assurance, Scary Face, Earthquake.
+- FERALIGATR Lv97, 289/289 (last, all PP full). Surf, Waterfall, Whirlpool, Cut (HM01).
+- Box 1: BELLSPROUT Lv3, WEEPINBELL Lv46, TOGETIC Lv46.
+- User level targets: FERALIGATR 95+, MEWTWO 90, LUGIA 80, GRAVELER 82. ALL MET (2026-12-19).
 
 ## Bag (useful)
-- Rare Candy x4, PP Up x2, Ether, Full Restore, Full Heal x2, HP Up
-- Poké Ball x4, Ultra Ball x2, Fast Ball x1
-- Pecha Berry x3, Oran Berry x3
-- Miracle Seed, Nugget, Destiny Knot, Escape Rope
-- Key items: Rainbow Wing, Clear Bell, Apricorn Box, SquirtBottle, Berry Pots,
+- Full Restore x6, Revive x40, Full Heal x15, Rare Candy x1, PP Up x2, HP Up x1
+- Ultra Ball x69, Poké Ball x4, Max Repel x6, Escape Rope x2, Exp. Share x1
+- Berries: Payapa x5, Tanga x5, Colbur x8, Chilan x5
+- All TMs/HMs (TM01 Focus Punch, TM02 Dragon Claw, TM03 Water Pulse, ...).
+- Key items: Rainbow Wing, Clear Bell, Silver Wing, Apricorn Box, SquirtBottle, Berry Pots,
   Vs. Recorder, PokéGear, Pokédex
-- HM03 Surf, HM04 Strength, HM05 Whirlpool, HM07 Waterfall, HM01 Cut, HM02 Fly (taught)
 
 ## Key items / unlocks
 - Bag, Trainer Card, save (Mom saves some prize money).

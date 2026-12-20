@@ -1,0 +1,89 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 86, '128/257'), ('MEWTWO', 80, '141/282'), ('LUGIA', 76, '133/266'), ('HO-OH', 78, '143/283'), ('GRAVELER', 79, '90/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+7s adjacent: None
+7s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+31s   FERALIGATR 128/257 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE was frozen solid!
+       [battle] The foe’s SALAMENCE’s Lum Berry defrosted it!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+44s   FERALIGATR 62/257 vs SALAMENCE 72/240 (turn 2)
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+       [battle] What will FERALIGATR do?
+65s   FERALIGATR 62/257 vs GYARADOS 227/227 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+74s   FERALIGATR 62/257 vs GYARADOS 137/227 (turn 4)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+83s   FERALIGATR 31/257 vs GYARADOS 47/227 (turn 5)
+       [battle] Champion Lance used one Full Restore!
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+92s   FERALIGATR 31/257 vs GYARADOS 227/227 (turn 6)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR fainted! 
+106s   MEWTWO 141/282 vs GYARADOS 227/227 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] It’s super effective!
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] MEWTWO is paralyzed! It may be unable to move!
+       [battle] What will MEWTWO do?
+116s   MEWTWO 141/282 vs GYARADOS 83/227 (turn 2)
+       [battle] It’s super effective!
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] MEWTWO gained 1558 Exp. Points! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] Champion Lance sent out GARCHOMP!
+       [battle] What will MEWTWO do?
+137s   MEWTWO 59/282 vs GARCHOMP 259/259 (turn 3)
+       [battle] The foe’s GARCHOMP used Earthquake!
+       [battle] MEWTWO fainted! 
+151s   LUGIA 133/266 vs GARCHOMP 259/259 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] A critical hit!
+       [battle] LUGIA fainted! 
+171s   HO-OH 143/283 vs GARCHOMP 177/259 (turn 1)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] HO-OH fainted! 
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+189s   GRAVELER 90/181 vs GARCHOMP 96/259 (turn 1)
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] The foe’s GARCHOMP used Earthquake!
+       [battle] It’s super effective!
+       [battle] GRAVELER fainted! 
+202s   DONPHAN 154/154 vs GARCHOMP 96/259 (turn 1)
+       [battle] DONPHAN fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10320 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+236s screen=overworld
+236s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+236s team: [('FERALIGATR', 86, '257/257'), ('MEWTWO', 80, '282/282'), ('LUGIA', 76, '266/266'), ('HO-OH', 78, '283/283'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+236s money: 149695
+255s save: True

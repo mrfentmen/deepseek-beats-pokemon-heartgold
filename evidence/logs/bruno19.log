@@ -1,0 +1,78 @@
+0s start Pokémon League (Pokemon League Bruno Room) 6 16 | team: [('FERALIGATR', 87, '130/260'), ('MEWTWO', 83, '296/296'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Bruno (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Bruno: You will bow down to our overwhelming power!
+     [field] Elite Four Bruno: overwhelming power! Hoo hah!
+     [battle] You are challenged by Elite Four Bruno! 
+     [battle] Elite Four Bruno sent out HITMONTOP!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+25s   FERALIGATR 130/260 vs HITMONTOP 152/152 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HITMONTOP used Counter!
+       [battle] But it failed!
+       [battle] What will FERALIGATR do?
+34s   FERALIGATR 130/260 vs HITMONTOP 31/152 (turn 2)
+       [battle] Elite Four Bruno used one Full Restore!
+       [battle] FERALIGATR used Surf!
+       [battle] What will FERALIGATR do?
+47s   FERALIGATR 130/260 vs HITMONTOP 32/152 (turn 3)
+       [battle] The foe’s HITMONTOP used Quick Attack!
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HITMONTOP fainted! 
+       [battle] FERALIGATR gained 1833 Exp. Points! 
+       [battle] FERALIGATR grew to Lv. 88! 
+     FERALIGATR Lv88: Max HP 263 (+3), Attack 215 (+3), Defense 195 (+2), Sp. Atk 177 (+2), Sp. Def 182 (+1), Speed 200 (+2)
+     FERALIGATR Lv88: Max HP 263 (+3), Attack 215 (+3), Defense 195 (+2), Sp. Atk 177 (+2), Sp. Def 182 (+1), Speed 200 (+2)
+71s   FERALIGATR 113/263 vs HITMONLEE 150/150 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HITMONLEE used Close Combat!
+       [battle] The foe’s HITMONLEE’s Defense fell!
+       [battle] The foe’s HITMONLEE’s Sp. Def fell!
+       [battle] What will FERALIGATR do?
+83s   FERALIGATR 41/263 vs HITMONLEE 54/150 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HITMONLEE fainted! 
+       [battle] FERALIGATR gained 1816 Exp. Points! 
+       [battle] Elite Four Bruno sent out HITMONCHAN!
+       [battle] What will FERALIGATR do?
+100s   FERALIGATR 41/263 vs HITMONCHAN 150/150 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HITMONCHAN fainted! 
+       [battle] FERALIGATR gained 1830 Exp. Points! 
+       [battle] Elite Four Bruno sent out MACHAMP!
+       [battle] What will FERALIGATR do?
+119s   FERALIGATR 41/263 vs MACHAMP 208/208 (turn 4)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s MACHAMP used Stone Edge!
+       [battle] A critical hit!
+       [battle] FERALIGATR fainted! 
+143s   MEWTWO 296/296 vs MACHAMP 30/208 (turn 1)
+       [battle] MEWTWO used Psychic!
+       [battle] It’s super effective!
+       [battle] The foe’s MACHAMP fainted! 
+       [battle] MEWTWO gained 2646 Exp. Points! 
+       [battle] Elite Four Bruno sent out HARIYAMA!
+       [battle] What will MEWTWO do?
+160s   MEWTWO 296/296 vs HARIYAMA 269/269 (turn 2)
+       [battle] MEWTWO used Psychic!
+       [battle] It’s super effective!
+       [battle] The foe’s HARIYAMA fainted! 
+       [battle] MEWTWO gained 2443 Exp. Points! 
+       [battle] MEWTWO grew to Lv. 84! 
+     MEWTWO Lv84: Max HP 302 (+6), Attack 238 (+6), Defense 153 (+2), Sp. Atk 290 (+4), Sp. Def 206 (+3), Speed 260 (+5)
+     MEWTWO Lv84: Max HP 302 (+6), Attack 238 (+6), Defense 153 (+2), Sp. Atk 290 (+4), Sp. Def 206 (+3), Speed 260 (+5)
+193s   MEWTWO 302/302 vs LUCARIO 182/182 (turn 1)
+       [battle] The foe’s LUCARIO fainted! 
+       [battle] MEWTWO gained 2797 Exp. Points! 
+       [battle] Player defeated Elite Four Bruno!
+       [battle] Why?! ...How could we lose? 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Bruno: Having lost, I have no right to say anything...
+     [field] Elite Four Bruno: Go face your next challenge!
+220s screen=overworld
+220s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Bruno Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+220s team: [('FERALIGATR', 88, '0/263'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+220s money: 175885
+237s save: True

@@ -1,0 +1,159 @@
+40s       [battle] ₧₦ Trainer Red sent out PIKACHU!
+40s       [battle] Go! MEWTWO!
+40s       [battle] It started to hail!
+40s       [battle] MEWTWO is exerting its Pressure!
+40s       [battle] What will MEWTWO do?
+40s   MEWTWO Lv91 328/328 vs PIKACHU Lv88 186/186
+90s   -> Psychic
+90s       [battle] The foe’s PIKACHU fainted! 
+90s       [battle] MEWTWO gained 1545 Exp. Points! 
+90s       [battle] Hail continues to fall.
+90s       [battle] MEWTWO is buffeted by the Hail!
+90s       [battle] ₧₦ Trainer Red sent out SNORLAX!
+90s       [battle] What will MEWTWO do?
+90s   MEWTWO Lv91 308/328 vs SNORLAX Lv82 379/379
+136s   -> Psychic
+136s       [battle] The foe’s SNORLAX used Crunch!
+136s       [battle] It’s super effective!
+136s       [battle] Hail continues to fall.
+136s       [battle] MEWTWO is buffeted by the Hail!
+136s       [battle] The foe’s SNORLAX is buffeted by the Hail!
+136s       [battle] What will MEWTWO do?
+136s   MEWTWO Lv91 168/328 vs SNORLAX Lv82 203/379
+182s   -> Psychic
+182s       [battle] The foe’s SNORLAX used Crunch!
+182s       [battle] It’s super effective!
+182s       [battle] Hail continues to fall.
+182s       [battle] MEWTWO is buffeted by the Hail!
+182s       [battle] The foe’s SNORLAX is buffeted by the Hail!
+182s       [battle] What will MEWTWO do?
+182s   MEWTWO Lv91 16/328 vs SNORLAX Lv82 38/379
+260s   heal-item Full Restore True used item:23 on mon:ba58a395.58e26295: MEWTWO is buffeted by the Hail!
+260s   MEWTWO Lv91 308/328 vs SNORLAX Lv82 356/379
+293s   -> Psychic
+293s       [battle] MEWTWO used Psychic!
+293s       [battle] The foe’s SNORLAX used Blizzard!
+293s       [battle] Hail continues to fall.
+293s       [battle] MEWTWO is buffeted by the Hail!
+293s       [battle] The foe’s SNORLAX is buffeted by the Hail!
+293s       [battle] What will MEWTWO do?
+293s   MEWTWO Lv91 240/328 vs SNORLAX Lv82 197/379
+337s   -> Psychic
+337s       [battle] It’s super effective!
+337s       [battle] MEWTWO’s Defense fell!
+337s       [battle] Hail continues to fall.
+337s       [battle] MEWTWO is buffeted by the Hail!
+337s       [battle] The foe’s SNORLAX is buffeted by the Hail!
+337s       [battle] What will MEWTWO do?
+337s   MEWTWO Lv91 102/328 vs SNORLAX Lv82 26/379
+407s   heal-item Full Restore True used item:23 on mon:ba58a395.58e26295: The foe’s SNORLAX used Crunch!
+407s   MEWTWO Lv91 108/328 vs SNORLAX Lv82 3/379
+500s   heal-item Full Restore True used item:23 on mon:ba58a395.58e26295: The foe’s SNORLAX fainted!
+500s   MEWTWO Lv91 106/328 vs LAPRAS Lv80 322/322
+547s   heal-item Full Restore True used item:23 on mon:ba58a395.58e26295
+547s   MEWTWO Lv91 265/328 vs LAPRAS Lv80 322/322
+583s   -> Psychic
+583s       [battle] MEWTWO used Psychic!
+583s       [battle] The foe’s LAPRAS’s Sp. Def fell!
+583s       [battle] The foe’s LAPRAS used Blizzard!
+583s       [battle] Hail continues to fall.
+583s       [battle] MEWTWO is buffeted by the Hail!
+583s       [battle] What will MEWTWO do?
+583s   MEWTWO Lv91 167/328 vs LAPRAS Lv80 145/322
+626s   -> Psychic
+626s       [battle] The foe’s LAPRAS fainted! 
+626s       [battle] MEWTWO gained 3753 Exp. Points! 
+626s       [battle] Hail continues to fall.
+626s       [battle] MEWTWO is buffeted by the Hail!
+626s       [battle] ₧₦ Trainer Red sent out CHARIZARD!
+626s       [battle] What will MEWTWO do?
+626s   MEWTWO Lv91 147/328 vs CHARIZARD Lv84 250/250
+684s   -> Rock Slide
+684s       [battle] The foe’s CHARIZARD fainted! 
+684s       [battle] MEWTWO gained 3762 Exp. Points! 
+684s       [battle] Hail continues to fall.
+684s       [battle] MEWTWO is buffeted by the Hail!
+684s       [battle] ₧₦ Trainer Red sent out VENUSAUR!
+684s       [battle] What will MEWTWO do?
+684s   MEWTWO Lv91 127/328 vs VENUSAUR Lv84 253/253
+736s   -> Psychic
+736s       [battle] The foe’s VENUSAUR fainted! 
+736s       [battle] MEWTWO gained 3744 Exp. Points! 
+736s       [battle] Hail continues to fall.
+736s       [battle] MEWTWO is buffeted by the Hail!
+736s       [battle] ₧₦ Trainer Red sent out BLASTOISE!
+736s       [battle] What will MEWTWO do?
+736s   MEWTWO Lv91 107/328 vs BLASTOISE Lv84 251/251
+780s   heal-item Full Restore True used item:23 on mon:ba58a395.58e26295: The foe’s BLASTOISE is buffeted by the Ha
+780s   MEWTWO Lv91 248/328 vs BLASTOISE Lv84 236/251
+813s   -> Psychic
+813s       [battle] MEWTWO used Psychic!
+813s       [battle] The foe’s BLASTOISE used Blizzard!
+813s       [battle] Hail continues to fall.
+813s       [battle] MEWTWO is buffeted by the Hail!
+813s       [battle] The foe’s BLASTOISE is buffeted by the Hail!
+813s       [battle] What will MEWTWO do?
+813s   MEWTWO Lv91 164/328 vs BLASTOISE Lv84 59/251
+854s   -> Psychic
+854s       [battle] ₧₦ Trainer Red used one Full Restore!
+854s       [battle] MEWTWO used Psychic!
+854s       [battle] Hail continues to fall.
+854s       [battle] MEWTWO is buffeted by the Hail!
+854s       [battle] The foe’s BLASTOISE is buffeted by the Hail!
+854s       [battle] What will MEWTWO do?
+854s   MEWTWO Lv91 144/328 vs BLASTOISE Lv84 76/251
+915s   -> Psycho Cut
+915s       [battle] The foe’s BLASTOISE fainted! 
+915s       [battle] MEWTWO gained 3780 Exp. Points! 
+915s       [battle] Player defeated ₧₦ Trainer Red!
+915s       [battle] ...! 
+915s       [battle] BOND got $16800 for winning! Sent some to Mom! 
+915s       [field] PKMN Trainer Red: .................. ..................
+915s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+916s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+917s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+918s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+919s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+921s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+922s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+923s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+924s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+925s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+926s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+927s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+928s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+929s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+930s other screen: animation:transition {"kind": "animation:transition", "awaiting": "animation"}
+931s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+932s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+933s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+934s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+935s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+936s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+937s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+939s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+940s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+941s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+942s other screen: animation:saving {"kind": "animation:saving", "awaiting": "animation", "hint": "The game saves after the Hall of Fame (a reset is refused meanwhile), then the credits start: wait, or watch_hall_of_fame waits until the
+943s other screen: animation:transition {"kind": "animation:transition", "awaiting": "animation"}
+944s other screen: animation:transition {"kind": "animation:transition", "awaiting": "animation"}
+945s other screen: animation:transition {"kind": "animation:transition", "awaiting": "animation"}
+948s credits: True
+968s press a: press_to_continue:the_end True
+973s press a: intro:intro_movie True
+981s press a: intro:title_screen True
+989s press a: menu:main_menu True
+990s OVERWORLD New Bark Town (New Bark Player House 2F) (6,6)
+990s FINAL kind: overworld | pos: New Bark Town (New Bark Player House 2F) (6,6)
+990s   team: ('MEWTWO', 91, '328/328')
+990s   team: ('HO-OH', 87, '315/315')
+990s   team: ('LUGIA', 80, '282/282')
+990s   team: ('GRAVELER', 82, '187/187')
+990s   team: ('DONPHAN', 50, '154/154')
+990s   team: ('FERALIGATR', 97, '289/289')
+990s money: 119599
+990s targets after: []
+1170s  act err: TimeoutError('timed out')
+1171s save: None None
+1171s DONE
+EXIT:0

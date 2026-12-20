@@ -1,0 +1,28 @@
+     0s start overworld Route 2 (1026,223)
+    59s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by wild battle after: 121 step(s) (took warp:1 at 1035,192 (Route 2) \u2192 Route 2 (Route 2 Viridian Forest Sou
+    59s   pos: None (None,None) battle_command
+    92s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by wild battle after: 8 step(s)"}
+    92s   pos: None (None,None) battle_command
+   127s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by wild battle after: 17 step(s)"}
+   128s   pos: None (None,None) battle_command
+   166s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by wild battle after: 25 step(s)"}
+   166s   pos: None (None,None) battle_command
+   260s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by wild battle after: 213 step(s) (took warp:3 at 13,15 (Viridian Forest) \u2192 Route 2 (Route 2 Viridian Fores
+   260s   pos: None (None,None) battle_command
+   299s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by trainer sight after: 54 step(s); seen by person:8 (Black Belt Ander (trainer, not beaten, sees 4 tiles ahead)
+   299s   pos: Route 3 (1158,119) dialogue:field
+   314s     dlg: [battle] You are challenged by Black Belt Ander! 
+   314s     dlg: [battle] Black Belt Ander sent out PRIMEAPE!
+   314s     dlg: [battle] Go! MEWTWO!
+   314s     dlg: [battle] MEWTWO is exerting its Pressure!
+   314s     dlg: [battle] What will MEWTWO do?
+   386s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by trainer sight after: 15 step(s); seen by person:5 (Firebreather Burt (trainer, not beaten, sees 3 tiles ahead
+   386s   pos: Route 3 (1168,114) dialogue:field
+   401s     dlg: [battle] You are challenged by Firebreather Burt! 
+   401s     dlg: [battle] Firebreather Burt sent out WEEZING!
+   401s     dlg: [battle] Go! MEWTWO!
+   401s     dlg: [battle] MEWTWO is exerting its Pressure!
+   401s     dlg: [battle] What will MEWTWO do?
+   461s go: False None | err: {"code": "INTERRUPTED", "message": "Interrupted by script after: 19 step(s) (took warp:0 at 1172,102 (Route 3) \u2192 Mt. Moon (Mount Moon) (5,4))"}
+   461s   pos: Mt. Moon (Mount Moon) (5,4) dialogue:field
+   461s PRE-END: dialogue:field Mt. Moon (Mount Moon) (5,4)

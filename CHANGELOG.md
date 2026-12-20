@@ -6,49 +6,31 @@ Read this file first in any new chat. It says where we are and what comes next.
 update "Current status" below.** Keep it short: date, done, next. The in-game notes
 (team, places, badges, goals) live in `notes/NOTES.md`.
 
-## Current status (updated 2026-12-17, after Rising Badge + Ho-Oh)
+## Current status (updated 2026-12-19 19:46 — RED BEATEN!)
 
-- **Phase:** 4 of 6 — playing. Walkthrough chapter 8 of 12 (8/8 Johto badges, Ho-Oh caught, Victory Road crossed to the Pokémon League; farming to Lv45+ before the Elite Four).
-- **ROM:** `rom/heartgold-us.nds` — Pokémon HeartGold (USA), code `IPKE`,
-  134,217,728 bytes (128 MiB),
-  sha256 `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
-  Not in git.
-- **Tools:** Java 21 in `tools/java/`; app `tools/app/ai-plays-online-1.0.1-universal.jar`;
-  helpers `tools/mcp_client.py`, `tools/playlib.py`. App runs in background
-  (`pgrep -fl ai-plays-online`), MCP on `http://127.0.0.1:3333/mcp`.
-  App log: `evidence/app-2026-12-16.log`.
-- **Game:** player BOND (boy), rival SILVER. FERALIGATR Lv58 177/177 (Surf, Waterfall,
-  Whirlpool, Ice Fang); WEEPINBELL Lv35 93/93; TOGETIC Lv43 110/110 (Fly);
-  GRAVELER Lv35 85/85 (Strength); HO-OH Lv45 164/164. Exp. Share on the trainee.
-  Bag: Rare Candy x4, PP Up x2, Ether, Full Restore, Full Heal x2, HP Up, Pecha x3,
-  Oran x3, Poké Ball x4, Ultra Ball x2, Fast Ball x1; key items incl. Rainbow Wing,
-  Clear Bell, Apricorn Box. 8 badges (Zephyr, Hive, Plain, Fog, Storm, Mineral,
-  Glacier, Rising); play time 33:14+.
-  Location: Victory Road 3F / Pokémon League entrance (nurse + shop + PC; saved there).
-  Backup: `evidence/saves/heartgold-us-2026-12-16-glacier7.dsv` (not in git).
-  State proof: `evidence/2026-12-16-badge2-state.json` (badge 1: `…-badge1-state.json`).
-  Screenshot: `evidence/screenshots/2026-12-16-violet-city.png`.
-- **Story steps done:** talk_to_mom, leave_house, meet_elm, choose_starter, lab_aide,
-  leave_lab, pokegear, leave_new_bark, guide_gent, map_card, mr_pokemon, elm_call,
-  rival_cherrygrove, return_egg, catching_tutorial, sprout_tower, badge_zephyr,
-  togepi_egg, route_32, union_cave, azalea_scene, kurt_house, slowpoke_well, proton,
-  azalea_gym, badge_hive, rival_ilex, ilex_forest, farfetchd_puzzle, hm_cut, kimono_girl,
-  route_34, togepi_hatch, radio_card, goldenrod_gym, badge_plain, squirtbottle,
-  sudowoodo, route_37, ecruteak, burned_tower, rival_burned_tower, badge_fog, hm_surf,
-  dance_theater_grunt, route_38, route_39, olivine, cianwood, cianwood_gym, badge_storm,
-  hm_fly, secret_potion, lighthouse_cure, olivine_gym, badge_mineral, lake_of_rage,
-  red_gyarados, rocket_hq, slowpoketail_password, murkrow_door, electrode_room,
-  mahogany_gym, badge_glacier.
-- **Next step:** farm Victory Road to Lv45+ (Weepinbell, Graveler, Togetic), get 2 more
-  Rare Candies (6+), use 1 on each Pokémon, then Elite Four (Will, Koga, Bruno, Karen,
-  Lance) → Kanto (8 gyms) → Master Ball #2 + Lugia.
-- **Rules from user:** no Potions bought; heal at Pokémon Centers; Potion in battle
-  only near death; Poké Balls only when the wild is in the red zone; after 2 failed
-  Poké Balls finish the wild with Scratch; prefer typed attacks (Water Gun, Bite)
-  over Scratch; never forget an attack move to learn a new one (only status moves
-  are replaced) — one exception: Scratch → Surf (HM03) at Lv34;
-  Ice Fang vs Bug/Flying foes; keep scripts short; save often.
-- **Open question for user:** none.
+- **Phase:** post-game DONE. 16/16 badges. Hall of Fame 6x. **PKMN Trainer Red beaten** (2026-12-19 ~19:45).
+  Credits rolled; back in New Bark Town Player House 2F (6,6), saved 19:46. Play time 77:11.
+- **Red fight:** MEWTWO Lv91 soloed Red's whole team (Feraligatr never sent out — PP untouched, all 6 mons full HP/PP after credits heal).
+  Pikachu 88: 1HKO Psychic. Snorlax 82: Psychic ×3 + hail (used 4 Full Restores, Mewtwo survived at 16 HP once). Lapras 80: Psychic ×2.
+  Charizard 84: 1HKO Rock Slide. Venusaur 84: 1HKO Psychic. Blastoise 84: Psychic + Psycho Cut (it used Full Restore once).
+  Full Restore 11 → 6. Prize ₽16,800 (got ₽12,600, Mom kept ₽4,200).
+- **Team (lead order):** MEWTWO Lv91 328/328 (Psycho Cut, Shock Wave, Psychic, Rock Slide);
+  HO-OH Lv87 315/315 (Extrasensory, Shadow Ball, Fire Blast, Sacred Fire); LUGIA Lv80 282/282
+  (Aeroblast, Punishment, AncientPower, Fly); GRAVELER Lv82 187/187 (Rock Climb, Rock Throw, Strength, Rock Smash);
+  DONPHAN Lv50 154/154 (Fury Attack, Assurance, Scary Face, Earthquake); FERALIGATR Lv97 289/289
+  (Surf, Waterfall, Whirlpool, Cut — last, all PP full).
+  Box 1: BELLSPROUT Lv3, WEEPINBELL Lv46, TOGETIC Lv46.
+- **Bag:** Full Restore x6, Revive x40, Full Heal x15, Ultra Ball x69, Poké Ball x4, Max Repel x6,
+  Escape Rope x2, Exp. Share x1, Rare Candy x1, PP Up x2, HP Up x1; all TMs/HMs.
+- **Money:** ₽119,599. **Location:** New Bark Town (Player House 2F) (6,6), saved 19:46.
+- **Red:** BEATEN (trainer no longer at the summit).
+- **User targets:** FERALIGATR 95+, MEWTWO 90, LUGIA 80, GRAVELER 82 — ALL MET.
+- **Gym-leader numbers held:** Chuck (call Wed 20:00-04:00), Pryce (Sat 06:00-10:00), Whitney
+  (Sat 10:00-19:59), Erika (Sun 04:00-10:00), Janine.
+- **Next step:** none forced. Ask user. Options: more Whitney rematches (Sat till 19:59, ₽5,220 each,
+  ~4 min/fight), Erika rematches Sunday 04:00-10:00, more numbers (Brock 12:00-15:00 Diglett's Cave,
+  Jasmine 13:00-14:00, Clair, Misty, Blue...). No Elite Four farming without user OK. Main game + Red are done.
+- **Rules from user:** save often; update CHANGELOG + NOTES when stopping.
 
 ## Files
 
@@ -70,6 +52,100 @@ update "Current status" below.** Keep it short: date, done, next. The in-game no
 App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run logs.
 
 ## Log (newest first)
+
+### 2026-12-19 (night) — RED BEATEN! (credits rolled, saved)
+- Walked to Red at Mt. Silver Cave Summit (30,12), talked: Red said "..." and the fight started (no dialogue).
+- Reordered party first: MEWTWO lead, then HO-OH, LUGIA, GRAVELER, DONPHAN, FERALIGATR last.
+- MEWTWO Lv91 (328/328) soloed all 6 of Red's team (~15 min, 915 s):
+  PIKACHU Lv88 fainted to 1 Psychic (hail up from turn 1, chipped both sides).
+  SNORLAX Lv82 took 3 Psychics; Snorlax's Crunch hurt (Mewtwo fell to 16/328) → 4 Full Restores used, the last hit on Snorlax was hail (3 HP left).
+  LAPRAS Lv80: 2 Psychics (1 Full Restore after it). CHARIZARD Lv84: 1HKO Rock Slide. VENUSAUR Lv84: 1HKO Psychic.
+  BLASTOISE Lv84: it used Full Restore once; Psychic + Psycho Cut finished it (1 more Full Restore on Mewtwo).
+- "Player defeated PKMN Trainer Red!" → prize ₽16,800 (₽12,600 kept, Mom ₽4,200).
+- Game auto-saved, credits rolled (script skipped them: start), title → continue → New Bark Town Player House 2F (6,6), team fully healed.
+- FERALIGATR never sent out (all PP full: Surf 15/15, Waterfall 15/15, Whirlpool 15/15, Cut 30/30).
+- Bag now: Full Restore x6, Revive x40, Full Heal x15, Max Repel x6 (1 used walking to Red). Money ₽119,599.
+- Saved at 19:46 (save file heartgold-us.dsv updated 19:46). Script: /tmp/red_fight.py + /tmp/red_fight2.py, log /tmp/red_fight2.log.
+- Evidence pushed to GitHub: `evidence/2026-12-19-red-fight.log`, `evidence/logs/` (140 run logs), `evidence/scripts/` (36 scripts), `evidence/screenshots/red-2026-12-19/` (12 team summary screenshots), `evidence/chat/chat-messages-2026-12-19.json` (whole chat JSON, personal info redacted), README updated with final team screenshots. Badge screenshot + Red GIF to be added to README when the owner sends them.
+
+### 2026-12-19 (evening #2) — Run 13: Elite Four + Champion Lance beaten (Hall of Fame #6)
+- Healed at Saffron PC (full team), flew Saffron -> Indigo Plateau, healed at League nurse, saved.
+- Will beaten (Feraligatr 95; 2 Full Restores; ~500s), Koga (Feraligatr 95 -> 96; ~530s),
+  Bruno (~550s), Karen (~670s; Lugia down to 102/282), Champion Lance (Mewtwo 90 -> 91; ~560s).
+- Before Lance: topped up Lugia + Feraligatr with 2 Full Restores (16 left); saved in Lance Room.
+- Snag: Feraligatr ran out of PP on all 4 moves vs Salamence (0/15, 0/15, 0/15, 0/30). e4_battle.py
+  hung 180s on the Struggle act, then exited (TimeoutError). Switched to MEWTWO by hand and finished
+  with /tmp/lance_finish.py (new: switches when active has 0 PP, heals at 35% HP, ends at overworld).
+- Hall of Fame #6 -> credits (watch_hall_of_fame hit a 180s timeout in skip_end_spam; finished by hand:
+  press START on credits -> THE END -> A -> intro -> title -> continue -> New Bark Town house).
+- End: FERALIGATR 96, MEWTWO 91, LUGIA 80, GRAVELER 82, HO-OH 87, DONPHAN 50; money ₽106,999
+  (73,069 -> 78,649 -> 84,229 -> 89,989 -> 95,749 -> 106,999). Saved at 18:15 Sat.
+
+### 2026-12-19 (evening) — Numbers: Pryce, Whitney, Erika, Janine; Whitney rematches; TARGETS MET
+- Taught Cut (HM01) to FERALIGATR (forgot Ice Fang) -> Route 2 gate cut tree -> Diglett's Cave reachable.
+- Beat Rival Silver (Mt. Moon area): MEWTWO 85 -> 86, +₽7,614 (₽49,795 -> 57,409).
+- Wild farm Cerulean Cave 1F 04:17-05:50 and 06:24-11:35: FERALIGATR 89 -> 94, MEWTWO 86 -> 90,
+  LUGIA 77 -> 80, GRAVELER 80 -> 82. (LUGIA lead fainted to WOBBUFFET once - Counter; heal trips ok.)
+- 06:19 Pryce's number at Lake of Rage. He stands on the west lake shore (503,80): surf west from the
+  town shore (go_to warp:0 / Hidden Power House side). `interact` shows him only when close.
+  NOTE: gym leaders ask a yes/no "exchange numbers?" - must answer YES (gymlib.settle2 default is NO).
+  Fixed gym_sched.py talk calls to yesno="yes". Verified: Pryce in phone contacts.
+- 15:51 Whitney's number at Goldenrod Dept Store 6F (window 12:00-16:00).
+- 15:59 Erika's number at Celadon City (1200,251; window 15:00-17:00) after a short chat with Jasmine.
+- 16:08 Janine's number at the Pokemon League Reception Gate (map "Route 22 Pokemon League Reception
+  Gate", 17,10; window 16:00-18:00). From Viridian City: go_to "Reception Gate".
+- 15:55, 16:04, 16:12 Whitney rematches (phone call -> Saffron Fighting Dojo -> talk -> battle; heal at
+  Saffron PC before each; ~3-4 min/fight, +₽5,220 each). Fight #3: FERALIGATR 94 -> 95 -> targets met.
+- Missed today (windows closed): Brock number, Jasmine number, Clair.
+- End: team FERALIGATR 95, MEWTWO 90, LUGIA 80, GRAVELER 82, HO-OH 87, DONPHAN 50; money ₽73,069.
+
+### 2026-12-19 — Run 12 finished (Hall of Fame #5), restock, Exp. Share off, Chuck number
+- Took Exp. Share off HO-OH (back in bag). Saved.
+- Run 12 finished: Will + Koga (earlier), Bruno (220s; +₽7,680; MEWTWO -> Lv84), Karen (207s; +₽7,680),
+  Lance (win ~311s; ₽181,645 -> 192,895 after Lance and savings) -> Hall of Fame -> credits -> new game
+  start -> New Bark Town house (team healed).
+- NOTE: after Koga the back door is locked (`requires_intermediate_warp`); the only way out of the League
+  is forward through the rest of the Elite Four (or a whiteout). User chose: finish run 12.
+- Fixed end scripts: `e4_battle.py` now watches Hall of Fame (`watch_hall_of_fame`), presses START on
+  `animation:credits`, presses A/`continue_game` on title/main menu (before, it spun on `intro:title_screen`
+  until the 510s limit). `skip_end_spam.py`: START on credits, A elsewhere, X fallback. Verified:
+  title screen -> overworld -> saved.
+- Restock at Cerulean Poké Mart (₽143,100): Full Restore x25, Revive x20, Full Heal x10, Ultra Ball x20,
+  Max Repel x10, Escape Rope x2 -> ₽49,795 left. Healed at Cerulean PC.
+- Flew to Cianwood; Chuck's wife (person:0 at 173,360) gave Chuck's Pokégear number (rematch Wed night).
+- Game clock = host clock: 02:02 Saturday when checked (Pokegear). Gym-leader rematches are time-locked:
+  meet the leader first to get their number, then call on their day/window. Saved in Cianwood City.
+
+### 2026-12-18 — MEWTWO caught, team rebuilt, farming tests
+- Cerulean Cave B1F: MEWTWO Lv70 weakened (Ice Fang + Whirlpool) → **caught with an Ultra Ball**
+  (attempt 2 after soft reset; 50 Ultra Balls left).
+- Healed at Cerulean PC. Taught LUGIA Fly (HM02, forgot Safeguard); boxed TOGETIC Lv46.
+  Used 1 Rare Candy on each of the 5: FERALIGATR 79, HO-OH 61, GRAVELER 74, LUGIA 72, MEWTWO 71.
+  MEWTWO learned Psychic (forgot Power Swap).
+- Sold 2 Nuggets (+₽10,000 → ₽164,205); sold spare hold items (+₽300).
+- Farming tests (all measured): wild battles pay **₽0** and only give EXP — Cerulean Cave 1F
+  844 EXP/battle, Route 28 992, Mt Silver Cave 1F 807 (≈25-30 s per battle ≈ 2,000 EXP/min).
+  Elite Four rematch: Will, Koga, Bruno beaten → **₽5,580 each** + big EXP, but 4 of 5 mons
+  fainted and you cannot leave the League to heal → soft reset to the League lobby save.
+  Selling items pays ₽50-100 each (not a farm). Best farm = elite rematch money (too hard now)
+  or wild-battle EXP grind.
+- Grinding wild battles in Cerulean Cave 1F with FERALIGATR (one-shots Lv38-40): FERALIGATR hit
+  Lv80 after 2 battles. Background script /tmp/grind_cave.py (log /tmp/grind_cave.log);
+  auto-heal trip to Cerulean PC every 40 battles / low PP; saves every 5 battles.
+
+### 2026-12-18 — All 16 badges (Blue), HM08 Rock Climb, Silver Wing, LUGIA caught
+- Blaine beaten in Seafoam Islands Cinnabar Gym (FERALIGATR) → **Volcano Badge (15)**, TM50 Overheat.
+- Spoke to Blue on Cinnabar Island; solved the spinner-tile maze in Viridian Gym. Lost twice
+  (Gyarados swept), then beat Blue with a planned fight (Ho-Oh vs Exeggutor/Machamp, Feraligatr
+  Ice Fang on Gyarados) → **Earth Badge (16)**, TM92 Trick Room.
+- Prof. Oak (Pallet Town lab) → HM08 Rock Climb; taught to GRAVELER (forgot Tackle).
+- Hidden Rare Candies: Cinnabar (1030,481) and Olivine (308,256) → Rare Candy x12.
+- Old man in Pewter City → Silver Wing; Sage in Whirl Islands B2F let us pass; Lugia Lv70 in
+  Whirl Islands B3F Lugia Cave: weakened (Ice Fang + Whirlpool) → **caught with an Ultra Ball**
+  (attempt 2 after soft reset; bought 40 Ultra Balls at Olivine Mart for ₽48,000).
+- Used 1 Rare Candy on each of the 6: FERALIGATR 77, HO-OH 60, GRAVELER 72, WEEPINBELL 46,
+  TOGETIC 46, LUGIA 71. Saved at Olivine Pokécenter.
+
 
 ### 2026-12-17 — Rising Badge (8/8), Ho-Oh, Victory Road, Rival SILVER
 - Ice Path → Blackthorn City → Dragon's Den quiz (ALLY, STRATEGY, ANYONE, LOVE, BOTH) →

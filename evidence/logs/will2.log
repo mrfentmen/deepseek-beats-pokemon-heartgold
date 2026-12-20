@@ -1,0 +1,43 @@
+attendant: True
+   [field] attendant: They are really tough! You cannot exit once you enter.
+   [field] attendant: Are you ready?
+   [field] attendant: Be courageous and go for it!
+warp1: True
+pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 16, 'facing': 'north', 'movement': 'walk', 'height': 0}
+walk: True
+interact: True
+   [battle] Elite Four Will sent out BRONZONG!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+40s screen=battle_command
+    [battle_command] HO-OH 224/224 vs BRONZONG 163/163 (turn 1)
+       [battle] The foe’s BRONZONG was burned!
+       [battle] The foe’s BRONZONG used Gravity!
+       [battle] Gravity intensified!
+       [battle] HO-OH couldn’t stay airborne because of gravity!
+       [battle] The foe’s BRONZONG is hurt by its burn!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 224/224 vs BRONZONG 55/163 (turn 2)
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 224/224 vs GRUMPIG 181/181 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Confuse Ray!
+       [battle] HO-OH became confused!
+       [battle] What will HO-OH do?
+    [battle_command] HO-OH 224/224 vs GRUMPIG 84/181 (turn 4)
+       [battle] HO-OH is confused!
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] HO-OH grew to Lv. 62! 
+79s screen=press_to_continue:level_up_stats
+217s screen=overworld
+217s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+team: [('HO-OH', 62, '0/227'), ('FERALIGATR', 82, '246/246'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177')]
+money: 170085

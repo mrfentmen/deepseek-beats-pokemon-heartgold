@@ -1,0 +1,90 @@
+0s screen=battle_command
+0s   FERALIGATR 251/251 vs SALAMENCE 240/240 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] HO-OH gained 2521 Exp. Points! 
+       [battle] FERALIGATR gained 840 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+20s screen=dialogue:battle
+     [battle] What will FERALIGATR do?
+20s   FERALIGATR 251/251 vs GYARADOS 227/227 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+27s   FERALIGATR 251/251 vs GYARADOS 172/227 (turn 2)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+33s   FERALIGATR 251/251 vs GYARADOS 116/227 (turn 3)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+40s   FERALIGATR 200/251 vs GYARADOS 62/227 (turn 4)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+48s   FERALIGATR 152/251 vs GYARADOS 5/227 (turn 5)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+53s   FERALIGATR 104/251 vs GYARADOS 5/227 (turn 6)
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] FERALIGATR gained 1558 Exp. Points! 
+       [battle] Champion Lance sent out ALTARIA!
+       [battle] What will FERALIGATR do?
+69s   FERALIGATR 58/251 vs ALTARIA 214/214 (turn 7)
+       [battle] The foe’s ALTARIA used Double Team!
+       [battle] The foe’s ALTARIA’s evasiveness rose!
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s ALTARIA was frozen solid!
+       [battle] What will FERALIGATR do?
+78s   FERALIGATR 58/251 vs ALTARIA 78/214 (turn 8)
+       [battle] The foe’s ALTARIA is frozen solid!
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+80s   FERALIGATR 58/251 vs ALTARIA 78/214 (turn 9)
+       [battle] The foe’s ALTARIA fainted! 
+       [battle] HO-OH gained 1470 Exp. Points! 
+       [battle] FERALIGATR gained 1470 Exp. Points! 
+       [battle] FERALIGATR’s perish count fell to 3!
+       [battle] Champion Lance sent out DRAGONITE!
+       [battle] What will FERALIGATR do?
+98s   FERALIGATR 58/251 vs DRAGONITE 244/244 (turn 10)
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] FERALIGATR fainted! 
+110s   HO-OH 145/241 vs DRAGONITE 244/244 (turn 1)
+       [battle] HO-OH has no moves left! 
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] HO-OH used Struggle!
+       [battle] HO-OH is hit with recoil!
+       [battle] What will HO-OH do?
+120s   HO-OH 39/241 vs DRAGONITE 217/244 (turn 2)
+       [battle] HO-OH fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10080 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+151s screen=overworld
+151s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+151s team: [('GRAVELER', 78, '179/179'), ('MEWTWO', 76, '263/263'), ('LUGIA', 74, '259/259'), ('HO-OH', 66, '241/241'), ('FERALIGATR', 84, '251/251')]
+151s money: 132005
+167s save: True

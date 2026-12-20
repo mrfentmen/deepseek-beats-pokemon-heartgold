@@ -1,0 +1,6 @@
+start: battle_command 
+    dlg: [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+    dlg: [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+END: overworld Pokémon League (Pokemon League Will Room) (6,11) [('FERALIGATR', 95, '248/283'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] 78649
+save: True
+EXIT=0

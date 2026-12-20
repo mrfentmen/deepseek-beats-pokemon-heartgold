@@ -1,0 +1,28 @@
+0s start Pokémon League (Pokemon League Bruno Room) 6 11 | team: [('FERALIGATR', 82, '0/246'), ('LUGIA', 72, '0/251'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '0/227')]
+8s warp1 -> True Pokémon League (Pokemon League Karen Room)
+8s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+9s adjacent: (6, 11)
+10s interact: True now: dialogue:field
+   [battle] Go! MEWTWO!
+   [battle] MEWTWO is exerting its Pressure!
+   [battle] The foe’s WEAVILE is exerting its Pressure!
+   [battle] What will MEWTWO do?
+29s screen=battle_command
+    [battle_command] MEWTWO 242/242 vs WEAVILE 177/177 (turn 1)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s WEAVILE used Night Slash!
+       [battle] It’s super effective!
+       [battle] What will MEWTWO do?
+    [battle_command] MEWTWO 114/242 vs WEAVILE 177/177 (turn 2)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s WEAVILE used Night Slash!
+       [battle] It’s super effective!
+       [battle] MEWTWO fainted! 
+47s screen=party:battle_replace_fainted
+127s screen=overworld
+127s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+127s team: [('FERALIGATR', 82, '246/246'), ('LUGIA', 72, '251/251'), ('MEWTWO', 71, '242/242'), ('GRAVELER', 77, '177/177'), ('HO-OH', 62, '227/227')]
+127s money: 171585
+146s save: True

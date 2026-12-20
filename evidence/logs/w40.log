@@ -1,0 +1,14 @@
+    [battle_command] FERALIGATR 106/110 vs TENTACRUEL 17/65 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The wild TENTACRUEL fainted! 
+       [battle] FERALIGATR gained 615 Exp. Points! 
+       [battle] FERALIGATR grew to Lv. 36! 
+     FERALIGATR Lv36: Max HP 112 (+2), Attack 88 (+2), Defense 75 (+2), Sp. Atk 73 (+2), Sp. Def 75 (+3), Speed 79 (+3)
+     FERALIGATR Lv36: Max HP 112 (+2), Attack 88 (+2), Defense 75 (+2), Sp. Atk 73 (+2), Sp. Def 75 (+3), Speed 79 (+3)
+25s settle: overworld
+27s walk exit:south True {"map": "Route 41", "x": 251, "y": 320, "facing": "south", "movement": "surf", "height": 1} overworld
+28s END pos: {"map": "Route 41", "x": 251, "y": 320, "facing": "south", "movement": "surf", "height": 1} kind: overworld
+28s team: [('FERALIGATR', 36, '108/112'), ('BELLSPROUT', 8, '26/26'), ('TOGEPI', 7, '23/23'), ('GEODUDE', 11, '30/30')] money: 29357
+28s people: null
+28s exits: ["exit:north \u2192 Route 40 along 224..253,320 (nearest 251,320: here) (partly over water)", "warp:2 at 237,340 (14 west, 20 south) \u2192 Whirl Islands (Whirl Islands 1F) (37,25) [requires_field_moves: [whirlpool]]", "exit:west \u2192 Cianwood City along 192,320..379 (nearest 192,320: 59 west) (partly over water)", "warp:3 at 241,372 (10 west, 52 south) \u2192 Whirl Islands (Whirl Islands 1F) (52,59) [requires_field_moves: [whirlpool]]", "warp:0 at 208,341 (43 west, 21 south) \u2192 Whirl Islands (Whirl Islands 1F) (11,20) [requires_field_moves: [whirlpool]]", "warp:1 at 211,370 (40 west, 50

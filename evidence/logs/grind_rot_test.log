@@ -1,0 +1,6 @@
+     0s START Cerulean Cave (Cerulean Cave 1F) | team: [('FERALIGATR', 88, '263/263'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | money: 49795
+    34s battle#1 WOBBUFFET 37 | team: [('FERALIGATR', 88, '263/263'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 56
+    65s battle#2 MAGNETON 40 | team: [('FERALIGATR', 88, '263/263'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 55
+   102s battle#3 MAGNETON 40 | team: [('FERALIGATR', 89, '266/266'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 54
+   102s END battles=3 | team: [('FERALIGATR', 89, '266/266'), ('MEWTWO', 84, '302/302'), ('LUGIA', 77, '269/269'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+   120s final save done | screen: overworld

@@ -1,0 +1,152 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 87, '260/260'), ('MEWTWO', 82, '145/291'), ('LUGIA', 76, '164/266'), ('HO-OH', 83, '301/301'), ('GRAVELER', 80, '91/183'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+27s   FERALIGATR 260/260 vs SALAMENCE 240/240 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+50s   FERALIGATR 260/260 vs GYARADOS 227/227 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+57s   FERALIGATR 260/260 vs GYARADOS 172/227 (turn 2)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+64s   FERALIGATR 225/260 vs GYARADOS 115/227 (turn 3)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+71s   FERALIGATR 189/260 vs GYARADOS 55/227 (turn 4)
+       [battle] Champion Lance used one Full Restore!
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+78s   FERALIGATR 189/260 vs GYARADOS 227/227 (turn 5)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+85s   FERALIGATR 156/260 vs GYARADOS 172/227 (turn 6)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+92s   FERALIGATR 156/260 vs GYARADOS 113/227 (turn 7)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR flinched!
+       [battle] What will FERALIGATR do?
+97s   FERALIGATR 103/260 vs GYARADOS 113/227 (turn 8)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+102s   FERALIGATR 50/260 vs GYARADOS 113/227 (turn 9)
+115s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+115s   FERALIGATR 213/260 vs GYARADOS 113/227 (turn 10)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+123s   FERALIGATR 165/260 vs GYARADOS 59/227 (turn 11)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+130s   FERALIGATR 117/260 vs GYARADOS 4/227 (turn 12)
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] FERALIGATR gained 1558 Exp. Points! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] Champion Lance sent out GARCHOMP!
+       [battle] What will FERALIGATR do?
+149s   FERALIGATR 66/260 vs GARCHOMP 259/259 (turn 13)
+165s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+165s   FERALIGATR 137/260 vs GARCHOMP 259/259 (turn 14)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] What will FERALIGATR do?
+175s   FERALIGATR 17/260 vs GARCHOMP 151/259 (turn 15)
+196s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+196s   FERALIGATR 145/260 vs GARCHOMP 151/259 (turn 16)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s GARCHOMP flinched!
+       [battle] What will FERALIGATR do?
+204s   FERALIGATR 145/260 vs GARCHOMP 43/259 (turn 17)
+       [battle] It’s super effective!
+       [battle] The foe’s GARCHOMP fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out DRAGONITE!
+       [battle] What will FERALIGATR do?
+220s   FERALIGATR 145/260 vs DRAGONITE 244/244 (turn 18)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s DRAGONITE used Safeguard!
+       [battle] The foe’s team became cloaked in a mystical veil!
+       [battle] What will FERALIGATR do?
+228s   FERALIGATR 145/260 vs DRAGONITE 136/244 (turn 19)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s DRAGONITE restored its health using its Sitrus Berry!
+       [battle] The foe’s DRAGONITE used Hyper Beam!
+       [battle] What will FERALIGATR do?
+239s   FERALIGATR 71/260 vs DRAGONITE 93/244 (turn 20)
+252s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+252s   FERALIGATR 260/260 vs DRAGONITE 93/244 (turn 21)
+       [battle] It’s super effective!
+       [battle] The foe’s DRAGONITE fainted! 
+       [battle] FERALIGATR gained 1750 Exp. Points! 
+       [battle] HO-OH gained 1750 Exp. Points! 
+       [battle] Champion Lance sent out CHARIZARD!
+       [battle] What will FERALIGATR do?
+269s   FERALIGATR 260/260 vs CHARIZARD 204/204 (turn 22)
+       [battle] FERALIGATR gained 1522 Exp. Points! 
+       [battle] HO-OH gained 1522 Exp. Points! 
+       [battle] The foe is no longer protected by Safeguard!
+       [battle] Champion Lance sent out ALTARIA!
+       [battle] All right! I thought this would never happen! 
+       [battle] What will FERALIGATR do?
+293s   FERALIGATR 260/260 vs ALTARIA 214/214 (turn 23)
+       [battle] The foe’s ALTARIA used Perish Song!
+       [battle] All Pokémon hearing the song will faint in three turns!
+       [battle] FERALIGATR’s perish count fell to 3!
+       [battle] The foe’s ALTARIA’s perish count fell to 3!
+       [battle] I never give up, no matter what. You must be the same? 
+       [battle] What will FERALIGATR do?
+304s   FERALIGATR 260/260 vs ALTARIA 102/214 (turn 24)
+       [battle] The foe’s ALTARIA fainted! 
+       [battle] FERALIGATR gained 1470 Exp. Points! 
+       [battle] HO-OH gained 1470 Exp. Points! 
+       [battle] Player defeated Champion Lance!
+       [battle] ...It’s over. But it’s an odd feeling. I’m not angry that I lost. In fact, I feel happy. Happy that I
+       [battle] BOND got $15000 for winning! Sent some to Mom! 
+325s screen=overworld
+325s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Lance Room)', 'x': 6, 'y': 8, 'facing': 'north', 'movement': 'walk', 'height': 4}
+325s team: [('FERALIGATR', 87, '260/260'), ('MEWTWO', 82, '145/291'), ('LUGIA', 76, '164/266'), ('HO-OH', 83, '301/301'), ('GRAVELER', 80, '91/183'), ('DONPHAN', 50, '154/154')]
+325s money: 91105
+326s save: False

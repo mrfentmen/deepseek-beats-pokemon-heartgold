@@ -1,0 +1,42 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 63, '231/231'), ('FERALIGATR', 83, '249/249'), ('LUGIA', 73, '255/255'), ('MEWTWO', 73, '250/250'), ('GRAVELER', 77, '177/177')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+   [battle] Elite Four Will sent out BRONZONG!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+24s screen=battle_command
+24s   HO-OH 231/231 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG used Reflect!
+       [battle] The foe’s Reflect raised its team’s Defense!
+       [battle] What will HO-OH do?
+31s   HO-OH 231/231 vs BRONZONG 53/163 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+43s   HO-OH 231/231 vs GRUMPIG 181/181 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG was burned!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] The foe’s GRUMPIG is hurt by its burn!
+       [battle] What will HO-OH do?
+54s   HO-OH 143/231 vs GRUMPIG 41/181 (turn 4)
+       [battle] A critical hit!
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+73s screen=dialogue:battle
+188s screen=overworld
+188s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+188s team: [('HO-OH', 64, '0/234'), ('FERALIGATR', 83, '249/249'), ('LUGIA', 73, '255/255'), ('MEWTWO', 73, '250/250'), ('GRAVELER', 77, '177/177')]
+188s money: 185445
+206s save: True

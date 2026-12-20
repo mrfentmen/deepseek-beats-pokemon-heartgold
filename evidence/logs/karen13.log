@@ -1,0 +1,115 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 79, '181/181'), ('MEWTWO', 80, '282/282'), ('LUGIA', 76, '266/266'), ('HO-OH', 77, '140/280'), ('FERALIGATR', 86, '128/257'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+20s   GRAVELER 181/181 vs WEAVILE 177/177 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 1321 Exp. Points! 
+       [battle] HO-OH gained 1321 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+38s   GRAVELER 107/181 vs ABSOL 171/171 (turn 2)
+       [battle] The foe’s ABSOL used Night Slash!
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s Defense fell!
+       [battle] What will GRAVELER do?
+46s   GRAVELER 70/181 vs ABSOL 73/171 (turn 3)
+       [battle] The foe’s ABSOL used Night Slash!
+       [battle] A critical hit!
+       [battle] GRAVELER fainted! 
+57s   MEWTWO 282/282 vs ABSOL 73/171 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] MEWTWO gained 1155 Exp. Points! 
+       [battle] HO-OH gained 1155 Exp. Points! 
+       [battle] HO-OH grew to Lv. 78! 
+     HO-OH Lv78: Max HP 283 (+3), Attack 236 (+3), Defense 160 (+3), Sp. Atk 232 (+3), Sp. Def 258 (+3), Speed 169 (+2)
+     HO-OH Lv78: Max HP 283 (+3), Attack 236 (+3), Defense 160 (+3), Sp. Atk 232 (+3), Sp. Def 258 (+3), Speed 169 (+2)
+73s   MEWTWO 282/282 vs SPIRITOMB 152/152 (turn 1)
+       [battle] The foe’s SPIRITOMB cut its own HP and laid a curse on MEWTWO!
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] MEWTWO gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] Elite Four Karen sent out UMBREON!
+     [battle] What will MEWTWO do?
+93s   MEWTWO 212/282 vs UMBREON 214/214 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s UMBREON flinched!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+99s   MEWTWO 142/282 vs UMBREON 152/214 (turn 2)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+109s   MEWTWO 72/282 vs UMBREON 147/214 (turn 3)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s UMBREON flinched!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+115s   MEWTWO 2/282 vs UMBREON 104/214 (turn 4)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] MEWTWO fainted! 
+128s   LUGIA 266/266 vs UMBREON 66/214 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s UMBREON fainted! 
+       [battle] LUGIA gained 1350 Exp. Points! 
+       [battle] HO-OH gained 1350 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] What will LUGIA do?
+141s   LUGIA 266/266 vs HONCHKROW 221/221 (turn 2)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s HONCHKROW used Thunder Wave!
+       [battle] LUGIA is paralyzed! It may be unable to move!
+       [battle] What will LUGIA do?
+147s   LUGIA 266/266 vs HONCHKROW 77/221 (turn 3)
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] LUGIA gained 1281 Exp. Points! 
+       [battle] HO-OH gained 1281 Exp. Points! 
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will LUGIA do?
+167s   LUGIA 164/266 vs HOUNDOOM 186/186 (turn 4)
+       [battle] The foe’s HOUNDOOM used Nasty Plot!
+       [battle] The foe’s HOUNDOOM’s Sp. Atk sharply rose!
+       [battle] LUGIA used Aeroblast!
+       [battle] You’re no ordinary Trainer to have gotten this far. 
+       [battle] What will LUGIA do?
+175s   LUGIA 164/266 vs HOUNDOOM 65/186 (turn 5)
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] It’s super effective!
+       [battle] LUGIA is paralyzed! It can’t move!
+       [battle] What will LUGIA do?
+182s   LUGIA 2/266 vs HOUNDOOM 65/186 (turn 6)
+       [battle] The foe’s HOUNDOOM used Flamethrower!
+       [battle] LUGIA fainted! 
+193s   HO-OH 143/283 vs HOUNDOOM 65/186 (turn 1)
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] HO-OH gained 2754 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+213s screen=overworld
+213s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+213s team: [('GRAVELER', 79, '0/181'), ('MEWTWO', 80, '0/282'), ('LUGIA', 76, '0/266'), ('HO-OH', 78, '143/283'), ('FERALIGATR', 86, '128/257'), ('DONPHAN', 50, '154/154')]
+213s money: 160015
+229s save: True

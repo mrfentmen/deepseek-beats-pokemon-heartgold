@@ -1,0 +1,130 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 78, '179/179'), ('MEWTWO', 76, '263/263'), ('LUGIA', 74, '259/259'), ('HO-OH', 68, '248/248'), ('FERALIGATR', 84, '251/251'), ('TOGETIC', 46, '117/117')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+21s   GRAVELER 179/179 vs WEAVILE 177/177 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 1321 Exp. Points! 
+       [battle] HO-OH gained 1321 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+42s   GRAVELER 101/179 vs ABSOL 171/171 (turn 2)
+       [battle] The foe’s ABSOL used Detect!
+       [battle] The foe’s ABSOL protected itself!
+       [battle] GRAVELER used Rock Smash!
+       [battle] The foe’s ABSOL protected itself!
+       [battle] What will GRAVELER do?
+48s   GRAVELER 101/179 vs ABSOL 171/171 (turn 3)
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s Defense fell!
+       [battle] The foe’s ABSOL’s perish count fell to 3!
+       [battle] GRAVELER’s perish count fell to 3!
+       [battle] What will GRAVELER do?
+59s   GRAVELER 101/179 vs ABSOL 67/171 (turn 4)
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 1155 Exp. Points! 
+       [battle] HO-OH gained 1155 Exp. Points! 
+       [battle] GRAVELER’s perish count fell to 2!
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+79s   GRAVELER 76/179 vs HOUNDOOM 186/186 (turn 5)
+       [battle] It’s super effective!
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] GRAVELER gained 1377 Exp. Points! 
+       [battle] HO-OH gained 1377 Exp. Points! 
+       [battle] GRAVELER’s perish count fell to 1!
+       [battle] Elite Four Karen sent out SPIRITOMB!
+     [battle] The foe’s SPIRITOMB is exerting its Pressure!
+     [battle] What will GRAVELER do?
+108s   GRAVELER 8/179 vs SPIRITOMB 152/152 (turn 1)
+       [battle] GRAVELER used Rock Throw!
+       [battle] The foe’s SPIRITOMB used Curse!
+       [battle] The foe’s SPIRITOMB cut its own HP and laid a curse on GRAVELER!
+       [battle] GRAVELER is afflicted by the curse!
+       [battle] GRAVELER fainted! 
+127s   MEWTWO 263/263 vs SPIRITOMB 24/152 (turn 1)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] MEWTWO used Rock Slide!
+       [battle] What will MEWTWO do?
+137s   MEWTWO 263/263 vs SPIRITOMB 97/152 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO became confused!
+       [battle] What will MEWTWO do?
+142s   MEWTWO 263/263 vs SPIRITOMB 48/152 (turn 3)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] MEWTWO gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] Elite Four Karen sent out UMBREON!
+       [battle] What will MEWTWO do?
+160s   MEWTWO 263/263 vs UMBREON 214/214 (turn 4)
+       [battle] MEWTWO is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] What will MEWTWO do?
+170s   MEWTWO 99/263 vs UMBREON 214/214 (turn 5)
+       [battle] MEWTWO snapped out of confusion!
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s UMBREON flinched!
+       [battle] What will MEWTWO do?
+176s   MEWTWO 99/263 vs UMBREON 165/214 (turn 6)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will MEWTWO do?
+183s   MEWTWO 99/263 vs UMBREON 114/214 (turn 7)
+       [battle] The foe’s UMBREON avoided the attack!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will MEWTWO do?
+190s   MEWTWO 99/263 vs UMBREON 114/214 (turn 8)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s UMBREON restored its health using its Sitrus Berry!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] A critical hit!
+       [battle] It’s super effective!
+       [battle] MEWTWO fainted! 
+209s   LUGIA 259/259 vs UMBREON 139/214 (turn 1)
+       [battle] The foe’s UMBREON fainted! 
+       [battle] LUGIA gained 1350 Exp. Points! 
+       [battle] HO-OH gained 1350 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will LUGIA do?
+227s   LUGIA 259/259 vs HONCHKROW 221/221 (turn 2)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s HONCHKROW used Drill Peck!
+       [battle] You’re no ordinary Trainer to have gotten this far. 
+       [battle] What will LUGIA do?
+238s   LUGIA 204/259 vs HONCHKROW 95/221 (turn 3)
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] LUGIA gained 1281 Exp. Points! 
+       [battle] HO-OH gained 1281 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+     [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+265s screen=overworld
+265s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+265s team: [('GRAVELER', 78, '0/179'), ('MEWTWO', 76, '0/263'), ('LUGIA', 74, '204/259'), ('HO-OH', 68, '248/248'), ('FERALIGATR', 84, '251/251'), ('TOGETIC', 46, '117/117')]
+265s money: 154685
+281s save: True

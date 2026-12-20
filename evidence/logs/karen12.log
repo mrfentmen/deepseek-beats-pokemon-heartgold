@@ -1,0 +1,127 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 79, '181/181'), ('MEWTWO', 80, '282/282'), ('LUGIA', 76, '266/266'), ('HO-OH', 76, '139/276'), ('FERALIGATR', 86, '128/257'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+22s   GRAVELER 181/181 vs WEAVILE 177/177 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 1321 Exp. Points! 
+       [battle] HO-OH gained 1321 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+45s   GRAVELER 109/181 vs ABSOL 171/171 (turn 2)
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 1155 Exp. Points! 
+       [battle] HO-OH gained 1155 Exp. Points! 
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+65s   GRAVELER 85/181 vs HOUNDOOM 186/186 (turn 3)
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] GRAVELER fainted! 
+77s   MEWTWO 282/282 vs HOUNDOOM 186/186 (turn 1)
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] MEWTWO gained 1377 Exp. Points! 
+       [battle] HO-OH gained 1377 Exp. Points! 
+       [battle] Elite Four Karen sent out SPIRITOMB!
+       [battle] The foe’s SPIRITOMB is exerting its Pressure!
+       [battle] What will MEWTWO do?
+95s   MEWTWO 282/282 vs SPIRITOMB 152/152 (turn 2)
+       [battle] The foe’s SPIRITOMB used Sucker Punch!
+       [battle] It’s super effective!
+       [battle] MEWTWO used Rock Slide!
+       [battle] What will MEWTWO do?
+103s   MEWTWO 172/282 vs SPIRITOMB 93/152 (turn 3)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] What will MEWTWO do?
+111s   MEWTWO 103/282 vs SPIRITOMB 103/152 (turn 4)
+       [battle] The foe’s SPIRITOMB used Sucker Punch!
+       [battle] It’s super effective!
+       [battle] MEWTWO fainted! 
+125s   LUGIA 266/266 vs SPIRITOMB 103/152 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] LUGIA became confused!
+       [battle] What will LUGIA do?
+130s   LUGIA 266/266 vs SPIRITOMB 22/152 (turn 2)
+       [battle] LUGIA used Aeroblast!
+       [battle] A critical hit!
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] LUGIA gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] Elite Four Karen sent out UMBREON!
+     [battle] What will LUGIA do?
+151s   LUGIA 266/266 vs UMBREON 214/214 (turn 1)
+       [battle] LUGIA is confused!
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] What will LUGIA do?
+159s   LUGIA 188/266 vs UMBREON 136/214 (turn 2)
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+166s   LUGIA 168/266 vs UMBREON 136/214 (turn 3)
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] What will LUGIA do?
+172s   LUGIA 149/266 vs UMBREON 136/214 (turn 4)
+       [battle] The attack of the foe’s UMBREON missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s UMBREON restored its health using its Sitrus Berry!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] LUGIA fainted! 
+195s   HO-OH 139/276 vs UMBREON 149/214 (turn 1)
+       [battle] HO-OH used Punishment!
+       [battle] It’s not very effective...
+       [battle] The foe’s UMBREON used Payback!
+       [battle] What will HO-OH do?
+202s   HO-OH 25/276 vs UMBREON 119/214 (turn 2)
+       [battle] HO-OH used Punishment!
+       [battle] It’s not very effective...
+       [battle] The foe’s UMBREON used Payback!
+       [battle] HO-OH fainted! 
+215s   FERALIGATR 128/257 vs UMBREON 88/214 (turn 1)
+       [battle] A critical hit!
+       [battle] The foe’s UMBREON fainted! 
+       [battle] FERALIGATR gained 2701 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will FERALIGATR do?
+230s   FERALIGATR 128/257 vs HONCHKROW 221/221 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HONCHKROW used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] You’re no ordinary Trainer to have gotten this far. 
+       [battle] What will FERALIGATR do?
+240s   FERALIGATR 128/257 vs HONCHKROW 26/221 (turn 3)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+248s   FERALIGATR 128/257 vs HONCHKROW 221/221 (turn 4)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] FERALIGATR gained 2563 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+268s screen=overworld
+268s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+268s team: [('GRAVELER', 79, '0/181'), ('MEWTWO', 80, '0/282'), ('LUGIA', 76, '0/266'), ('HO-OH', 76, '0/276'), ('FERALIGATR', 86, '65/257'), ('DONPHAN', 50, '154/154')]
+268s money: 162655
+269s save: False

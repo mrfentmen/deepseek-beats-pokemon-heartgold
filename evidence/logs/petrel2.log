@@ -1,0 +1,70 @@
+     [field] region to support Team Rocket!
+     [field] This time I won’t hold back! Give me all you’ve got!
+     [battle] You are challenged by Executive Petrel! 
+     [battle] Executive Petrel sent out KOFFING!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 133/133 vs KOFFING 67/67 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] A critical hit!
+       [battle] The foe’s KOFFING fainted! 
+       [battle] FERALIGATR gained 732 Exp. Points! 
+       [battle] Executive Petrel sent out WEEZING!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 133/133 vs WEEZING 87/87 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s WEEZING used SmokeScreen!
+       [battle] FERALIGATR’s accuracy fell!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 133/133 vs WEEZING 9/87 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s WEEZING avoided the attack!
+       [battle] The foe’s WEEZING used Explosion!
+       [battle] The foe’s WEEZING fainted! 
+       [battle] FERALIGATR gained 1185 Exp. Points! 
+       [battle] FERALIGATR grew to Lv. 44! 
+     FERALIGATR Lv44: Max HP 136 (+3), Attack 109 (+3), Defense 92 (+2), Sp. Atk 89 (+2), Sp. Def 93 (+2), Speed 100 (+3)
+     FERALIGATR Lv44: Max HP 136 (+3), Attack 109 (+3), Defense 92 (+2), Sp. Atk 89 (+2), Sp. Def 93 (+2), Speed 100 (+3)
+    [battle_command] FERALIGATR 38/136 vs KOFFING 67/67 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s KOFFING avoided the attack!
+       [battle] The foe’s KOFFING used Sludge!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 23/136 vs KOFFING 67/67 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s KOFFING fainted! 
+       [battle] FERALIGATR gained 732 Exp. Points! 
+       [battle] Executive Petrel sent out KOFFING!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 23/136 vs KOFFING 67/67 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s KOFFING fainted! 
+       [battle] FERALIGATR gained 732 Exp. Points! 
+       [battle] Executive Petrel sent out KOFFING!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 23/136 vs KOFFING 67/67 (turn 4)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s KOFFING fainted! 
+       [battle] FERALIGATR gained 732 Exp. Points! 
+       [battle] Executive Petrel sent out KOFFING!
+       [battle] What? Am I losing? 
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 23/136 vs KOFFING 67/67 (turn 5)
+       [battle] The foe’s KOFFING fainted! 
+       [battle] FERALIGATR gained 732 Exp. Points! 
+       [battle] Player defeated Executive Petrel!
+       [battle] OK, OK. I’ll tell you where he is. 
+       [battle] BOND got $1200 for winning! Sent some to Mom! 
+       [field] Petrel: Listen carefully.
+     [field] It’s at the far end of the Goldenrod Tunnel.
+     [field] I am a nice guy. I will give you the Basement Key to get to the
+     [field] underground warehouse.
+     [field] Take it with gratitude!
+     [field] BOND obtained the Basement Key!
+     [field] BOND put the Basement Key in the KEY ITEMS Pocket.
+163s settle 0 overworld
+163s   kind: overworld pos: {"map": "Radio Tower (Goldenrod Radio Tower 5F)", "x": 6, "y": 13, "facing": "west", "movement": "walk", "height": 0}
+163s END kind: overworld
+163s team: [('FERALIGATR', 44, '23/136')] money: 53471
+163s bag key: "item:468 Apricorn Box x1, item:465 Vs. Recorder x1, item:477 SquirtBottle x1, item:470 Berry Pots x1, item:478 Red Scale x1, item:504 RageCandyBar x1, item:476 Basement Key x1"
+163s people: ["person:2 Executive Petrel (trainer, not beaten) at 5,13 (1 west) facing east"]

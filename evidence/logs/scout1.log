@@ -1,0 +1,13 @@
+start: dialogue:field Route 3 (1148,118)
+    dlg: [battle] You are challenged by Black Belt Manford! 
+    dlg: [battle] Black Belt Manford sent out POLIWRATH!
+    dlg: [battle] Go! MEWTWO!
+    dlg: [battle] MEWTWO is exerting its Pressure!
+    dlg: [battle] What will MEWTWO do?
+settled: overworld Route 3 (1148,118)
+  fly Viridian City: True landed in Viridian City
+viridian: overworld Viridian City (1032,263)
+exits: ["warp:4 at 1032,262 (1 north) \u2192 Viridian City (Viridian Pokecenter 1F) (8,19)", "warp:2 at 1036,253 (4 east, 10 north) \u2192 Viridian City (Viridian Trainer House 1F) (5,15)", "warp:3 at 1042,253 (10 east, 10 north) \u2192 Viridian City (Viridian Pokemart) (4,11)", "warp:1 at 1034,244 (2 east, 19 north) \u2192 Viridian City (Viridian Northeast House) (4,8)", "warp:5 at 1036,280 (4 east, 17 south) \u2192 Route 1 (Viridian Route 1 Gatehouse) (5,2) (double door with warp:6: the same doorway, test it once) (step on it, then press south)", "warp:6 at 1037,280 (5 east, 17 south) \u2192 Route 1 (Viridian Route 1 Gatehouse) (5,2) (double door with warp:5: the same doorway, test it once) (step
+  goto Route 2 ok: arrived at 1026,223
+route2: overworld Route 2 (1026,223)
+exits rt2: ["exit:south \u2192 Viridian City along 1024..1029,223 (nearest 1026,223: here)", "warp:0 at 1034,192 (8 east, 31 north) \u2192 Route 2 (Route 2 Viridian Forest South Gatehouse) (5,12) (double door with warp:1: the same doorway, test it once)", "warp:1 at 1035,192 (9 east, 31 north) \u2192 Route 2 (Route 2 Viridian Forest South Gatehouse) (5,12) (double door with warp:0: the same doorway, test it once)", "warp:2 at 1050,192 (24 east, 31 north) \u2192 Route 2 (Route 2 Southeast Gatehouse) (5,12) (double door with warp:3: the same doorway, test it once) [requires_field_moves: [cut]]", "warp:3 at 1051,192 (25 east, 31 north) \u2192 Route 2 (Route 2 Southeast Gatehouse) (5,12) (double door with warp:2: the same doorway, test it once) [requires_field_moves: [cut]]"]

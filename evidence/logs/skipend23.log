@@ -1,0 +1,52 @@
+Traceback (most recent call last):
+  File "/tmp/skip_end_spam.py", line 66, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/tmp/skip_end_spam.py", line 31, in main
+    r = p.act({"type": "watch_hall_of_fame"}, "Watch the Hall of Fame.")
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 39, in act
+    r = call("act", args)
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 17, in call
+    res = m._with_session(
+        lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+    )
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 105, in _with_session
+    return fn()
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 18, in <lambda>
+    lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 78, in _rpc
+    msg, sid = _post(payload, session)
+               ~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 36, in _post
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+EXIT=1

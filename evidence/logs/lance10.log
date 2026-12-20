@@ -1,0 +1,195 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 86, '212/257'), ('MEWTWO', 81, '143/287'), ('LUGIA', 76, '266/266'), ('HO-OH', 79, '255/287'), ('GRAVELER', 79, '90/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+25s   FERALIGATR 212/257 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+34s   FERALIGATR 143/257 vs SALAMENCE 72/240 (turn 2)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] FERALIGATR grew to Lv. 87! 
+     FERALIGATR Lv87: Max HP 260 (+3), Attack 212 (+2), Defense 193 (+2), Sp. Atk 175 (+2), Sp. Def 181 (+2), Speed 198 (+3)
+     FERALIGATR Lv87: Max HP 260 (+3), Attack 212 (+2), Defense 193 (+2), Sp. Atk 175 (+2), Sp. Def 181 (+2), Speed 198 (+3)
+56s   FERALIGATR 146/260 vs GYARADOS 227/227 (turn 1)
+       [battle] FERALIGATR used Waterfall!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+62s   FERALIGATR 146/260 vs GYARADOS 194/227 (turn 2)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Waterfall!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+67s   FERALIGATR 146/260 vs GYARADOS 164/227 (turn 3)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Waterfall!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+74s   FERALIGATR 99/260 vs GYARADOS 130/227 (turn 4)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR flinched!
+       [battle] What will FERALIGATR do?
+79s   FERALIGATR 48/260 vs GYARADOS 130/227 (turn 5)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR fainted! 
+90s   MEWTWO 143/287 vs GYARADOS 130/227 (turn 1)
+       [battle] MEWTWO used Psychic!
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] MEWTWO gained 1558 Exp. Points! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] HO-OH grew to Lv. 80! 
+     HO-OH Lv80: Max HP 290 (+3), Attack 242 (+3), Defense 163 (+1), Sp. Atk 238 (+3), Sp. Def 265 (+4), Speed 173 (+2)
+     HO-OH Lv80: Max HP 290 (+3), Attack 242 (+3), Defense 163 (+1), Sp. Atk 238 (+3), Sp. Def 265 (+4), Speed 173 (+2)
+107s   MEWTWO 143/287 vs GARCHOMP 259/259 (turn 1)
+       [battle] MEWTWO used Psychic!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] MEWTWO fainted! 
+124s   LUGIA 266/266 vs GARCHOMP 93/259 (turn 1)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] LUGIA used Fly!
+       [battle] LUGIA’s attack missed!
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+       [battle] What will LUGIA do?
+133s   LUGIA 167/266 vs GARCHOMP 93/259 (turn 2)
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] LUGIA flew up high!
+       [battle] Champion Lance used one Full Restore!
+       [battle] LUGIA is paralyzed! It can’t move!
+       [battle] What will LUGIA do?
+145s   LUGIA 167/266 vs GARCHOMP 259/259 (turn 3)
+       [battle] LUGIA flew up high!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] The attack of the foe’s GARCHOMP missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+       [battle] What will LUGIA do?
+155s   LUGIA 71/266 vs GARCHOMP 181/259 (turn 4)
+       [battle] LUGIA is paralyzed! It can’t move!
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] The foe’s GARCHOMP used Roar!
+       [battle] HO-OH was dragged out! 
+       [battle] HO-OH is exerting its Pressure!
+       [battle] What will HO-OH do?
+162s   HO-OH 258/290 vs GARCHOMP 181/259 (turn 5)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] What will HO-OH do?
+168s   HO-OH 258/290 vs GARCHOMP 73/259 (turn 6)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP fainted! 
+       [battle] LUGIA gained 840 Exp. Points! 
+       [battle] HO-OH gained 2521 Exp. Points! 
+       [battle] Champion Lance sent out CHARIZARD!
+       [battle] What will HO-OH do?
+181s   HO-OH 258/290 vs CHARIZARD 204/204 (turn 7)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s CHARIZARD used Air Slash!
+       [battle] What will HO-OH do?
+187s   HO-OH 218/290 vs CHARIZARD 124/204 (turn 8)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s CHARIZARD used Air Slash!
+       [battle] What will HO-OH do?
+192s   HO-OH 179/290 vs CHARIZARD 45/204 (turn 9)
+       [battle] Champion Lance used one Full Restore!
+       [battle] HO-OH used Extrasensory!
+       [battle] What will HO-OH do?
+201s   HO-OH 179/290 vs CHARIZARD 119/204 (turn 10)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s CHARIZARD used Hyper Beam!
+       [battle] What will HO-OH do?
+206s   HO-OH 130/290 vs CHARIZARD 40/204 (turn 11)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s CHARIZARD fainted! 
+       [battle] HO-OH gained 3045 Exp. Points! 
+       [battle] Champion Lance sent out ALTARIA!
+       [battle] What will HO-OH do?
+217s   HO-OH 130/290 vs ALTARIA 214/214 (turn 12)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s ALTARIA used Double Team!
+       [battle] The foe’s ALTARIA’s evasiveness rose!
+       [battle] What will HO-OH do?
+222s   HO-OH 130/290 vs ALTARIA 149/214 (turn 13)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s ALTARIA used DragonBreath!
+       [battle] A critical hit!
+       [battle] What will HO-OH do?
+228s   HO-OH 75/290 vs ALTARIA 79/214 (turn 14)
+       [battle] HO-OH used Extrasensory!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s ALTARIA used DragonBreath!
+       [battle] What will HO-OH do?
+232s   HO-OH 50/290 vs ALTARIA 79/214 (turn 15)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s ALTARIA used Perish Song!
+       [battle] All Pokémon hearing the song will faint in three turns!
+       [battle] HO-OH’s perish count fell to 3!
+       [battle] The foe’s ALTARIA’s perish count fell to 3!
+       [battle] What will HO-OH do?
+239s   HO-OH 50/290 vs ALTARIA 13/214 (turn 16)
+       [battle] Champion Lance used one Full Restore!
+       [battle] HO-OH used Extrasensory!
+       [battle] HO-OH’s perish count fell to 2!
+       [battle] The foe’s ALTARIA’s perish count fell to 2!
+       [battle] What will HO-OH do?
+249s   HO-OH 50/290 vs ALTARIA 141/214 (turn 17)
+       [battle] HO-OH used Extrasensory!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s ALTARIA used DragonBreath!
+       [battle] HO-OH’s perish count fell to 1!
+       [battle] The foe’s ALTARIA’s perish count fell to 1!
+       [battle] What will HO-OH do?
+255s   HO-OH 22/290 vs ALTARIA 141/214 (turn 18)
+       [battle] Champion Lance withdrew ALTARIA!
+       [battle] Champion Lance sent out DRAGONITE!
+       [battle] HO-OH used Extrasensory!
+       [battle] HO-OH’s perish count fell to 0!
+       [battle] HO-OH fainted! 
+271s   LUGIA 71/266 vs DRAGONITE 180/244 (turn 1)
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] LUGIA fainted! 
+283s   GRAVELER 90/181 vs DRAGONITE 180/244 (turn 1)
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] GRAVELER fainted! 
+295s   DONPHAN 154/154 vs DRAGONITE 180/244 (turn 1)
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] DONPHAN used Assurance!
+       [battle] What will DONPHAN do?
+301s   DONPHAN 48/154 vs DRAGONITE 164/244 (turn 2)
+       [battle] DONPHAN fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10440 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and hea
+     [field] There! All happy and healthy! Good luck and take care!
+328s screen=overworld
+328s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+328s team: [('FERALIGATR', 87, '260/260'), ('MEWTWO', 81, '287/287'), ('LUGIA', 76, '266/266'), ('HO-OH', 80, '290/290'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+328s money: 122935
+344s save: True

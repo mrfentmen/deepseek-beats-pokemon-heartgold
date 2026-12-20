@@ -1,0 +1,59 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 87, '315/315'), ('FERALIGATR', 87, '260/260'), ('LUGIA', 77, '269/269'), ('MEWTWO', 83, '296/296'), ('GRAVELER', 80, '183/183'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+29s   HO-OH 315/315 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+51s   HO-OH 315/315 vs GRUMPIG 181/181 (turn 2)
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] Elite Four Will sent out GARDEVOIR!
+       [battle] The foe’s GARDEVOIR traced HO-OH’s Pressure!
+       [battle] The foe’s GARDEVOIR is exerting its Pressure!
+       [battle] What will HO-OH do?
+75s   HO-OH 315/315 vs GARDEVOIR 172/172 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] HO-OH gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Fire Blast!
+       [battle] What will HO-OH do?
+96s   HO-OH 315/315 vs JYNX 166/166 (turn 4)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s JYNX fainted! 
+       [battle] HO-OH gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will HO-OH do?
+119s   HO-OH 315/315 vs SLOWBRO 202/202 (turn 5)
+       [battle] It’s super effective!
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] HO-OH gained 2106 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will HO-OH do?
+147s   HO-OH 315/315 vs XATU 171/171 (turn 6)
+       [battle] The foe’s XATU fainted! 
+       [battle] HO-OH gained 2271 Exp. Points! 
+       [battle] Player defeated Elite Four Will!
+       [battle] I... I can’t...believe it... 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+       [field] Elite Four Will: Even though I was defeated, I won’t change my course.
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+178s screen=overworld
+178s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+178s team: [('HO-OH', 87, '315/315'), ('FERALIGATR', 87, '260/260'), ('LUGIA', 77, '269/269'), ('MEWTWO', 83, '296/296'), ('GRAVELER', 80, '183/183'), ('DONPHAN', 50, '154/154')]
+178s money: 164545
+194s save: True

@@ -1,0 +1,18 @@
+0s start: overworld Mt. Silver Cave (Mount Silver Cave Summit) (30,36)
+0s targets: ['person:0 = PKMN Trainer Red (trainer, not beaten) at 30,11']
+0s Red target: person:0
+15s goto: True arrived at 30,12
+15s OVERWORLD Mt. Silver Cave (Mount Silver Cave Summit) (30,12)
+15s FINAL kind: overworld | pos: Mt. Silver Cave (Mount Silver Cave Summit) (30,12)
+15s   team: ('MEWTWO', 91, '328/328')
+15s   team: ('HO-OH', 87, '315/315')
+15s   team: ('LUGIA', 80, '282/282')
+15s   team: ('GRAVELER', 82, '187/187')
+15s   team: ('DONPHAN', 50, '131/154')
+15s   team: ('FERALIGATR', 97, '289/289')
+15s money: 106999
+15s targets after: ['person:0 = PKMN Trainer Red (trainer, not beaten) at 30,11']
+195s  act err: TimeoutError('timed out')
+196s save: None None
+196s DONE
+EXIT:0

@@ -1,0 +1,59 @@
+10s out True {"map": "Goldenrod City", "x": 352, "y": 369, "facing": "south", "movement": "walk", "height": 2}
+10s pos after out: Goldenrod City
+32s gym True {"map": "Goldenrod City (Goldenrod Gym)", "x": 6, "y": 25, "facing": "north", "movement": "walk", "height": 0}
+32s pos after gym: Goldenrod City (Goldenrod Gym)
+67s to whitney True {"map": "Goldenrod City (Goldenrod Gym)", "x": 13, "y": 5, "facing": "north", "movement": "walk", "height": 0} overworld
+68s interact True dialogue:field
+68s     [field] Leader Whitney: Whitney: Hi! I’m Whitney!
+     [field] Leader Whitney: Pokémon are super cute! You want to battle?
+     [field] Leader Whitney: I’m warning you--I’m good!
+     [battle] You are challenged by Leader Whitney! 
+     [battle] Leader Whitney sent out CLEFAIRY!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 94/94 vs CLEFAIRY 52/52 (turn 1)
+       [battle] FERALIGATR used Water Gun!
+       [battle] The foe’s CLEFAIRY used DoubleSlap!
+       [battle] The attack of the foe’s CLEFAIRY missed!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 94/94 vs CLEFAIRY 21/52 (turn 2)
+       [battle] FERALIGATR used Water Gun!
+       [battle] The foe’s CLEFAIRY fainted! 
+       [battle] FERALIGATR gained 247 Exp. Points! 
+       [battle] Leader Whitney sent out MILTANK!
+       [battle] H-hey! Just one left? But... I ain’t losin’, you hear? 
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 94/94 vs MILTANK 67/67 (turn 3)
+       [battle] FERALIGATR used Water Gun!
+       [battle] The foe’s MILTANK used Stomp!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 84/94 vs MILTANK 37/67 (turn 4)
+       [battle] FERALIGATR used Water Gun!
+       [battle] The foe’s MILTANK used Milk Drink!
+       [battle] The foe’s MILTANK regained health!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 84/94 vs MILTANK 42/67 (turn 5)
+       [battle] FERALIGATR used Water Gun!
+       [battle] The foe’s MILTANK used Milk Drink!
+       [battle] The foe’s MILTANK regained health!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 84/94 vs MILTANK 48/67 (turn 6)
+       [battle] FERALIGATR used Water Gun!
+       [battle] The foe’s MILTANK used Stomp!
+       [battle] Poor me! 
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 74/94 vs MILTANK 21/67 (turn 7)
+       [battle] The foe’s MILTANK fainted! 
+       [battle] FERALIGATR gained 813 Exp. Points! 
+       [battle] Player defeated Leader Whitney!
+       [battle] Ugh... 
+       [battle] BOND got $2280 for winning! Sent some to Mom! 
+       [field] Leader Whitney: Whitney: Waaaaah!
+     [field] Leader Whitney: Whitney: Waaaaah! Waaaaah!
+     [field] Leader Whitney: ...Snivel, hic. ...You meanie!
+174s settle -> overworld
+174s FINAL pos: {"map": "Goldenrod City (Goldenrod Gym)", "x": 13, "y": 5, "facing": "north", "movement": "walk", "height": 0} | kind: overworld
+174s money: 15875 | badges: ["Zephyr", "Hive"]
+174s team: [('FERALIGATR', 30, '74/94'), ('BELLSPROUT', 6, '22/22'), ('TOGEPI', 1, '11/11'), ('GEODUDE', 9, '26/26')]
+174s bag: {"items": "item:239 Miracle Seed x1", "key_items": "item:468 Apricorn Box x1, item:465 Vs. Recorder x1", "tms_hms": "item:378 TM51 x1, item:397 TM70 x1, item:416 TM89 x1, item:420 HM01 x1", "medicine": "item:18 Antidote x1", "balls": "item:4 Pok\u00e9 Ball x4, item:492 Fast Ball x1"}
+174s screen: {"kind": "overworld", "awaiting": "input"}

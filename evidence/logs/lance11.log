@@ -1,0 +1,204 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 87, '260/260'), ('MEWTWO', 81, '173/287'), ('LUGIA', 76, '266/266'), ('HO-OH', 81, '294/294'), ('GRAVELER', 80, '91/183'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+32s   FERALIGATR 260/260 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+44s   FERALIGATR 193/260 vs SALAMENCE 72/240 (turn 2)
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+       [battle] What will FERALIGATR do?
+63s   FERALIGATR 193/260 vs GYARADOS 227/227 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+69s   FERALIGATR 193/260 vs GYARADOS 171/227 (turn 4)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+74s   FERALIGATR 193/260 vs GYARADOS 171/227 (turn 5)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+80s   FERALIGATR 193/260 vs GYARADOS 111/227 (turn 6)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+86s   FERALIGATR 127/260 vs GYARADOS 111/227 (turn 7)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR fainted! 
+99s   MEWTWO 173/287 vs GYARADOS 111/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] A critical hit!
+       [battle] MEWTWO fainted! 
+114s   LUGIA 266/266 vs GYARADOS 111/227 (turn 1)
+       [battle] The foe’s GYARADOS used Ice Fang!
+       [battle] It’s super effective!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+122s   LUGIA 142/266 vs GYARADOS 17/227 (turn 2)
+       [battle] Champion Lance used one Full Restore!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+132s   LUGIA 142/266 vs GYARADOS 140/227 (turn 3)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+138s   LUGIA 142/266 vs GYARADOS 53/227 (turn 4)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s GYARADOS fainted! 
+       [battle] LUGIA gained 1558 Exp. Points! 
+       [battle] HO-OH gained 1558 Exp. Points! 
+       [battle] Champion Lance sent out GARCHOMP!
+       [battle] What will LUGIA do?
+155s   LUGIA 4/266 vs GARCHOMP 259/259 (turn 5)
+170s   heal-item item:23 on LUGIA True used item:23 on mon:2f42f91f.58e26295
+170s   DONPHAN 154/154 vs GARCHOMP 259/259 (turn 6)
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] DONPHAN fainted! 
+183s   HO-OH 294/294 vs GARCHOMP 259/259 (turn 1)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] What will HO-OH do?
+191s   HO-OH 153/294 vs GARCHOMP 174/259 (turn 2)
+       [battle] HO-OH used Extrasensory!
+       [battle] The foe’s GARCHOMP used Outrage!
+       [battle] HO-OH fainted! 
+       [battle] The foe’s GARCHOMP became confused due to fatigue!
+207s   GRAVELER 91/183 vs GARCHOMP 89/259 (turn 1)
+       [battle] GRAVELER used Strength!
+       [battle] The foe’s GARCHOMP fainted! 
+       [battle] LUGIA gained 1681 Exp. Points! 
+       [battle] GRAVELER gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out DRAGONITE!
+       [battle] What will GRAVELER do?
+223s   GRAVELER 91/183 vs DRAGONITE 244/244 (turn 2)
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] GRAVELER fainted! 
+236s   LUGIA 266/266 vs DRAGONITE 244/244 (turn 1)
+       [battle] LUGIA used Aeroblast!
+       [battle] A critical hit!
+       [battle] The foe’s DRAGONITE restored its health using its Sitrus Berry!
+       [battle] The foe’s DRAGONITE used Safeguard!
+       [battle] The foe’s team became cloaked in a mystical veil!
+       [battle] What will LUGIA do?
+245s   LUGIA 266/266 vs DRAGONITE 155/244 (turn 2)
+       [battle] The foe’s DRAGONITE used Fire Blast!
+       [battle] The attack of the foe’s DRAGONITE missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The foe’s DRAGONITE’s Sp. Atk harshly fell!
+       [battle] What will LUGIA do?
+255s   LUGIA 229/266 vs DRAGONITE 82/244 (turn 3)
+       [battle] The attack of the foe’s DRAGONITE missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s DRAGONITE used Hyper Beam!
+       [battle] The attack of the foe’s DRAGONITE missed!
+       [battle] The foe is no longer protected by Safeguard!
+       [battle] What will LUGIA do?
+264s   LUGIA 229/266 vs DRAGONITE 4/244 (turn 4)
+       [battle] Champion Lance used one Full Restore!
+       [battle] LUGIA flew up high!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s DRAGONITE used Safeguard!
+       [battle] The foe’s team became cloaked in a mystical veil!
+       [battle] What will LUGIA do?
+277s   LUGIA 229/266 vs DRAGONITE 168/244 (turn 5)
+       [battle] LUGIA flew up high!
+       [battle] The foe’s DRAGONITE used Draco Meteor!
+       [battle] The attack of the foe’s DRAGONITE missed!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s DRAGONITE used Hyper Beam!
+       [battle] What will LUGIA do?
+286s   LUGIA 208/266 vs DRAGONITE 98/244 (turn 6)
+       [battle] LUGIA flew up high!
+       [battle] The foe’s DRAGONITE must recharge!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s DRAGONITE used Fire Blast!
+       [battle] The foe is no longer protected by Safeguard!
+       [battle] What will LUGIA do?
+293s   LUGIA 190/266 vs DRAGONITE 26/244 (turn 7)
+       [battle] The foe’s team became cloaked in a mystical veil!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s DRAGONITE fainted! 
+       [battle] LUGIA gained 3502 Exp. Points! 
+       [battle] Champion Lance sent out CHARIZARD!
+       [battle] What will LUGIA do?
+307s   LUGIA 190/266 vs CHARIZARD 204/204 (turn 8)
+       [battle] LUGIA used AncientPower!
+       [battle] It’s super effective!
+       [battle] The foe’s CHARIZARD used Flamethrower!
+       [battle] What will LUGIA do?
+316s   LUGIA 106/266 vs CHARIZARD 60/204 (turn 9)
+       [battle] It’s super effective!
+       [battle] The foe’s CHARIZARD fainted! 
+       [battle] LUGIA gained 3045 Exp. Points! 
+       [battle] Champion Lance sent out ALTARIA!
+       [battle] All right! I thought this would never happen! 
+       [battle] What will LUGIA do?
+331s   LUGIA 106/266 vs ALTARIA 214/214 (turn 10)
+       [battle] The foe’s ALTARIA’s evasiveness rose!
+       [battle] The foe is no longer protected by Safeguard!
+       [battle] LUGIA used Fly!
+       [battle] The foe’s ALTARIA used Double Team!
+       [battle] The foe’s ALTARIA’s evasiveness rose!
+       [battle] What will LUGIA do?
+340s   LUGIA 106/266 vs ALTARIA 124/214 (turn 11)
+       [battle] The foe’s ALTARIA used Hyper Beam!
+       [battle] The attack of the foe’s ALTARIA missed!
+       [battle] LUGIA used Fly!
+       [battle] LUGIA’s attack missed!
+       [battle] The foe’s ALTARIA used DragonBreath!
+       [battle] What will LUGIA do?
+347s   LUGIA 79/266 vs ALTARIA 124/214 (turn 12)
+360s   heal-item item:23 on LUGIA True used item:23 on mon:2f42f91f.58e26295
+360s   LUGIA 266/266 vs ALTARIA 124/214 (turn 13)
+       [battle] LUGIA’s attack missed!
+       [battle] The foe’s ALTARIA used Double Team!
+       [battle] The foe’s ALTARIA’s evasiveness rose!
+       [battle] LUGIA’s perish count fell to 1!
+       [battle] The foe’s ALTARIA’s perish count fell to 1!
+       [battle] What will LUGIA do?
+373s   LUGIA 266/266 vs ALTARIA 124/214 (turn 14)
+       [battle] The foe’s ALTARIA used Hyper Beam!
+       [battle] The attack of the foe’s ALTARIA missed!
+       [battle] LUGIA’s perish count fell to 0!
+       [battle] LUGIA fainted! 
+       [battle] The foe’s ALTARIA’s perish count fell to 0!
+       [battle] The foe’s ALTARIA fainted! 
+     [battle] BOND paid out $10440 to the winner. 
+     [battle] ... ... ... ... 
+     [battle] BOND blacked out! 
+     [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+420s screen=overworld
+420s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+420s team: [('FERALIGATR', 87, '260/260'), ('MEWTWO', 81, '287/287'), ('LUGIA', 76, '266/266'), ('HO-OH', 81, '294/294'), ('GRAVELER', 80, '183/183'), ('DONPHAN', 50, '154/154')]
+420s money: 96175
+440s save: True

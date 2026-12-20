@@ -1,0 +1,159 @@
+0s start Pokémon League (Pokemon League Will Room) 6 16 | team: [('HO-OH', 69, '252/252'), ('FERALIGATR', 84, '251/251'), ('LUGIA', 75, '262/262'), ('MEWTWO', 77, '267/267'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Will (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Will: Losing is not an option!
+     [battle] You are challenged by Elite Four Will! 
+     [battle] Elite Four Will sent out BRONZONG!
+     [battle] Go! HO-OH!
+     [battle] HO-OH is exerting its Pressure!
+     [battle] What will HO-OH do?
+29s   HO-OH 252/252 vs BRONZONG 163/163 (turn 1)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG used Reflect!
+       [battle] The foe’s Reflect raised its team’s Defense!
+       [battle] What will HO-OH do?
+38s   HO-OH 252/252 vs BRONZONG 43/163 (turn 2)
+       [battle] HO-OH used Fire Blast!
+       [battle] It’s super effective!
+       [battle] The foe’s BRONZONG fainted! 
+       [battle] HO-OH gained 2334 Exp. Points! 
+       [battle] Elite Four Will sent out GRUMPIG!
+       [battle] What will HO-OH do?
+58s   HO-OH 252/252 vs GRUMPIG 181/181 (turn 3)
+       [battle] HO-OH used Fire Blast!
+       [battle] HO-OH’s attack missed!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+67s   HO-OH 168/252 vs GRUMPIG 181/181 (turn 4)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG used Power Gem!
+       [battle] It’s super effective!
+       [battle] What will HO-OH do?
+81s   HO-OH 88/252 vs GRUMPIG 46/181 (turn 5)
+101s   heal-item item:23 on HO-OH True used item:23 on mon:a44f938d.58e26295
+101s   HO-OH 164/252 vs GRUMPIG 46/181 (turn 6)
+       [battle] HO-OH used Fire Blast!
+       [battle] The foe’s GRUMPIG fainted! 
+       [battle] HO-OH gained 2073 Exp. Points! 
+       [battle] HO-OH grew to Lv. 70! 
+     HO-OH Lv70: Max HP 255 (+3), Attack 212 (+3), Defense 144 (+2), Sp. Atk 209 (+4), Sp. Def 232 (+3), Speed 152 (+2)
+     HO-OH Lv70: Max HP 255 (+3), Attack 212 (+3), Defense 144 (+2), Sp. Atk 209 (+4), Sp. Def 232 (+3), Speed 152 (+2)
+122s   HO-OH 167/255 vs GARDEVOIR 172/172 (turn 1)
+       [battle] HO-OH used Sacred Fire!
+       [battle] The foe’s GARDEVOIR used Calm Mind!
+       [battle] The foe’s GARDEVOIR’s Sp. Atk rose!
+       [battle] The foe’s GARDEVOIR’s Sp. Def rose!
+       [battle] What will HO-OH do?
+132s   HO-OH 167/255 vs GARDEVOIR 1/172 (turn 2)
+       [battle] Elite Four Will used one Full Restore!
+       [battle] HO-OH used Sacred Fire!
+       [battle] What will HO-OH do?
+145s   HO-OH 167/255 vs GARDEVOIR 4/172 (turn 3)
+       [battle] HO-OH used Sacred Fire!
+       [battle] The foe’s GARDEVOIR fainted! 
+       [battle] HO-OH gained 2718 Exp. Points! 
+       [battle] Elite Four Will sent out JYNX!
+       [battle] The foe’s JYNX’s Forewarn alerted it to Fire Blast!
+       [battle] What will HO-OH do?
+159s   HO-OH 167/255 vs JYNX 166/166 (turn 4)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s JYNX used Blizzard!
+       [battle] HO-OH avoided the attack!
+       [battle] What will HO-OH do?
+166s   HO-OH 167/255 vs JYNX 133/166 (turn 5)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s JYNX flinched!
+       [battle] What will HO-OH do?
+172s   HO-OH 167/255 vs JYNX 100/166 (turn 6)
+       [battle] HO-OH used Extrasensory!
+       [battle] It’s not very effective...
+       [battle] The foe’s JYNX used Lovely Kiss!
+       [battle] HO-OH fell asleep!
+       [battle] What will HO-OH do?
+179s   HO-OH 167/255 vs JYNX 67/166 (turn 7)
+       [battle] HO-OH is fast asleep.
+       [battle] The foe’s JYNX used Dream Eater!
+       [battle] HO-OH’s dream was eaten!
+       [battle] What will HO-OH do?
+185s   HO-OH 119/255 vs JYNX 91/166 (turn 8)
+       [battle] HO-OH is fast asleep.
+       [battle] The foe’s JYNX used Blizzard!
+       [battle] A critical hit!
+       [battle] HO-OH fainted! 
+202s   FERALIGATR 251/251 vs JYNX 91/166 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s JYNX fainted! 
+       [battle] FERALIGATR gained 1761 Exp. Points! 
+       [battle] Elite Four Will sent out SLOWBRO!
+       [battle] What will FERALIGATR do?
+215s   FERALIGATR 251/251 vs SLOWBRO 202/202 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Amnesia!
+       [battle] The foe’s SLOWBRO’s Sp. Def sharply rose!
+       [battle] What will FERALIGATR do?
+221s   FERALIGATR 251/251 vs SLOWBRO 136/202 (turn 3)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will FERALIGATR do?
+229s   FERALIGATR 251/251 vs SLOWBRO 100/202 (turn 4)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will FERALIGATR do?
+236s   FERALIGATR 251/251 vs SLOWBRO 70/202 (turn 5)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO used Curse!
+       [battle] The foe’s SLOWBRO’s Speed fell!
+       [battle] The foe’s SLOWBRO’s Attack rose!
+       [battle] The foe’s SLOWBRO’s Defense rose!
+       [battle] What will FERALIGATR do?
+244s   FERALIGATR 251/251 vs SLOWBRO 36/202 (turn 6)
+       [battle] It’s not very effective...
+       [battle] The foe’s SLOWBRO fainted! 
+       [battle] FERALIGATR gained 2107 Exp. Points! 
+       [battle] Elite Four Will sent out XATU!
+       [battle] We Psychics don’t give up even when we’re down to the last Pokémon. That’s what makes us so formidabl
+       [battle] What will FERALIGATR do?
+262s   FERALIGATR 251/251 vs XATU 171/171 (turn 7)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s XATU restored its health using its Sitrus Berry!
+       [battle] The foe’s XATU used Confuse Ray!
+       [battle] FERALIGATR became confused!
+       [battle] Until we hit zero, our power is limitless. I’m not giving up yet! 
+       [battle] What will FERALIGATR do?
+274s   FERALIGATR 251/251 vs XATU 62/171 (turn 8)
+       [battle] FERALIGATR is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Psychic!
+       [battle] What will FERALIGATR do?
+280s   FERALIGATR 169/251 vs XATU 62/171 (turn 9)
+       [battle] FERALIGATR is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s XATU used Psychic!
+       [battle] What will FERALIGATR do?
+286s   FERALIGATR 89/251 vs XATU 62/171 (turn 10)
+       [battle] FERALIGATR is confused!
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s XATU fainted! 
+       [battle] FERALIGATR gained 2271 Exp. Points! 
+       [battle] FERALIGATR grew to Lv. 85! 
+     FERALIGATR Lv85: Max HP 254 (+3), Attack 208 (+3), Defense 189 (+2), Sp. Atk 171 (+2), Sp. Def 177 (+3), Speed 193 (+2)
+     FERALIGATR Lv85: Max HP 254 (+3), Attack 208 (+3), Defense 189 (+2), Sp. Atk 171 (+2), Sp. Def 177 (+3), Speed 193 (+2)
+     [field] Elite Four Will: I will continue battling until I stand above all Trainers!
+     [field] Elite Four Will: Now move on and experience the true ferocity of the Elite Four.
+310s screen=overworld
+310s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Will Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+310s team: [('HO-OH', 70, '0/255'), ('FERALIGATR', 85, '92/254'), ('LUGIA', 75, '262/262'), ('MEWTWO', 77, '267/267'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+310s money: 135785
+327s save: True

@@ -1,0 +1,93 @@
+it 0 True now: dialogue:field | Bird Keeper Bret | scr: dialogue:field
+   [battle] Bird Keeper Bret sent out TAILLOW!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '193/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 3 True person:7 saw you on the way (after 7 step(s)) and came to battle: the battle you asked for | Picnicker Piper | scr: dialogue:field
+   [battle] Picnicker Piper sent out SPOINK!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '185/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 6 True now: dialogue:field | Bird Keeper Perry | scr: dialogue:field
+   [battle] Bird Keeper Perry sent out FARFETCH’D!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '185/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 9 True person:2 saw you on the way (after 14 step(s)) and came to battle: the battle you asked fo | Young Couple Tim & Sue | scr: dialogue:field
+   [battle] Young Couple Tim & Sue sent out KADABRA and PSYDUCK!
+   [battle] Go! HO-OH and FERALIGATR!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '93/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 12 True person:3 saw you on the way (after 32 step(s)) and came to battle: the battle you asked fo | Pokéfan Joshua | scr: dialogue:field
+   [battle] Pokéfan Joshua sent out PIKACHU!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+  battle settled -> overworld
+   team: [('HO-OH', 57, '93/208'), ('FERALIGATR', 74, '223/223'), ('GRAVELER', 67, '155/155'), ('WEEPINBELL', 45, '117/117'), ('TOGETIC', 45, '114/114')]
+it 15 True now: dialogue:field | Pokéfan Alex | scr: dialogue:field
+   [battle] Pokéfan Alex sent out NIDOKING!
+   [battle] Go! HO-OH!
+   [battle] HO-OH is exerting its Pressure!
+   [battle] What will HO-OH do?
+Traceback (most recent call last):
+  File "/tmp/farm.py", line 27, in <module>
+    st, kind = bot.settle(verbose=False, max_steps=250)
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/bot.py", line 340, in settle
+    st = battle_loop(verbose=verbose, use_potion_at=use_potion_at)
+  File "~/Desktop/pokemon-heartgold/tools/bot.py", line 226, in battle_loop
+    r = p.act(act, f"Use {mv['name']} on {tgt.get('name')}.")
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 39, in act
+    r = call("act", args)
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 17, in call
+    res = m._with_session(
+        lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+    )
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 105, in _with_session
+    return fn()
+  File "~/Desktop/pokemon-heartgold/tools/playlib.py", line 18, in <lambda>
+    lambda: m._rpc("tools/call", {"name": tool, "arguments": args or {}}, session=m._load_session())
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 78, in _rpc
+    msg, sid = _post(payload, session)
+               ~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/pokemon-heartgold/tools/mcp_client.py", line 36, in _post
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 489, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/request.py", line 1323, in do_open
+    r = h.getresponse()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 1430, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out

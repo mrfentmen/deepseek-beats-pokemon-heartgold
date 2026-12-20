@@ -1,0 +1,100 @@
+  go_to person:0: ok=True | arrived at 13,5 | next=overworld
+walk -> ok=True 32.5s | overworld | pos: {"map": "Goldenrod City (Goldenrod Gym)", "x": 13, "y": 5, "facing": "north", "movement": "walk", "height": 0}
+interact: True | next: dialogue:field
+     [field] Leader Whitney: Pokémon are super cute! You want to battle?
+     [field] Leader Whitney: I’m warning you--I’m good!
+     [battle] You are challenged by Leader Whitney! 
+     [battle] Leader Whitney sent out CLEFAIRY!
+     [battle] Go! CROCONAW!
+     [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 69/69 vs CLEFAIRY 52/52 (turn 1)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s CLEFAIRY used DoubleSlap!
+       [battle] A critical hit!
+       [battle] Hit 4 time(s)!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 52/69 vs CLEFAIRY 33/52 (turn 2)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s CLEFAIRY used Mimic!
+       [battle] The foe’s CLEFAIRY learned Water Gun!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 52/69 vs CLEFAIRY 12/52 (turn 3)
+       [battle] Leader Whitney used one Super Potion!
+       [battle] CROCONAW used Water Gun!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 52/69 vs CLEFAIRY 31/52 (turn 4)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s CLEFAIRY used DoubleSlap!
+       [battle] Hit 3 time(s)!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 43/69 vs CLEFAIRY 12/52 (turn 5)
+       [battle] CROCONAW used Water Gun!
+       [battle] The foe’s CLEFAIRY fainted! 
+       [battle] CROCONAW gained 247 Exp. Points! 
+       [battle] Leader Whitney sent out MILTANK!
+       [battle] H-hey! Just one left? But... I ain’t losin’, you hear? 
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 43/69 vs MILTANK 67/67 (turn 6)
+       [battle] The foe’s MILTANK used Stomp!
+       [battle] CROCONAW flinched!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 30/69 vs MILTANK 67/67 (turn 7)
+       [battle] The foe’s MILTANK used Stomp!
+       [battle] CROCONAW used Water Gun!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 18/69 vs MILTANK 43/67 (turn 8)
+       [battle] The foe’s MILTANK used Stomp!
+       [battle] CROCONAW flinched!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 5/69 vs MILTANK 43/67 (turn 9)
+       [battle] Used the Super Potion!
+       [battle] CROCONAW’s HP was restored by 50 point(s).
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 50/69 vs MILTANK 43/67 (turn 10)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] CROCONAW used Water Gun!
+       [battle] Poor me! 
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 42/69 vs MILTANK 25/67 (turn 11)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] CROCONAW used Water Gun!
+       [battle] What will CROCONAW do?
+    [battle_command] CROCONAW 26/69 vs MILTANK 10/67 (turn 12)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] CROCONAW fainted! 
+    [battle_command] BELLSPROUT 22/22 vs MILTANK 10/67 (turn 1)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] A critical hit!
+       [battle] BELLSPROUT fainted! 
+    [battle_command] TOGEPI 11/11 vs MILTANK 10/67 (turn 1)
+       [battle] Leader Whitney used one Super Potion!
+       [battle] TOGEPI used Extrasensory!
+       [battle] What will TOGEPI do?
+    [battle_command] TOGEPI 11/11 vs MILTANK 59/67 (turn 2)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] TOGEPI fainted! 
+    [battle_command] GEODUDE 26/26 vs MILTANK 59/67 (turn 1)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] It’s not very effective...
+       [battle] GEODUDE used Tackle!
+       [battle] What will GEODUDE do?
+    [battle_command] GEODUDE 20/26 vs MILTANK 57/67 (turn 2)
+       [battle] The foe’s MILTANK used Rollout!
+       [battle] It’s not very effective...
+       [battle] GEODUDE used Tackle!
+       [battle] What will GEODUDE do?
+    [battle_command] GEODUDE 5/26 vs MILTANK 55/67 (turn 3)
+       [battle] GEODUDE fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $600 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+settle -> overworld 262.4s
+FINAL pos: {"map": "Goldenrod City (Goldenrod Pokecenter 1F)", "x": 8, "y": 13, "facing": "north", "movement": "walk", "height": 0} | money: 10226 | badges: ['Zephyr', 'Hive']
+team: [('CROCONAW', 25, '69/69'), ('BELLSPROUT', 6, '22/22'), ('TOGEPI', 1, '11/11'), ('GEODUDE', 9, '26/26')]
+screen: {"kind": "overworld", "awaiting": "input"}
+bag: {"items": "item:239 Miracle Seed x1", "key_items": "item:468 Apricorn Box x1, item:465 Vs. Recorder x1", "tms_hms": "item:378 TM51 x1, item:397 TM70 x1, item:416 TM89 x1, item:420 HM01 x1", "medicine": "item:18 Antidote x1", "balls": "item:4 Pok\u00e9 Ball x4, item:492 Fast Ball x1"}

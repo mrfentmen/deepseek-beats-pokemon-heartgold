@@ -1,0 +1,38 @@
+      0s START {"map": "Route 45", "x": 647, "y": 211, "facing": "north", "movement": "walk", "height": 14} overworld
+      0s team: [('GEODUDE', 22, '21/50'), ('FERALIGATR', 52, '56/159'), ('WEEPINBELL', 21, '59/59'), ('TOGETIC', 18, '51/51')]
+      0s backup ids: ['mon:5326331a.58e26295', 'mon:526664dd.58e26295', 'mon:c33b56fd.58e26295']
+     53s battles 1 | [('TOGETIC', 18, '51/51'), ('FERALIGATR', 52, '54/159'), ('GEODUDE', 22, '21/50'), ('WEEPINBELL', 21, '59/59')]
+    130s HEAL TRIP start
+    151s   at: Blackthorn City (Blackthorn Pokecenter 1F)
+    173s   heal: True
+    191s   saved: True
+    191s   team: [('TOGETIC', 18, '51/51'), ('FERALIGATR', 52, '159/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    259s HEAL TRIP start
+    280s   at: Blackthorn City (Blackthorn Pokecenter 1F)
+    305s   heal: True
+    328s   saved: True
+    328s   team: [('TOGETIC', 18, '51/51'), ('FERALIGATR', 52, '159/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    398s battles 4 | [('TOGETIC', 18, '51/51'), ('FERALIGATR', 52, '152/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    542s battles 7 | [('TOGETIC', 19, '53/53'), ('FERALIGATR', 52, '71/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    675s battles 10 | [('TOGETIC', 20, '56/56'), ('FERALIGATR', 52, '45/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    710s HEAL TRIP start
+    731s   at: Blackthorn City (Blackthorn Pokecenter 1F)
+    753s   heal: True
+    771s   saved: True
+    771s   team: [('TOGETIC', 20, '56/56'), ('FERALIGATR', 52, '159/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    829s battles 12 | [('TOGETIC', 20, '56/56'), ('FERALIGATR', 52, '152/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+    985s battles 16 | [('TOGETIC', 21, '58/58'), ('FERALIGATR', 52, '72/159'), ('GEODUDE', 22, '50/50'), ('WEEPINBELL', 21, '59/59')]
+   1138s battles 19 | [('WEEPINBELL', 21, '59/59'), ('FERALIGATR', 52, '21/159'), ('TOGETIC', 21, '58/58'), ('GEODUDE', 22, '50/50')]
+   1138s HEAL TRIP start
+   1166s   at: Blackthorn City (Blackthorn Pokecenter 1F)
+   1192s   heal: True
+   1211s   saved: True
+   1211s   team: [('WEEPINBELL', 21, '59/59'), ('FERALIGATR', 52, '159/159'), ('TOGETIC', 21, '58/58'), ('GEODUDE', 22, '50/50')]
+   1278s battles 20 | [('WEEPINBELL', 21, '59/59'), ('FERALIGATR', 53, '125/162'), ('TOGETIC', 21, '58/58'), ('GEODUDE', 22, '50/50')]
+   1428s battles 24 | [('TOGETIC', 21, '58/58'), ('FERALIGATR', 53, '37/162'), ('WEEPINBELL', 22, '61/61'), ('GEODUDE', 22, '50/50')]
+   1428s HEAL TRIP start
+   1449s   at: Blackthorn City (Blackthorn Pokecenter 1F)
+   1470s   heal: True
+   1488s   saved: True
+   1488s   team: [('TOGETIC', 21, '58/58'), ('FERALIGATR', 53, '162/162'), ('WEEPINBELL', 22, '61/61'), ('GEODUDE', 22, '50/50')]
+   1555s battles 25 | [('TOGETIC', 21, '58/58'), ('FERALIGATR', 53, '156/162'), ('WEEPINBELL', 22, '61/61'), ('GEODUDE', 22, '50/50')]

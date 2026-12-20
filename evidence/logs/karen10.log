@@ -1,0 +1,209 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 79, '181/181'), ('MEWTWO', 78, '272/272'), ('LUGIA', 75, '262/262'), ('HO-OH', 72, '223/262'), ('FERALIGATR', 85, '254/254'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+     [field] Elite Four Karen: Just try to entertain me. Let’s go.
+     [battle] You are challenged by Elite Four Karen! 
+     [battle] Elite Four Karen sent out WEAVILE!
+     [battle] Go! GRAVELER!
+     [battle] The foe’s WEAVILE is exerting its Pressure!
+     [battle] What will GRAVELER do?
+20s   GRAVELER 181/181 vs WEAVILE 177/177 (turn 1)
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 1321 Exp. Points! 
+       [battle] HO-OH gained 1321 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+40s   GRAVELER 103/181 vs ABSOL 171/171 (turn 2)
+       [battle] The foe’s ABSOL used Night Slash!
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s Defense fell!
+       [battle] What will GRAVELER do?
+48s   GRAVELER 66/181 vs ABSOL 63/171 (turn 3)
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 1155 Exp. Points! 
+       [battle] HO-OH gained 1155 Exp. Points! 
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+63s   GRAVELER 39/181 vs HOUNDOOM 186/186 (turn 4)
+76s   heal-item item:23 on GRAVELER True used item:23 on mon:5326331a.58e26295
+76s   GRAVELER 72/181 vs HOUNDOOM 186/186 (turn 5)
+       [battle] The foe’s HOUNDOOM used Dark Pulse!
+       [battle] GRAVELER fainted! 
+88s   MEWTWO 272/272 vs HOUNDOOM 186/186 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] It’s super effective!
+       [battle] The foe’s HOUNDOOM fainted! 
+       [battle] MEWTWO gained 1377 Exp. Points! 
+       [battle] HO-OH gained 1377 Exp. Points! 
+       [battle] HO-OH grew to Lv. 73! 
+     HO-OH Lv73: Max HP 266 (+4), Attack 221 (+3), Defense 150 (+3), Sp. Atk 217 (+3), Sp. Def 242 (+3), Speed 159 (+3)
+     HO-OH Lv73: Max HP 266 (+4), Attack 221 (+3), Defense 150 (+3), Sp. Atk 217 (+3), Sp. Def 242 (+3), Speed 159 (+3)
+108s   MEWTWO 272/272 vs SPIRITOMB 152/152 (turn 1)
+       [battle] The foe’s SPIRITOMB used Sucker Punch!
+       [battle] It’s super effective!
+       [battle] MEWTWO used Rock Slide!
+       [battle] What will MEWTWO do?
+115s   MEWTWO 168/272 vs SPIRITOMB 101/152 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO became confused!
+       [battle] What will MEWTWO do?
+120s   MEWTWO 168/272 vs SPIRITOMB 43/152 (turn 3)
+       [battle] The foe’s SPIRITOMB used Sucker Punch!
+       [battle] It’s super effective!
+       [battle] MEWTWO is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] What will MEWTWO do?
+128s   MEWTWO 23/272 vs SPIRITOMB 43/152 (turn 4)
+147s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: The foe’s SPIRITOMB u
+147s   MEWTWO 157/272 vs SPIRITOMB 152/152 (turn 5)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB avoided the attack!
+       [battle] The foe’s SPIRITOMB used Curse!
+       [battle] The foe’s SPIRITOMB cut its own HP and laid a curse on MEWTWO!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+156s   MEWTWO 89/272 vs SPIRITOMB 76/152 (turn 6)
+169s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295
+169s   MEWTWO 204/272 vs SPIRITOMB 76/152 (turn 7)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO became confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+176s   MEWTWO 136/272 vs SPIRITOMB 20/152 (turn 8)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] MEWTWO is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+186s   MEWTWO 35/272 vs SPIRITOMB 152/152 (turn 9)
+202s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: MEWTWO is afflicted b
+202s   MEWTWO 144/272 vs SPIRITOMB 152/152 (turn 10)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SPIRITOMB flinched!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+209s   MEWTWO 76/272 vs SPIRITOMB 96/152 (turn 11)
+226s   heal-item item:23 on MEWTWO True used item:23 on mon:ba58a395.58e26295: MEWTWO is afflicted b
+226s   MEWTWO 116/272 vs SPIRITOMB 152/152 (turn 12)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s SPIRITOMB used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+233s   MEWTWO 66/272 vs SPIRITOMB 134/152 (turn 13)
+248s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295: MEWTWO is afflicted b
+248s   MEWTWO 135/272 vs SPIRITOMB 152/152 (turn 14)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s SPIRITOMB used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+255s   MEWTWO 75/272 vs SPIRITOMB 143/152 (turn 15)
+270s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295
+270s   MEWTWO 139/272 vs SPIRITOMB 152/152 (turn 16)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def sharply rose!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO became confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+276s   MEWTWO 71/272 vs SPIRITOMB 152/152 (turn 17)
+291s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295
+291s   MEWTWO 144/272 vs SPIRITOMB 152/152 (turn 18)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def won’t go higher!
+       [battle] The foe’s SPIRITOMB used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+300s   MEWTWO 80/272 vs SPIRITOMB 148/152 (turn 19)
+318s   heal-item item:24 on MEWTWO True used item:24 on mon:ba58a395.58e26295
+318s   MEWTWO 142/272 vs SPIRITOMB 152/152 (turn 20)
+       [battle] MEWTWO is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO is already confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] What will MEWTWO do?
+327s   MEWTWO 37/272 vs SPIRITOMB 152/152 (turn 21)
+       [battle] MEWTWO used Amnesia!
+       [battle] MEWTWO’s Sp. Def won’t go higher!
+       [battle] The foe’s SPIRITOMB used Confuse Ray!
+       [battle] MEWTWO is already confused!
+       [battle] MEWTWO is afflicted by the curse!
+       [battle] MEWTWO fainted! 
+344s   LUGIA 262/262 vs SPIRITOMB 152/152 (turn 1)
+       [battle] The foe’s SPIRITOMB fainted! 
+       [battle] LUGIA gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] LUGIA is afflicted by the curse!
+       [battle] Elite Four Karen sent out UMBREON!
+       [battle] What will LUGIA do?
+367s   LUGIA 197/262 vs UMBREON 214/214 (turn 2)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] LUGIA is afflicted by the curse!
+       [battle] What will LUGIA do?
+377s   LUGIA 132/262 vs UMBREON 139/214 (turn 3)
+       [battle] The foe’s UMBREON used Curse!
+       [battle] The foe’s UMBREON’s Speed fell!
+       [battle] The foe’s UMBREON’s Attack rose!
+       [battle] The foe’s UMBREON’s Defense rose!
+       [battle] LUGIA is afflicted by the curse!
+       [battle] What will LUGIA do?
+390s   LUGIA 67/262 vs UMBREON 123/214 (turn 4)
+       [battle] LUGIA used Aeroblast!
+       [battle] The foe’s UMBREON used Payback!
+       [battle] It’s super effective!
+       [battle] LUGIA fainted! 
+409s   HO-OH 227/266 vs UMBREON 47/214 (turn 1)
+       [battle] It’s not very effective...
+       [battle] The foe’s UMBREON fainted! 
+       [battle] HO-OH gained 2700 Exp. Points! 
+       [battle] Elite Four Karen sent out HONCHKROW!
+       [battle] This is far from being backed into a corner! 
+       [battle] What will HO-OH do?
+426s   HO-OH 227/266 vs HONCHKROW 221/221 (turn 2)
+       [battle] HO-OH used Punishment!
+       [battle] A critical hit!
+       [battle] It’s not very effective...
+       [battle] The foe’s HONCHKROW used Thunder Wave!
+       [battle] HO-OH is paralyzed! It may be unable to move!
+       [battle] What will HO-OH do?
+433s   HO-OH 227/266 vs HONCHKROW 138/221 (turn 3)
+       [battle] The foe’s HONCHKROW used Drill Peck!
+       [battle] HO-OH used Punishment!
+       [battle] It’s not very effective...
+       [battle] You’re no ordinary Trainer to have gotten this far. 
+       [battle] What will HO-OH do?
+442s   HO-OH 149/266 vs HONCHKROW 98/221 (turn 4)
+       [battle] The foe’s HONCHKROW used Drill Peck!
+       [battle] A critical hit!
+       [battle] HO-OH fainted! 
+456s   FERALIGATR 254/254 vs HONCHKROW 98/221 (turn 1)
+       [battle] The foe’s HONCHKROW fainted! 
+       [battle] FERALIGATR gained 2563 Exp. Points! 
+       [battle] Player defeated Elite Four Karen!
+       [battle] Well, aren’t you good. I like that in a Trainer. 
+       [battle] BOND got $7680 for winning! Sent some to Mom! 
+       [field] Elite Four Karen: Strong Pokémon.
+     [field] Elite Four Karen: Strong Pokémon. Weak Pokémon.
+     [field] Elite Four Karen: That is only the selfish perception of people.
+     [field] Elite Four Karen: Truly skilled Trainers should try to win with the Pokémon they love best.
+     [field] Elite Four Karen: I like your style. You understand what’s important.
+     [field] Elite Four Karen: You understand what’s important. Go on--the Champion is waiting.
+479s screen=overworld
+479s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Karen Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+479s team: [('GRAVELER', 79, '0/181'), ('MEWTWO', 78, '0/272'), ('LUGIA', 75, '0/262'), ('HO-OH', 73, '0/266'), ('FERALIGATR', 85, '254/254'), ('DONPHAN', 50, '154/154')]
+479s money: 116365
+497s save: True

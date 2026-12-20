@@ -1,0 +1,8 @@
+[   0] at overworld Mt. Silver Cave (Mount Silver Cave 2F) (20,22) -> goto Mount Silver Cave Upper Mountainside
+[ 554]   goto Mount Silver Cave Upper Mountainside ok: arrived at 24,12 on Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (took warp:1 at 20,1 (Mt. Silver Ca
+[ 554] now: overworld Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (24,12)
+[ 554] exits: ["warp:0 at 24,12 (here) \u2192 Mt. Silver Cave (Mount Silver Cave 2F) (20,1) (step on it, then press south)", "warp:1 at 39,19 (15 east, 7 south) \u2192 Mt. Silver Cave (Mount Silver Cave 2F) (38,8) (step on it, then press west)", "warp:2 at 39,31 (15 east, 19 south) \u2192 Mt. Silver Cave (Mount Silver Cave 2F) (38,20) (step on it, then press west)", "warp:6 at 14,39 (10 west, 27 south) \u2192 Mt. Silver Cave (Mount Silver Cave 3F) (34,18) [requires_intermediate_warp]", "warp:5 at 18,51 (6 west, 39 south) \u2192 Mt. Silver Cave (Mount Silver Cave 2F) (20,38) [requires_intermediate_warp]", "warp:3 at 39,43 (15 east, 31 south) \u2192 Mt. Silver Cave (Mount Silver Cave 2F) (38,32) (step on it, then press west) [requires_intermediate_warp]", "warp:4 at 32,51 (8 east, 39 south) \u2192 Mt. Silver Cave (Mount Silver Cave 2F) (34,38) [requires_intermediate_warp]"]
+[ 554] people: None | off: None
+[ 554] FINAL: overworld Mt. Silver Cave (Mount Silver Cave Upper Mountainside) (24,12) [('FERALIGATR', 97, '243/289'), ('MEWTWO', 91, '328/328'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+[ 574] save: True
+EXIT=0

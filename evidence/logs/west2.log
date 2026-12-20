@@ -1,0 +1,5 @@
+70s walk exit:south True {"map": "Olivine City", "x": 278, "y": 224, "facing": "south", "movement": "walk", "height": 2} overworld
+70s END pos: {"map": "Olivine City", "x": 278, "y": 224, "facing": "south", "movement": "walk", "height": 2} kind: overworld
+70s team: [('FERALIGATR', 34, '106/106'), ('BELLSPROUT', 8, '26/26'), ('TOGEPI', 7, '23/23'), ('GEODUDE', 11, '30/30')] money: 24305
+70s people: null
+70s exits: ["exit:north \u2192 Route 39 along 277..281,224 (nearest 278,224: here)", "warp:0 at 269,238 (9 west, 14 south) \u2192 Olivine City (Olivine Gym) (6,27) [blocked_by_scene: trigger:0]", "warp:6 at 287,241 (9 east, 17 south) \u2192 Olivine City (Olivine North House) (4,8) [blocked_by_scene: trigger:0]", "warp:4 at 273,247 (5 west, 23 south) \u2192 Olivine City (Olivine Northwest House) (4,8) [blocked_by_scene: trigger:0]", "warp:7 at 292,241 (14 east, 17 south) \u2192 Olivine City (Olivine Northeast House) (4,8) [blocked_by_scene: trigger:0]", "warp:1 at 272,257 (6 west, 33 south) \u2192 Olivine

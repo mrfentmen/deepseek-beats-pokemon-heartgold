@@ -1,0 +1,111 @@
+0s start Pokémon League (Pokemon League Lance Room) 6 22 | team: [('FERALIGATR', 85, '254/254'), ('MEWTWO', 78, '136/272'), ('LUGIA', 75, '210/262'), ('HO-OH', 71, '259/259'), ('GRAVELER', 79, '90/181'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Champion Lance (trainer, not beaten) at 6,6 [blocked_by_scene: trigger:0]
+6s adjacent: None
+6s interact: False {'code': 'NOT_AVAILABLE', 'message': "interact isn't possible on this screen"}
+     [field] I, Lance the dragon master, accept your challenge!
+     [battle] You are challenged by Champion Lance! 
+     [battle] Champion Lance sent out SALAMENCE!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s SALAMENCE’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+28s   FERALIGATR 254/254 vs SALAMENCE 240/240 (turn 1)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] It’s super effective!
+       [battle] The foe’s SALAMENCE used Dragon Claw!
+       [battle] What will FERALIGATR do?
+38s   FERALIGATR 185/254 vs SALAMENCE 68/240 (turn 2)
+       [battle] The foe’s SALAMENCE fainted! 
+       [battle] FERALIGATR gained 1681 Exp. Points! 
+       [battle] HO-OH gained 1681 Exp. Points! 
+       [battle] Champion Lance sent out GYARADOS!
+       [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+       [battle] What will FERALIGATR do?
+57s   FERALIGATR 185/254 vs GYARADOS 227/227 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Thunder Wave!
+       [battle] FERALIGATR is paralyzed! It may be unable to move!
+       [battle] What will FERALIGATR do?
+65s   FERALIGATR 185/254 vs GYARADOS 172/227 (turn 4)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+73s   FERALIGATR 152/254 vs GYARADOS 118/227 (turn 5)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+79s   FERALIGATR 152/254 vs GYARADOS 57/227 (turn 6)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR is paralyzed! It can’t move!
+       [battle] What will FERALIGATR do?
+85s   FERALIGATR 104/254 vs GYARADOS 57/227 (turn 7)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] FERALIGATR used Waterfall!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+91s   FERALIGATR 104/254 vs GYARADOS 27/227 (turn 8)
+       [battle] Champion Lance used one Full Restore!
+       [battle] FERALIGATR used Waterfall!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+100s   FERALIGATR 104/254 vs GYARADOS 194/227 (turn 9)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR used Waterfall!
+       [battle] It’s not very effective...
+       [battle] What will FERALIGATR do?
+108s   FERALIGATR 33/254 vs GYARADOS 147/227 (turn 10)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s not very effective...
+       [battle] FERALIGATR fainted! 
+119s   MEWTWO 136/272 vs GYARADOS 147/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] A critical hit!
+       [battle] MEWTWO fainted! 
+133s   LUGIA 210/262 vs GYARADOS 147/227 (turn 1)
+       [battle] The foe’s GYARADOS used Dragon Dance!
+       [battle] The foe’s GYARADOS’s Attack rose!
+       [battle] The foe’s GYARADOS’s Speed rose!
+       [battle] LUGIA used Aeroblast!
+       [battle] LUGIA’s attack missed!
+       [battle] What will LUGIA do?
+138s   LUGIA 210/262 vs GYARADOS 147/227 (turn 2)
+       [battle] It’s super effective!
+       [battle] LUGIA flew up high!
+       [battle] The foe’s GYARADOS used Ice Fang!
+       [battle] The attack of the foe’s GYARADOS missed!
+       [battle] LUGIA used Fly!
+       [battle] What will LUGIA do?
+150s   LUGIA 64/262 vs GYARADOS 42/227 (turn 3)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] LUGIA fainted! 
+162s   HO-OH 259/259 vs GYARADOS 42/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s super effective!
+       [battle] HO-OH fainted! 
+177s   GRAVELER 90/181 vs GYARADOS 42/227 (turn 1)
+       [battle] The foe’s GYARADOS used Waterfall!
+       [battle] It’s super effective!
+       [battle] GRAVELER fainted! 
+189s   DONPHAN 154/154 vs GYARADOS 42/227 (turn 1)
+       [battle] DONPHAN fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $10200 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+219s screen=overworld
+219s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+219s team: [('FERALIGATR', 85, '254/254'), ('MEWTWO', 78, '272/272'), ('LUGIA', 75, '262/262'), ('HO-OH', 71, '259/259'), ('GRAVELER', 79, '181/181'), ('DONPHAN', 50, '154/154')]
+219s money: 142685
+235s save: True

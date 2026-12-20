@@ -1,0 +1,111 @@
+0s start Pokémon League (Pokemon League Koga Room) 6 16 | team: [('MEWTWO', 74, '254/254'), ('GRAVELER', 77, '177/177'), ('FERALIGATR', 83, '0/249'), ('LUGIA', 73, '0/255'), ('HO-OH', 64, '0/234')]
+0s target: person:0 Elite Four Koga (trainer, not beaten) at 6,11 (5 north) facing south
+1s adjacent: (6, 12)
+2s interact: True now: dialogue:field
+     [field] Elite Four Koga: Pokémon are not merely about brute force--you shall see soon enough!
+     [battle] You are challenged by Elite Four Koga! 
+     [battle] Elite Four Koga sent out SKUNTANK!
+     [battle] Go! MEWTWO!
+     [battle] MEWTWO is exerting its Pressure!
+     [battle] What will MEWTWO do?
+23s   MEWTWO 254/254 vs SKUNTANK 214/214 (turn 1)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Toxic!
+       [battle] MEWTWO was badly poisoned!
+       [battle] MEWTWO is hurt by poison!
+       [battle] What will MEWTWO do?
+28s   MEWTWO 239/254 vs SKUNTANK 214/214 (turn 2)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] MEWTWO is hurt by poison!
+       [battle] What will MEWTWO do?
+36s   MEWTWO 209/254 vs SKUNTANK 131/214 (turn 3)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] MEWTWO is hurt by poison!
+       [battle] What will MEWTWO do?
+44s   MEWTWO 120/254 vs SKUNTANK 131/214 (turn 4)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] MEWTWO is hurt by poison!
+       [battle] What will MEWTWO do?
+52s   MEWTWO 60/254 vs SKUNTANK 55/214 (turn 5)
+       [battle] MEWTWO used Rock Slide!
+       [battle] The foe’s SKUNTANK avoided the attack!
+       [battle] The foe’s SKUNTANK used Dig!
+       [battle] MEWTWO is hurt by poison!
+       [battle] MEWTWO fainted! 
+67s   GRAVELER 177/177 vs SKUNTANK 55/214 (turn 1)
+       [battle] The foe’s SKUNTANK burrowed its way under the ground!
+       [battle] GRAVELER used Rock Throw!
+       [battle] GRAVELER’s attack missed!
+       [battle] What will GRAVELER do?
+71s   GRAVELER 177/177 vs SKUNTANK 55/214 (turn 2)
+       [battle] It’s super effective!
+       [battle] GRAVELER used Rock Throw!
+       [battle] The foe’s SKUNTANK fainted! 
+       [battle] GRAVELER gained 2731 Exp. Points! 
+       [battle] Elite Four Koga sent out TOXICROAK!
+       [battle] What will GRAVELER do?
+88s   GRAVELER 133/177 vs TOXICROAK 187/187 (turn 3)
+       [battle] GRAVELER became confused!
+       [battle] GRAVELER is confused!
+       [battle] GRAVELER used Strength!
+       [battle] The foe’s TOXICROAK fainted! 
+       [battle] GRAVELER gained 2326 Exp. Points! 
+       [battle] GRAVELER grew to Lv. 78! 
+     GRAVELER Lv78: Max HP 179 (+2), Attack 207 (+3), Defense 251 (+3), Sp. Atk 76 (+1), Sp. Def 83 (+1), Speed 89 (+1)
+     GRAVELER Lv78: Max HP 179 (+2), Attack 207 (+3), Defense 251 (+3), Sp. Atk 76 (+1), Sp. Def 83 (+1), Speed 89 (+1)
+113s   GRAVELER 135/179 vs VENOMOTH 180/180 (turn 1)
+       [battle] GRAVELER used Rock Throw!
+       [battle] It’s super effective!
+       [battle] The foe’s VENOMOTH fainted! 
+       [battle] GRAVELER gained 1863 Exp. Points! 
+       [battle] Elite Four Koga sent out SWALOT!
+       [battle] What will GRAVELER do?
+134s   GRAVELER 57/179 vs SWALOT 214/214 (turn 2)
+       [battle] The foe’s SWALOT used Amnesia!
+       [battle] The foe’s SWALOT’s Sp. Def sharply rose!
+       [battle] GRAVELER used Rock Throw!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will GRAVELER do?
+142s   GRAVELER 57/179 vs SWALOT 89/214 (turn 3)
+       [battle] The foe’s SWALOT made GRAVELER drowsy!
+       [battle] GRAVELER used Rock Throw!
+       [battle] The foe’s SWALOT fainted! 
+       [battle] GRAVELER gained 2232 Exp. Points! 
+       [battle] Elite Four Koga sent out CROBAT!
+       [battle] What will GRAVELER do?
+157s   GRAVELER 57/179 vs CROBAT 202/202 (turn 4)
+       [battle] The foe’s CROBAT flew up high!
+       [battle] GRAVELER used Rock Throw!
+       [battle] GRAVELER’s attack missed!
+       [battle] GRAVELER fell asleep!
+       [battle] What will GRAVELER do?
+164s   GRAVELER 57/179 vs CROBAT 202/202 (turn 5)
+       [battle] The foe’s CROBAT used Fly!
+       [battle] It’s not very effective...
+       [battle] GRAVELER is fast asleep.
+       [battle] What will GRAVELER do?
+171s   GRAVELER 34/179 vs CROBAT 202/202 (turn 6)
+       [battle] The foe’s CROBAT flew up high!
+       [battle] GRAVELER woke up!
+       [battle] GRAVELER used Rock Throw!
+       [battle] GRAVELER’s attack missed!
+       [battle] What will GRAVELER do?
+177s   GRAVELER 34/179 vs CROBAT 202/202 (turn 7)
+       [battle] GRAVELER fainted! 
+       [battle] BOND is out of usable Pokémon! 
+       [battle] BOND paid out $9960 to the winner. 
+       [battle] ... ... ... ... 
+       [battle] BOND blacked out! 
+       [field] BOND scurried to a Pokémon Center, protecting the exhausted and fainted Pokémon from further harm...
+     [field] First, let’s restore your Pokémon to full health.
+     [field] There! All happy and healthy! Good luck and take care!
+213s screen=overworld
+213s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+213s team: [('MEWTWO', 74, '254/254'), ('GRAVELER', 78, '179/179'), ('FERALIGATR', 83, '249/249'), ('LUGIA', 73, '255/255'), ('HO-OH', 64, '234/234')]
+213s money: 182445
+233s save: True

@@ -1,0 +1,35 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 72, '246/246'), ('FERALIGATR', 83, '0/249'), ('HO-OH', 63, '0/231')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+3s adjacent: (6, 11)
+4s interact: True now: dialogue:field
+   [battle] Go! LUGIA!
+   [battle] The foe’s WEAVILE is exerting its Pressure!
+   [battle] LUGIA is exerting its Pressure!
+   [battle] What will LUGIA do?
+27s screen=battle_command
+27s   LUGIA 255/255 vs WEAVILE 177/177 (turn 1)
+       [battle] The foe’s WEAVILE used Night Slash!
+       [battle] It’s super effective!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+37s   LUGIA 165/255 vs WEAVILE 90/177 (turn 2)
+       [battle] The foe’s WEAVILE used Ice Punch!
+       [battle] It’s super effective!
+       [battle] LUGIA was frozen solid!
+       [battle] LUGIA thawed out!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+48s   LUGIA 69/255 vs WEAVILE 5/177 (turn 3)
+       [battle] Elite Four Karen used one Full Restore!
+       [battle] LUGIA used Aeroblast!
+       [battle] What will LUGIA do?
+59s   LUGIA 69/255 vs WEAVILE 80/177 (turn 4)
+       [battle] The foe’s WEAVILE used Night Slash!
+       [battle] It’s super effective!
+       [battle] LUGIA fainted! 
+69s screen=party:battle_replace_fainted
+205s screen=overworld
+205s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+205s team: [('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('MEWTWO', 73, '250/250'), ('FERALIGATR', 83, '249/249'), ('HO-OH', 63, '231/231')]
+205s money: 179865
+221s save: True

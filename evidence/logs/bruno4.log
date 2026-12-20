@@ -1,0 +1,51 @@
+0s start Pokémon League (Pokemon League Bruno Room) 6 16 | team: [('MEWTWO', 73, '250/250'), ('LUGIA', 73, '255/255'), ('GRAVELER', 77, '177/177'), ('FERALIGATR', 83, '0/249'), ('HO-OH', 64, '0/234')]
+0s target: person:0 Elite Four Bruno (trainer, not beaten) at 6,10
+1s adjacent: (6, 11)
+2s interact: True now: dialogue:field
+   [battle] Elite Four Bruno sent out HITMONTOP!
+   [battle] Go! MEWTWO!
+   [battle] MEWTWO is exerting its Pressure!
+   [battle] What will MEWTWO do?
+22s screen=battle_command
+22s   MEWTWO 250/250 vs HITMONTOP 152/152 (turn 1)
+       [battle] MEWTWO used Psychic!
+       [battle] It’s super effective!
+       [battle] The foe’s HITMONTOP fainted! 
+       [battle] MEWTWO gained 1833 Exp. Points! 
+       [battle] Elite Four Bruno sent out HARIYAMA!
+       [battle] What will MEWTWO do?
+36s   MEWTWO 250/250 vs HARIYAMA 269/269 (turn 2)
+       [battle] MEWTWO used Psychic!
+       [battle] It’s super effective!
+       [battle] The foe’s HARIYAMA fainted! 
+       [battle] MEWTWO gained 2443 Exp. Points! 
+       [battle] Elite Four Bruno sent out MACHAMP!
+       [battle] What will MEWTWO do?
+52s   MEWTWO 250/250 vs MACHAMP 208/208 (turn 3)
+       [battle] MEWTWO used Psychic!
+       [battle] It’s super effective!
+       [battle] The foe’s MACHAMP fainted! 
+       [battle] MEWTWO gained 2646 Exp. Points! 
+       [battle] Elite Four Bruno sent out LUCARIO!
+       [battle] What will MEWTWO do?
+66s   MEWTWO 250/250 vs LUCARIO 182/182 (turn 4)
+       [battle] MEWTWO used Psychic!
+       [battle] The foe’s LUCARIO used Iron Tail!
+       [battle] A critical hit!
+       [battle] What will MEWTWO do?
+77s   MEWTWO 51/250 vs LUCARIO 5/182 (turn 5)
+       [battle] Elite Four Bruno used one Full Restore!
+       [battle] MEWTWO used Psychic!
+       [battle] What will MEWTWO do?
+88s   MEWTWO 51/250 vs LUCARIO 26/182 (turn 6)
+       [battle] The foe’s LUCARIO used ExtremeSpeed!
+       [battle] MEWTWO used Psycho Cut!
+       [battle] The foe’s LUCARIO fainted! 
+       [battle] MEWTWO gained 2797 Exp. Points! 
+       [battle] MEWTWO grew to Lv. 74! 
+100s screen=press_to_continue:level_up_stats
+164s screen=overworld
+164s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Bruno Room)', 'x': 6, 'y': 11, 'facing': 'north', 'movement': 'walk', 'height': 0}
+164s team: [('MEWTWO', 74, '0/254'), ('LUGIA', 73, '238/255'), ('GRAVELER', 77, '177/177'), ('FERALIGATR', 83, '0/249'), ('HO-OH', 64, '0/234')]
+164s money: 196785
+179s save: True

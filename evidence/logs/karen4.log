@@ -1,0 +1,40 @@
+0s start Pokémon League (Pokemon League Karen Room) 6 16 | team: [('GRAVELER', 77, '177/177'), ('LUGIA', 73, '238/255'), ('MEWTWO', 74, '0/254'), ('FERALIGATR', 83, '0/249'), ('HO-OH', 64, '0/234')]
+0s target: person:0 Elite Four Karen (trainer, not beaten) at 6,10
+2s adjacent: (6, 11)
+3s interact: True now: dialogue:field
+   [battle] Elite Four Karen sent out WEAVILE!
+   [battle] Go! GRAVELER!
+   [battle] The foe’s WEAVILE is exerting its Pressure!
+   [battle] What will GRAVELER do?
+24s screen=battle_command
+24s   GRAVELER 177/177 vs WEAVILE 177/177 (turn 1)
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s WEAVILE fainted! 
+       [battle] GRAVELER gained 2643 Exp. Points! 
+       [battle] Elite Four Karen sent out ABSOL!
+       [battle] What will GRAVELER do?
+45s   GRAVELER 93/177 vs ABSOL 171/171 (turn 2)
+       [battle] GRAVELER used Rock Smash!
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL’s Defense fell!
+       [battle] The foe’s ABSOL’s perish count fell to 3!
+       [battle] GRAVELER’s perish count fell to 3!
+       [battle] What will GRAVELER do?
+55s   GRAVELER 93/177 vs ABSOL 73/171 (turn 3)
+       [battle] It’s super effective!
+       [battle] The foe’s ABSOL fainted! 
+       [battle] GRAVELER gained 2311 Exp. Points! 
+       [battle] GRAVELER’s perish count fell to 2!
+       [battle] Elite Four Karen sent out HOUNDOOM!
+       [battle] What will GRAVELER do?
+72s   GRAVELER 54/177 vs HOUNDOOM 186/186 (turn 4)
+       [battle] The foe’s HOUNDOOM used Flamethrower!
+       [battle] It’s not very effective...
+       [battle] GRAVELER fainted! 
+81s screen=party:battle_replace_fainted
+157s screen=overworld
+157s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Entrance)', 'x': 6, 'y': 21, 'facing': 'north', 'movement': 'walk', 'height': 0}
+157s team: [('GRAVELER', 77, '177/177'), ('LUGIA', 73, '255/255'), ('MEWTWO', 74, '254/254'), ('FERALIGATR', 83, '249/249'), ('HO-OH', 64, '234/234')]
+157s money: 186825
+173s save: True

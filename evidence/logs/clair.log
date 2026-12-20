@@ -1,0 +1,24 @@
+interact: True null
+kind: dialogue:field
+     [field] Leader Clair: As a Gym Leader, I will use my full power against any opponent!
+     [battle] You are challenged by Leader Clair! 
+     [battle] Leader Clair sent out GYARADOS!
+     [battle] Go! FERALIGATR!
+     [battle] The foe’s GYARADOS’s Intimidate cuts FERALIGATR’s  Attack!
+     [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 168/168 vs GYARADOS 129/129 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Dragon Rage!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 128/168 vs GYARADOS 93/129 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Dragon Rage!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 88/168 vs GYARADOS 50/129 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] It’s not very effective...
+       [battle] The foe’s GYARADOS used Dragon Rage!
+       [battle] What will FERALIGATR do?
+    [battle_command] FERALIGATR 48/168 vs GYARADOS 11/129 (turn 4)

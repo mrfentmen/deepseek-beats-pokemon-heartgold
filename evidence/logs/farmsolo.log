@@ -1,0 +1,96 @@
+     36s START {"map": "Route 45", "x": 647, "y": 211, "facing": "north", "movement": "walk", "height": 14} overworld
+     36s team: [('TOGETIC', 26, '50/69'), ('FERALIGATR', 54, '65/165'), ('WEEPINBELL', 28, '75/75'), ('GRAVELER', 33, '81/81')]
+     36s backup priority: ['mon:526664dd.58e26295', 'mon:c33b56fd.58e26295', 'mon:5326331a.58e26295']
+     54s exp share -> mon:c33b56fd.58e26295
+     93s battles 1 | [('WEEPINBELL', 28, '0/75', 212), ('FERALIGATR', 54, '65/165', 1173), ('TOGETIC', 26, '50/69', 564), ('GRAVELER', 33, '81/81', 3091)]
+     93s HEAL TRIP start
+    161s   healed: True saved: True | [('WEEPINBELL', 28, '75/75'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 26, '69/69'), ('GRAVELER', 33, '81/81')]
+    221s HEAL TRIP start
+    299s   healed: True saved: True | [('WEEPINBELL', 28, '75/75'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 26, '69/69'), ('GRAVELER', 33, '81/81')]
+    390s battles 3 | [('WEEPINBELL', 29, '66/78', 2341), ('FERALIGATR', 54, '165/165', 1173), ('TOGETIC', 26, '69/69', 124), ('GRAVELER', 33, '81/81', 3091)]
+    485s battles 5 | [('WEEPINBELL', 29, '23/78', 1973), ('FERALIGATR', 54, '158/165', 1063), ('TOGETIC', 27, '72/72', 1461), ('GRAVELER', 33, '81/81', 3091)]
+    485s HEAL TRIP start
+    552s   healed: True saved: True | [('WEEPINBELL', 29, '78/78'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 27, '72/72'), ('GRAVELER', 33, '81/81')]
+    638s battles 7 | [('WEEPINBELL', 29, '65/78', 1615), ('FERALIGATR', 54, '165/165', 1063), ('TOGETIC', 27, '72/72', 1103), ('GRAVELER', 33, '81/81', 3091)]
+    740s battles 10 | [('WEEPINBELL', 29, '65/78', 1404), ('FERALIGATR', 54, '160/165', 971), ('TOGETIC', 27, '72/72', 799), ('GRAVELER', 33, '81/81', 3091)]
+    823s HEAL TRIP start
+    892s   healed: True saved: True | [('WEEPINBELL', 29, '78/78'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 27, '72/72'), ('GRAVELER', 33, '81/81')]
+    957s battles 13 | [('WEEPINBELL', 29, '0/78', 1175), ('FERALIGATR', 54, '165/165', 861), ('TOGETIC', 27, '72/72', 202), ('GRAVELER', 33, '81/81', 3091)]
+    957s HEAL TRIP start
+   1041s   healed: True saved: True | [('WEEPINBELL', 29, '78/78'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 27, '72/72'), ('GRAVELER', 33, '81/81')]
+   1221s   go_to exception TimeoutError('timed out')
+      0s START {"map": "Route 45", "x": 647, "y": 211, "facing": "south", "movement": "walk", "height": 14} overworld
+      0s team: [('WEEPINBELL', 29, '68/78'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 27, '72/72'), ('GRAVELER', 33, '81/81')]
+      0s backup priority: ['mon:526664dd.58e26295', 'mon:c33b56fd.58e26295', 'mon:5326331a.58e26295']
+     52s battles 1 | [('WEEPINBELL', 29, '58/78', 836), ('FERALIGATR', 54, '165/165', 861), ('TOGETIC', 28, '74/74', 1813), ('GRAVELER', 33, '81/81', 3091)]
+    117s HEAL TRIP start
+    182s   healed: True saved: True | [('WEEPINBELL', 29, '78/78'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 28, '74/74'), ('GRAVELER', 33, '81/81')]
+    248s battles 4 | [('WEEPINBELL', 29, '78/78', 567), ('FERALIGATR', 54, '160/165', 769), ('TOGETIC', 28, '74/74', 1332), ('GRAVELER', 33, '81/81', 3091)]
+    289s battles 5 | [('WEEPINBELL', 29, '78/78', 475), ('FERALIGATR', 54, '159/165', 677), ('TOGETIC', 28, '74/74', 1147), ('GRAVELER', 33, '81/81', 3091)]
+    418s HEAL TRIP start
+    490s   healed: True saved: True | [('WEEPINBELL', 30, '80/80'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 28, '74/74'), ('GRAVELER', 33, '81/81')]
+    591s battles 9 | [('WEEPINBELL', 30, '52/80', 1953), ('FERALIGATR', 54, '165/165', 677), ('TOGETIC', 28, '74/74', 91), ('GRAVELER', 33, '81/81', 3091)]
+    627s battles 10 | [('WEEPINBELL', 30, '0/80', 1953), ('FERALIGATR', 54, '165/165', 677), ('TOGETIC', 29, '76/76', 1922), ('GRAVELER', 33, '81/81', 3091)]
+    627s HEAL TRIP start
+    691s   healed: True saved: True | [('WEEPINBELL', 30, '80/80'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 29, '76/76'), ('GRAVELER', 33, '81/81')]
+    799s battles 12 | [('WEEPINBELL', 30, '48/80', 1622), ('FERALIGATR', 54, '159/165', 585), ('TOGETIC', 29, '76/76', 1498), ('GRAVELER', 33, '81/81', 3091)]
+    831s HEAL TRIP start
+    895s   healed: True saved: True | [('WEEPINBELL', 30, '80/80'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 29, '76/76'), ('GRAVELER', 33, '81/81')]
+    998s battles 14 | [('WEEPINBELL', 30, '71/80', 1225), ('FERALIGATR', 54, '165/165', 585), ('TOGETIC', 29, '76/76', 881), ('GRAVELER', 33, '81/81', 3091)]
+   1041s battles 15 | [('WEEPINBELL', 30, '47/80', 1005), ('FERALIGATR', 54, '165/165', 585), ('TOGETIC', 29, '76/76', 661), ('GRAVELER', 33, '81/81', 3091)]
+   1082s HEAL TRIP start
+   1150s   healed: True saved: True | [('WEEPINBELL', 30, '80/80'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 29, '76/76'), ('GRAVELER', 33, '81/81')]
+   1212s battles 17 | [('WEEPINBELL', 30, '80/80', 693), ('FERALIGATR', 54, '159/165', 493), ('TOGETIC', 29, '76/76', 256), ('GRAVELER', 33, '81/81', 3091)]
+   1287s HEAL TRIP start
+   1347s   healed: True saved: True | [('WEEPINBELL', 30, '80/80'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 30, '79/79'), ('GRAVELER', 33, '81/81')]
+      0s START {"map": "Route 45", "x": 647, "y": 212, "facing": "south", "movement": "walk", "height": 14} overworld
+      0s team: [('WEEPINBELL', 30, '80/80'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 30, '79/79'), ('GRAVELER', 33, '81/81')]
+      0s backup priority: ['mon:526664dd.58e26295', 'mon:c33b56fd.58e26295', 'mon:5326331a.58e26295']
+     36s battles 1 | [('WEEPINBELL', 30, '65/80', 142), ('FERALIGATR', 54, '165/165', 401), ('TOGETIC', 30, '79/79', 1844), ('GRAVELER', 33, '81/81', 3091)]
+    208s battles 5 | [('WEEPINBELL', 31, '41/83', 2319), ('FERALIGATR', 54, '164/165', 309), ('TOGETIC', 30, '79/79', 1201), ('GRAVELER', 33, '81/81', 3091)]
+    361s battles 9 | [('WEEPINBELL', 31, '41/83', 1796), ('FERALIGATR', 54, '149/165', 125), ('TOGETIC', 30, '79/79', 492), ('GRAVELER', 33, '81/81', 3091)]
+    395s battles 10 | [('WEEPINBELL', 31, '0/83', 1796), ('FERALIGATR', 54, '149/165', 125), ('TOGETIC', 30, '79/79', 272), ('GRAVELER', 33, '81/81', 3091)]
+    395s HEAL TRIP start
+    462s   healed: True saved: True | [('WEEPINBELL', 31, '83/83'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 30, '79/79'), ('GRAVELER', 33, '81/81')]
+    549s battles 12 | [('WEEPINBELL', 31, '78/83', 1500), ('FERALIGATR', 54, '165/165', 125), ('TOGETIC', 31, '81/81', 2358), ('GRAVELER', 33, '81/81', 3091)]
+    652s battles 15 | [('WEEPINBELL', 31, '78/83', 1069), ('FERALIGATR', 54, '161/165', 33), ('TOGETIC', 31, '81/81', 1834), ('GRAVELER', 33, '81/81', 3091)]
+    814s battles 19 | [('WEEPINBELL', 31, '0/83', 491), ('FERALIGATR', 54, '161/165', 33), ('TOGETIC', 31, '81/81', 1036), ('GRAVELER', 33, '81/81', 3091)]
+    814s HEAL TRIP start
+    885s   healed: True saved: True | [('WEEPINBELL', 31, '83/83'), ('FERALIGATR', 54, '165/165'), ('TOGETIC', 31, '81/81'), ('GRAVELER', 33, '81/81')]
+    982s battles 20 | [('WEEPINBELL', 31, '73/83', 195), ('FERALIGATR', 54, '165/165', 33), ('TOGETIC', 31, '81/81', 740), ('GRAVELER', 33, '81/81', 3091)]
+   1138s battles 24 | [('WEEPINBELL', 32, '53/85', 2523), ('FERALIGATR', 55, '154/168', 9373), ('TOGETIC', 32, '83/83', 2489), ('GRAVELER', 33, '81/81', 3091)]
+   1166s battles 25 | [('WEEPINBELL', 32, '53/85', 2303), ('FERALIGATR', 55, '154/168', 9373), ('TOGETIC', 32, '83/83', 2269), ('GRAVELER', 33, '81/81', 3091)]
+   1214s HEAL TRIP start
+   1286s   healed: True saved: True | [('WEEPINBELL', 32, '85/85'), ('FERALIGATR', 55, '168/168'), ('TOGETIC', 32, '83/83'), ('GRAVELER', 33, '81/81')]
+   1403s battles 27 | [('WEEPINBELL', 32, '47/85', 1788), ('FERALIGATR', 55, '168/168', 9263), ('TOGETIC', 32, '83/83', 1644), ('GRAVELER', 33, '81/81', 3091)]
+   1443s HEAL TRIP start
+   1516s   healed: True saved: True | [('WEEPINBELL', 32, '85/85'), ('FERALIGATR', 55, '168/168'), ('TOGETIC', 32, '83/83'), ('GRAVELER', 33, '81/81')]
+   1582s battles 29 | [('WEEPINBELL', 32, '85/85', 1696), ('FERALIGATR', 55, '163/168', 9171), ('TOGETIC', 32, '83/83', 1239), ('GRAVELER', 33, '81/81', 3091)]
+   1617s battles 30 | [('WEEPINBELL', 32, '76/85', 1476), ('FERALIGATR', 55, '163/168', 9171), ('TOGETIC', 32, '83/83', 1019), ('GRAVELER', 33, '81/81', 3091)]
+   1785s battles 35 | [('WEEPINBELL', 32, '54/85', 605), ('FERALIGATR', 55, '159/168', 9079), ('TOGETIC', 32, '83/83', 55), ('GRAVELER', 33, '81/81', 3091)]
+   1881s HEAL TRIP start
+   1953s   healed: True saved: True | [('WEEPINBELL', 32, '85/85'), ('FERALIGATR', 55, '168/168'), ('TOGETIC', 33, '86/86'), ('GRAVELER', 33, '81/81')]
+   2159s EXC TimeoutError('timed out')
+   2198s battles 38 | [('WEEPINBELL', 32, '85/85', 183), ('FERALIGATR', 55, '167/168', 8877), ('TOGETIC', 33, '86/86', 2124), ('GRAVELER', 33, '81/81', 3091)]
+   2278s battles 40 | [('WEEPINBELL', 33, '57/88', 3006), ('FERALIGATR', 55, '162/168', 8785), ('TOGETIC', 33, '86/86', 1719), ('GRAVELER', 33, '81/81', 3091)]
+   2470s battles 45 | [('WEEPINBELL', 33, '30/88', 2269), ('FERALIGATR', 55, '143/168', 8564), ('TOGETIC', 33, '86/86', 760), ('GRAVELER', 33, '81/81', 3091)]
+   2470s HEAL TRIP start
+   2542s   healed: True saved: True | [('WEEPINBELL', 33, '88/88'), ('FERALIGATR', 55, '168/168'), ('TOGETIC', 33, '86/86'), ('GRAVELER', 33, '81/81')]
+   2651s battles 47 | [('WEEPINBELL', 33, '73/88', 2000), ('FERALIGATR', 55, '166/168', 8472), ('TOGETIC', 33, '86/86', 398), ('GRAVELER', 33, '81/81', 3091)]
+   2767s battles 50 | [('WEEPINBELL', 33, '65/88', 1511), ('FERALIGATR', 55, '163/168', 8380), ('TOGETIC', 34, '88/88', 2673), ('GRAVELER', 33, '81/81', 3091)]
+   2785s exp share -> mon:5326331a.58e26295
+   2923s battles 54 | [('WEEPINBELL', 33, '65/88', 923), ('FERALIGATR', 55, '152/168', 8288), ('TOGETIC', 34, '88/88', 2673), ('GRAVELER', 33, '81/81', 2410)]
+   2960s battles 55 | [('WEEPINBELL', 33, '41/88', 684), ('FERALIGATR', 55, '152/168', 8288), ('TOGETIC', 34, '88/88', 2673), ('GRAVELER', 33, '81/81', 2171)]
+   3141s battles 59 | [('WEEPINBELL', 33, '28/88', 143), ('FERALIGATR', 55, '147/168', 8086), ('TOGETIC', 34, '88/88', 2673), ('GRAVELER', 33, '81/81', 1427)]
+   3141s HEAL TRIP start
+   3211s   healed: True saved: True | [('WEEPINBELL', 33, '88/88'), ('FERALIGATR', 55, '168/168'), ('TOGETIC', 34, '88/88'), ('GRAVELER', 33, '81/81')]
+   3277s battles 60 | [('WEEPINBELL', 33, '88/88', 51), ('FERALIGATR', 55, '163/168', 7994), ('TOGETIC', 34, '88/88', 2673), ('GRAVELER', 33, '81/81', 1242)]
+   3451s battles 65 | [('WEEPINBELL', 34, '75/90', 2470), ('FERALIGATR', 55, '163/168', 7994), ('TOGETIC', 34, '88/88', 2673), ('GRAVELER', 33, '81/81', 310)]
+   3539s exp share -> mon:c33b56fd.58e26295
+   3611s battles 69 | [('WEEPINBELL', 34, '72/90', 1676), ('FERALIGATR', 55, '163/168', 7994), ('TOGETIC', 34, '88/88', 2276), ('GRAVELER', 34, '83/83', 3264)]
+   3647s battles 70 | [('WEEPINBELL', 34, '72/90', 1557), ('FERALIGATR', 55, '163/168', 7994), ('TOGETIC', 34, '88/88', 2157), ('GRAVELER', 34, '83/83', 3264)]
+   3823s battles 74 | [('WEEPINBELL', 34, '72/90', 1025), ('FERALIGATR', 55, '91/168', 7682), ('TOGETIC', 34, '88/88', 1312), ('GRAVELER', 34, '83/83', 3264)]
+   3860s battles 75 | [('WEEPINBELL', 34, '72/90', 966), ('FERALIGATR', 55, '63/168', 7623), ('TOGETIC', 34, '88/88', 1193), ('GRAVELER', 34, '83/83', 3264)]
+   3944s HEAL TRIP start
+   4011s   healed: True saved: True | [('WEEPINBELL', 34, '90/90'), ('FERALIGATR', 55, '168/168'), ('TOGETIC', 34, '88/88'), ('GRAVELER', 34, '83/83')]
+   4114s battles 78 | [('WEEPINBELL', 34, '82/90', 469), ('FERALIGATR', 55, '163/168', 7311), ('TOGETIC', 34, '88/88', 383), ('GRAVELER', 34, '83/83', 3264)]

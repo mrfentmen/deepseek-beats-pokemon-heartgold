@@ -1,0 +1,311 @@
+     0s START Cerulean Cave (Cerulean Cave 1F) | team: [('LUGIA', 78, '273/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | money: 57409
+    33s battle#1 MACHOKE 40 | team: [('LUGIA', 78, '273/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 29
+    66s battle#2 MACHOKE 40 | team: [('LUGIA', 78, '273/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 28
+   117s battle#3 MAGNETON 40 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+   158s battle#4 PARASECT 38 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+   195s battle#5 PARASECT 38 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+   212s   saved
+   267s battle#6 WOBBUFFET 37 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+   320s battle#7 MACHOKE 39 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 20
+   360s battle#8 ELECTRODE 40 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 19
+   405s battle#9 DITTO 40 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 18
+   445s battle#10 PRIMEAPE 38 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 17
+   465s   saved
+   511s battle#11 PARASECT 38 | team: [('LUGIA', 78, '231/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 16
+   552s battle#12 MACHOKE 40 | team: [('LUGIA', 78, '196/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 15
+   623s battle#13 MAGNETON 40 | team: [('LUGIA', 78, '10/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 12
+   623s   heal reason: battles=13 pp=12 hp=10/273
+   623s HEAL TRIP | team: [('LUGIA', 78, '10/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+   713s   heal: True party healed
+   729s   saved after heal
+   928s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+   966s battle#1 PARASECT 38 | team: [('LUGIA', 78, '272/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+  1010s battle#2 MACHOKE 40 | team: [('LUGIA', 78, '268/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 22
+  1047s battle#3 MACHOKE 39 | team: [('LUGIA', 78, '268/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+  1089s battle#4 PRIMEAPE 38 | team: [('LUGIA', 78, '268/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 20
+  1131s battle#5 GOLBAT 38 | team: [('LUGIA', 78, '268/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 19
+  1149s   saved
+  1201s battle#6 WOBBUFFET 37 | team: [('LUGIA', 78, '0/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 18
+  1201s   heal reason: battles=6 pp=18 hp=0/273
+  1201s HEAL TRIP | team: [('LUGIA', 78, '0/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  1374s   heal: True party healed
+  1390s   saved after heal
+  1546s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  1584s battle#1 MACHOKE 39 | team: [('LUGIA', 78, '273/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 26
+  1621s battle#2 GOLBAT 38 | team: [('LUGIA', 78, '273/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+  1664s battle#3 MACHOKE 40 | team: [('LUGIA', 78, '273/273'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+  1727s battle#4 MACHOKE 39 | team: [('LUGIA', 79, '274/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+  1762s battle#5 PRIMEAPE 39 | team: [('LUGIA', 79, '274/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 22
+  1779s   saved
+  1817s battle#6 MACHOKE 40 | team: [('LUGIA', 79, '274/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+  1867s battle#7 MAGNETON 40 | team: [('LUGIA', 79, '274/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 19
+  1927s battle#8 MAGNETON 40 | team: [('LUGIA', 79, '255/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 16
+  1963s battle#9 MACHOKE 39 | team: [('LUGIA', 79, '252/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 15
+  2013s battle#10 MAGNETON 40 | team: [('LUGIA', 79, '216/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 13
+  2031s   saved
+  2070s battle#11 WOBBUFFET 37 | team: [('LUGIA', 79, '216/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 12
+  2112s battle#12 MACHOKE 40 | team: [('LUGIA', 79, '216/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 11
+  2151s battle#13 WOBBUFFET 37 | team: [('LUGIA', 79, '216/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 10
+  2201s battle#14 ELECTRODE 40 | team: [('LUGIA', 79, '216/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 8
+  2236s battle#15 DITTO 40 | team: [('LUGIA', 79, '216/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 7
+  2256s   saved
+  2299s battle#16 PRIMEAPE 39 | team: [('LUGIA', 79, '202/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 5
+  2338s battle#17 PRIMEAPE 38 | team: [('LUGIA', 79, '199/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 3
+  2338s   heal reason: battles=17 pp=3 hp=199/277
+  2338s HEAL TRIP | team: [('LUGIA', 79, '199/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('GRAVELER', 80, '183/183'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  2507s   heal: True party healed
+  2524s   saved after heal
+  2535s   lead -> GRAVELER True None
+  2663s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  2699s battle#1 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 62
+  2734s battle#2 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 61
+  2766s battle#3 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 60
+  2799s battle#4 MACHOKE 39 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 59
+  2831s battle#5 PRIMEAPE 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 58
+  2851s   saved
+  2889s battle#6 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 57
+  2930s battle#7 GOLBAT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 56
+  2973s battle#8 WOBBUFFET 37 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 54
+  3006s battle#9 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 53
+  3044s battle#10 ELECTRODE 40 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 52
+  3061s   saved
+  3094s battle#11 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 51
+  3128s battle#12 PARASECT 38 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 50
+  3168s battle#13 WOBBUFFET 37 | team: [('GRAVELER', 80, '183/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 49
+  3215s battle#14 WOBBUFFET 37 | team: [('GRAVELER', 80, '0/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 47
+  3215s   heal reason: battles=14 pp=47 hp=0/183
+  3215s HEAL TRIP | team: [('GRAVELER', 80, '0/183'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  3343s   heal: True party healed
+  3362s   saved after heal
+  3443s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  3483s battle#1 PRIMEAPE 39 | team: [('GRAVELER', 81, '185/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 64
+  3519s battle#2 PARASECT 38 | team: [('GRAVELER', 81, '185/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 63
+  3554s battle#3 ELECTRODE 40 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 63
+  3584s battle#4 MACHOKE 39 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 62
+  3619s battle#5 MACHOKE 39 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 61
+  3636s   saved
+  3667s battle#6 GOLBAT 38 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 60
+  3700s battle#7 PRIMEAPE 39 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 59
+  3733s battle#8 ELECTRODE 40 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 58
+  3775s battle#9 WOBBUFFET 37 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 56
+  3825s battle#10 WOBBUFFET 37 | team: [('GRAVELER', 81, '174/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 53
+  3844s   saved
+  3902s battle#11 DITTO 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 50
+  3934s battle#12 PRIMEAPE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 49
+  3966s battle#13 DITTO 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 48
+  4000s battle#14 GOLBAT 38 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 47
+  4031s battle#15 MAGNETON 40 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 46
+  4048s   saved
+  4081s battle#16 MACHOKE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 45
+  4116s battle#17 PARASECT 38 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 44
+  4150s battle#18 PARASECT 38 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 43
+  4179s battle#19 MACHOKE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 42
+  4211s battle#20 PARASECT 38 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 41
+  4229s   saved
+  4261s battle#21 MACHOKE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 40
+  4290s battle#22 MACHOKE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 39
+  4319s battle#23 MACHOKE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 38
+  4354s battle#24 MACHOKE 40 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 37
+  4386s battle#25 MACHOKE 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 36
+  4404s   saved
+  4436s battle#26 MAGNETON 40 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 35
+  4473s battle#27 DITTO 39 | team: [('GRAVELER', 81, '141/185'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 34
+  4510s battle#28 PRIMEAPE 38 | team: [('GRAVELER', 82, '143/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 33
+  4545s battle#29 MACHOKE 39 | team: [('GRAVELER', 82, '143/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 32
+  4578s battle#30 GOLBAT 38 | team: [('GRAVELER', 82, '143/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 31
+  4596s   saved
+  4630s battle#31 PARASECT 38 | team: [('GRAVELER', 82, '143/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 30
+  4661s battle#32 DITTO 39 | team: [('GRAVELER', 82, '143/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 29
+  4696s battle#33 ELECTRODE 40 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 28
+  4731s battle#34 PARASECT 38 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 27
+  4765s battle#35 MAGNETON 40 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 26
+  4782s   saved
+  4815s battle#36 WOBBUFFET 37 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+  4847s battle#37 PARASECT 38 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+  4877s battle#38 GOLBAT 38 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+  4907s battle#39 MACHOKE 40 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 22
+  4939s battle#40 PRIMEAPE 39 | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+  4957s   saved
+  4957s   heal reason: battles=40 pp=21 hp=135/187
+  4957s HEAL TRIP | team: [('GRAVELER', 82, '135/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('MEWTWO', 88, '318/318'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  5139s   heal: True party healed
+  5158s   saved after heal
+  5170s   lead -> MEWTWO True None
+  5333s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  5373s battle#1 ELECTRODE 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 56
+  5404s battle#2 PARASECT 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 55
+  5436s battle#3 MAGNETON 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 54
+  5470s battle#4 GOLBAT 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 53
+  5504s battle#5 MAGNETON 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 52
+  5520s   saved
+  5552s battle#6 DITTO 39 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 51
+  5586s battle#7 ELECTRODE 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 50
+  5621s battle#8 GOLBAT 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 49
+  5659s battle#9 PARASECT 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 48
+  5694s battle#10 PARASECT 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 47
+  5713s   saved
+  5748s battle#11 PRIMEAPE 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 46
+  5784s battle#12 GOLBAT 38 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 45
+  5818s battle#13 MAGNETON 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 44
+  5852s battle#14 MAGNETON 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 43
+  5887s battle#15 MACHOKE 39 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 42
+  5903s   saved
+  5935s battle#16 MACHOKE 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 41
+  5968s battle#17 PRIMEAPE 39 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 40
+  6002s battle#18 ELECTRODE 40 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 39
+  6040s battle#19 WOBBUFFET 37 | team: [('MEWTWO', 88, '318/318'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 38
+  6079s battle#20 MACHOKE 39 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 37
+  6094s   saved
+  6125s battle#21 MACHOKE 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 36
+  6170s battle#22 MAGNETON 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 34
+  6208s battle#23 DITTO 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 33
+  6248s battle#24 GOLBAT 38 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 32
+  6281s battle#25 MACHOKE 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 31
+  6299s   saved
+  6332s battle#26 MACHOKE 39 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 30
+  6363s battle#27 PRIMEAPE 39 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 29
+  6404s battle#28 ELECTRODE 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 28
+  6434s battle#29 PRIMEAPE 38 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 27
+  6467s battle#30 PARASECT 38 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 26
+  6484s   saved
+  6516s battle#31 ELECTRODE 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+  6550s battle#32 PARASECT 38 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+  6590s battle#33 MAGNETON 40 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 22
+  6629s battle#34 WOBBUFFET 37 | team: [('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+  6674s battle#35 ELECTRODE 40 | team: [('MEWTWO', 89, '314/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 18
+  6691s   saved
+  6720s battle#36 DITTO 39 | team: [('MEWTWO', 89, '314/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 17
+  6755s battle#37 MACHOKE 40 | team: [('MEWTWO', 89, '314/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 16
+  6789s battle#38 PRIMEAPE 39 | team: [('MEWTWO', 89, '314/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 15
+  6833s battle#39 PARASECT 38 | team: [('MEWTWO', 89, '306/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 13
+  6866s battle#40 MACHOKE 39 | team: [('MEWTWO', 89, '306/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 12
+  6885s   saved
+  6885s   heal reason: battles=40 pp=12 hp=306/321
+  6885s HEAL TRIP | team: [('MEWTWO', 89, '306/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('FERALIGATR', 93, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  7001s   heal: True party healed
+  7016s   saved after heal
+  7027s   lead -> FERALIGATR True None
+  7209s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  7244s battle#1 PARASECT 38 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 70
+  7279s battle#2 MAGNETON 40 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 69
+  7311s battle#3 PARASECT 38 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 68
+  7342s battle#4 DITTO 39 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 67
+  7371s battle#5 DITTO 39 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 66
+  7390s   saved
+  7422s battle#6 ELECTRODE 40 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 65
+  7454s battle#7 WOBBUFFET 37 | team: [('FERALIGATR', 93, '277/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 64
+  7545s battle#8 PARASECT 38 | team: [('FERALIGATR', 93, '253/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 61
+  7577s battle#9 DITTO 39 | team: [('FERALIGATR', 93, '253/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 60
+  7609s battle#10 PARASECT 38 | team: [('FERALIGATR', 93, '253/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 59
+  7625s   saved
+  7653s battle#11 MACHOKE 39 | team: [('FERALIGATR', 93, '253/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 58
+  7692s battle#12 PARASECT 38 | team: [('FERALIGATR', 93, '249/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 56
+  7722s battle#13 GOLBAT 38 | team: [('FERALIGATR', 93, '249/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 55
+  7768s battle#14 ELECTRODE 40 | team: [('FERALIGATR', 93, '249/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 54
+  7803s battle#15 MAGNETON 39 | team: [('FERALIGATR', 93, '249/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 53
+  7819s   saved
+  7851s battle#16 MAGNETON 40 | team: [('FERALIGATR', 93, '249/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 52
+  7886s battle#17 MAGNETON 40 | team: [('FERALIGATR', 93, '193/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 51
+  7922s battle#18 PRIMEAPE 38 | team: [('FERALIGATR', 93, '186/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 50
+  7956s battle#19 WOBBUFFET 37 | team: [('FERALIGATR', 93, '186/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 49
+  7989s battle#20 GOLBAT 38 | team: [('FERALIGATR', 93, '177/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 48
+  8007s   saved
+  8043s battle#21 WOBBUFFET 37 | team: [('FERALIGATR', 93, '177/277'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 47
+  8083s battle#22 WOBBUFFET 37 | team: [('FERALIGATR', 94, '180/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 46
+  8120s battle#23 PARASECT 38 | team: [('FERALIGATR', 94, '180/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 45
+  8173s battle#24 DITTO 39 | team: [('FERALIGATR', 94, '119/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 43
+  8173s   heal reason: battles=24 pp=43 hp=119/280
+  8173s HEAL TRIP | team: [('FERALIGATR', 94, '119/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('LUGIA', 79, '277/277'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  8331s   heal: True party healed
+  8346s   saved after heal
+  8357s   lead -> LUGIA True None
+  8463s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  8500s battle#1 GOLBAT 38 | team: [('LUGIA', 79, '277/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 28
+  8533s battle#2 PARASECT 38 | team: [('LUGIA', 79, '277/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 27
+  8573s battle#3 WOBBUFFET 37 | team: [('LUGIA', 79, '277/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 26
+  8615s battle#4 PARASECT 38 | team: [('LUGIA', 79, '277/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+  8654s battle#5 MACHOKE 39 | team: [('LUGIA', 79, '277/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+  8670s   saved
+  8729s battle#6 WOBBUFFET 37 | team: [('LUGIA', 79, '0/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+  8729s   heal reason: battles=6 pp=23 hp=0/277
+  8729s HEAL TRIP | team: [('LUGIA', 79, '0/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  8870s   heal: True party healed
+  8886s   saved after heal
+  9047s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  9091s battle#1 MAGNETON 40 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+  9131s battle#2 ELECTRODE 40 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+  9179s battle#3 WOBBUFFET 37 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+  9217s battle#4 DITTO 39 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 22
+  9254s battle#5 GOLBAT 38 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+  9271s   saved
+  9306s battle#6 DITTO 39 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 20
+  9347s battle#7 PRIMEAPE 39 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 19
+  9395s battle#8 MAGNETON 40 | team: [('LUGIA', 79, '268/277'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 17
+  9442s battle#9 GOLBAT 38 | team: [('LUGIA', 80, '273/282'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 16
+  9481s battle#10 GOLBAT 38 | team: [('LUGIA', 80, '273/282'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 15
+  9498s   saved
+  9536s battle#11 MACHOKE 40 | team: [('LUGIA', 80, '270/282'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 14
+  9575s battle#12 MACHOKE 39 | team: [('LUGIA', 80, '270/282'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 13
+  9639s battle#13 WOBBUFFET 37 | team: [('LUGIA', 80, '0/282'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 11
+  9639s   heal reason: battles=13 pp=11 hp=0/282
+  9639s HEAL TRIP | team: [('LUGIA', 80, '0/282'), ('FERALIGATR', 94, '280/280'), ('MEWTWO', 89, '321/321'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+  9813s   heal: True party healed
+  9829s   saved after heal
+  9837s   lead -> MEWTWO True None
+  9961s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+  9998s battle#1 MACHOKE 39 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 57
+ 10034s battle#2 WOBBUFFET 37 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 56
+ 10065s battle#3 MACHOKE 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 55
+ 10098s battle#4 MAGNETON 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 54
+ 10130s battle#5 DITTO 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 53
+ 10148s   saved
+ 10182s battle#6 GOLBAT 38 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 52
+ 10218s battle#7 PRIMEAPE 38 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 51
+ 10249s battle#8 DITTO 39 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 50
+ 10283s battle#9 MACHOKE 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 49
+ 10315s battle#10 PARASECT 38 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 48
+ 10331s   saved
+ 10363s battle#11 PRIMEAPE 39 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 47
+ 10398s battle#12 MACHOKE 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 46
+ 10430s battle#13 MAGNETON 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 45
+ 10473s battle#14 WOBBUFFET 37 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 44
+ 10506s battle#15 MACHOKE 39 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 43
+ 10522s   saved
+ 10554s battle#16 MAGNETON 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 42
+ 10588s battle#17 MACHOKE 40 | team: [('MEWTWO', 89, '321/321'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 41
+ 10636s battle#18 MAGNETON 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 39
+ 10673s battle#19 MACHOKE 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 38
+ 10711s battle#20 MACHOKE 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 37
+ 10728s   saved
+ 10764s battle#21 WOBBUFFET 37 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 36
+ 10800s battle#22 GOLBAT 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 35
+ 10832s battle#23 PARASECT 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 34
+ 10868s battle#24 MACHOKE 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 33
+ 10901s battle#25 MACHOKE 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 32
+ 10917s   saved
+ 10955s battle#26 MAGNETON 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 31
+ 10987s battle#27 PRIMEAPE 39 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 30
+ 11023s battle#28 MACHOKE 39 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 29
+ 11058s battle#29 MAGNETON 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 28
+ 11090s battle#30 DITTO 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 27
+ 11107s   saved
+ 11138s battle#31 MAGNETON 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 26
+ 11176s battle#32 GOLBAT 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 25
+ 11211s battle#33 PARASECT 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 24
+ 11246s battle#34 PARASECT 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 23
+ 11283s battle#35 PARASECT 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 22
+ 11302s   saved
+ 11334s battle#36 PRIMEAPE 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 21
+ 11366s battle#37 DITTO 39 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 20
+ 11403s battle#38 PRIMEAPE 39 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 19
+ 11435s battle#39 PRIMEAPE 38 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 18
+ 11468s battle#40 MACHOKE 40 | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')] | pp 17
+ 11485s   saved
+ 11485s   heal reason: battles=40 pp=17 hp=325/325
+ 11485s HEAL TRIP | team: [('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('FERALIGATR', 94, '280/280'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+ 11654s   heal: True party healed
+ 11671s   saved after heal
+ 11681s   lead -> FERALIGATR True None
+ 11834s   back to cave: True Cerulean Cave (Cerulean Cave 1F)
+ 11834s END battles=0 | team: [('FERALIGATR', 94, '280/280'), ('MEWTWO', 90, '325/325'), ('LUGIA', 80, '282/282'), ('GRAVELER', 82, '187/187'), ('HO-OH', 87, '315/315'), ('DONPHAN', 50, '154/154')]
+ 11847s final save done | screen: overworld

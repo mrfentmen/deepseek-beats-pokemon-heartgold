@@ -1,0 +1,222 @@
+0s start Pokémon League (Pokemon League Koga Room) 6 16 | team: [('FERALIGATR', 86, '257/257'), ('MEWTWO', 80, '282/282'), ('LUGIA', 76, '266/266'), ('GRAVELER', 79, '181/181'), ('HO-OH', 79, '255/287'), ('DONPHAN', 50, '154/154')]
+0s target: person:0 Elite Four Koga (trainer, not beaten) at 6,11 (5 north) facing south
+1s adjacent: (6, 12)
+2s interact: True now: dialogue:field
+     [field] Elite Four Koga: sinister techniques! Fwahahahaha!
+     [field] Elite Four Koga: Pokémon are not merely about brute force--you shall see soon enough!
+     [battle] You are challenged by Elite Four Koga! 
+     [battle] Elite Four Koga sent out SKUNTANK!
+     [battle] Go! FERALIGATR!
+     [battle] What will FERALIGATR do?
+21s   FERALIGATR 257/257 vs SKUNTANK 214/214 (turn 1)
+       [battle] A critical hit!
+       [battle] The foe’s SKUNTANK fainted! 
+       [battle] FERALIGATR gained 1365 Exp. Points! 
+       [battle] HO-OH gained 1365 Exp. Points! 
+       [battle] Elite Four Koga sent out TOXICROAK!
+       [battle] What will FERALIGATR do?
+38s   FERALIGATR 257/257 vs TOXICROAK 187/187 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Surf  useless!
+       [battle] The foe’s TOXICROAK used Gunk Shot!
+       [battle] What will FERALIGATR do?
+44s   FERALIGATR 176/257 vs TOXICROAK 187/187 (turn 3)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s TOXICROAK’s Dry Skin made Waterfall  useless!
+       [battle] The foe’s TOXICROAK used Swagger!
+       [battle] FERALIGATR’s Attack sharply rose!
+       [battle] FERALIGATR became confused!
+       [battle] What will FERALIGATR do?
+51s   FERALIGATR 176/257 vs TOXICROAK 187/187 (turn 4)
+       [battle] FERALIGATR is confused!
+       [battle] It hurt itself in its confusion!
+       [battle] The foe’s TOXICROAK used Gunk Shot!
+       [battle] FERALIGATR was poisoned!
+       [battle] FERALIGATR is hurt by poison!
+       [battle] What will FERALIGATR do?
+60s   FERALIGATR 20/257 vs TOXICROAK 187/187 (turn 5)
+73s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+73s   FERALIGATR 223/257 vs TOXICROAK 187/187 (turn 6)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] The foe’s TOXICROAK used Swagger!
+       [battle] The attack of the foe’s TOXICROAK missed!
+       [battle] What will FERALIGATR do?
+80s   FERALIGATR 223/257 vs TOXICROAK 11/187 (turn 7)
+       [battle] FERALIGATR used Ice Fang!
+       [battle] A critical hit!
+       [battle] The foe’s TOXICROAK fainted! 
+       [battle] FERALIGATR gained 1162 Exp. Points! 
+       [battle] HO-OH gained 1162 Exp. Points! 
+       [battle] Elite Four Koga sent out SWALOT!
+     [battle] What will FERALIGATR do?
+102s   FERALIGATR 223/257 vs SWALOT 214/214 (turn 1)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Amnesia!
+       [battle] The foe’s SWALOT’s Sp. Def sharply rose!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+110s   FERALIGATR 223/257 vs SWALOT 107/214 (turn 2)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+120s   FERALIGATR 130/257 vs SWALOT 143/214 (turn 3)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+127s   FERALIGATR 87/257 vs SWALOT 92/214 (turn 4)
+140s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+140s   FERALIGATR 257/257 vs SWALOT 105/214 (turn 5)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] FERALIGATR fell asleep!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+151s   FERALIGATR 149/257 vs SWALOT 162/214 (turn 6)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+156s   FERALIGATR 106/257 vs SWALOT 175/214 (turn 7)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+162s   FERALIGATR 67/257 vs SWALOT 188/214 (turn 8)
+174s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+174s   FERALIGATR 257/257 vs SWALOT 201/214 (turn 9)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Yawn!
+       [battle] The foe’s SWALOT made FERALIGATR drowsy!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+180s   FERALIGATR 257/257 vs SWALOT 166/214 (turn 10)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Yawn!
+       [battle] But it failed!
+       [battle] FERALIGATR fell asleep!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+187s   FERALIGATR 257/257 vs SWALOT 136/214 (turn 11)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+192s   FERALIGATR 217/257 vs SWALOT 149/214 (turn 12)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+197s   FERALIGATR 174/257 vs SWALOT 162/214 (turn 13)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+202s   FERALIGATR 132/257 vs SWALOT 175/214 (turn 14)
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] A critical hit!
+       [battle] FERALIGATR was poisoned!
+       [battle] FERALIGATR is hurt by poison!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+213s   FERALIGATR 10/257 vs SWALOT 140/214 (turn 15)
+227s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+227s   FERALIGATR 217/257 vs SWALOT 153/214 (turn 16)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Yawn!
+       [battle] The foe’s SWALOT made FERALIGATR drowsy!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+233s   FERALIGATR 217/257 vs SWALOT 123/214 (turn 17)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] FERALIGATR fell asleep!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+242s   FERALIGATR 149/257 vs SWALOT 162/214 (turn 18)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+248s   FERALIGATR 109/257 vs SWALOT 175/214 (turn 19)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Sludge Bomb!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+253s   FERALIGATR 70/257 vs SWALOT 188/214 (turn 20)
+266s   heal-item item:23 on FERALIGATR True used item:23 on mon:2d333836.58e26295
+266s   FERALIGATR 257/257 vs SWALOT 201/214 (turn 21)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Yawn!
+       [battle] The foe’s SWALOT made FERALIGATR drowsy!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+271s   FERALIGATR 257/257 vs SWALOT 181/214 (turn 22)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s SWALOT used Yawn!
+       [battle] But it failed!
+       [battle] FERALIGATR fell asleep!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+279s   FERALIGATR 257/257 vs SWALOT 161/214 (turn 23)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+286s   FERALIGATR 209/257 vs SWALOT 214/214 (turn 24)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+292s   FERALIGATR 211/257 vs SWALOT 214/214 (turn 25)
+       [battle] FERALIGATR is fast asleep.
+       [battle] The foe’s SWALOT used Pain Split!
+       [battle] The battlers shared their pain!
+       [battle] The foe’s SWALOT restored a little HP using its Leftovers!
+       [battle] What will FERALIGATR do?
+297s   FERALIGATR 212/257 vs SWALOT 214/214 (turn 26)
+       [battle] A critical hit!
+       [battle] The foe’s SWALOT fainted! 
+       [battle] FERALIGATR gained 1116 Exp. Points! 
+       [battle] HO-OH gained 1116 Exp. Points! 
+       [battle] Elite Four Koga sent out VENOMOTH!
+       [battle] What will FERALIGATR do?
+317s   FERALIGATR 212/257 vs VENOMOTH 180/180 (turn 27)
+       [battle] FERALIGATR used Surf!
+       [battle] The foe’s VENOMOTH used Double Team!
+       [battle] The foe’s VENOMOTH’s evasiveness rose!
+       [battle] What will FERALIGATR do?
+326s   FERALIGATR 212/257 vs VENOMOTH 11/180 (turn 28)
+       [battle] FERALIGATR used Waterfall!
+       [battle] The foe’s VENOMOTH fainted! 
+       [battle] FERALIGATR gained 931 Exp. Points! 
+       [battle] HO-OH gained 931 Exp. Points! 
+       [battle] Elite Four Koga sent out CROBAT!
+       [battle] What will FERALIGATR do?
+340s   FERALIGATR 212/257 vs CROBAT 202/202 (turn 29)
+       [battle] The foe’s CROBAT fainted! 
+       [battle] FERALIGATR gained 1398 Exp. Points! 
+       [battle] HO-OH gained 1398 Exp. Points! 
+       [battle] Elite Four Koga sent out MUK!
+       [battle] One Pokémon left? Ha ha ha! I’ve been counting on this one from the very beginning! 
+       [battle] What will FERALIGATR do?
+363s   FERALIGATR 212/257 vs MUK 220/220 (turn 30)
+       [battle] FERALIGATR gained 1042 Exp. Points! 
+       [battle] HO-OH gained 1042 Exp. Points! 
+       [battle] Player defeated Elite Four Koga!
+       [battle] Ah! You have proven your worth! 
+       [battle] BOND got $7440 for winning! Sent some to Mom! 
+       [field] Elite Four Koga: I subjected you to everything I could muster. But my efforts failed.
+     [field] Elite Four Koga: muster. But my efforts failed. I must hone my skills.
+     [field] Elite Four Koga: Go on to the next room, and put your abilities to the test!
+390s screen=overworld
+390s FINAL screen: overworld | pos: {'map': 'Pokémon League (Pokemon League Koga Room)', 'x': 6, 'y': 12, 'facing': 'north', 'movement': 'walk', 'height': 0}
+390s team: [('FERALIGATR', 86, '212/257'), ('MEWTWO', 80, '282/282'), ('LUGIA', 76, '266/266'), ('GRAVELER', 79, '181/181'), ('HO-OH', 79, '255/287'), ('DONPHAN', 50, '154/154')]
+390s money: 121855
+407s save: True
