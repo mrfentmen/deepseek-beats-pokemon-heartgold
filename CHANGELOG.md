@@ -68,6 +68,7 @@ App data folder (outside project): `~/.ai-plays-online/` — cores, saves, run l
 - Saved at 19:46 (save file heartgold-us.dsv updated 19:46). Script: /tmp/red_fight.py + /tmp/red_fight2.py, log /tmp/red_fight2.log.
 - Evidence pushed to GitHub: `evidence/2026-12-19-red-fight.log`, `evidence/logs/` (140 run logs), `evidence/scripts/` (36 scripts), `evidence/screenshots/red-2026-12-19/` (12 team summary screenshots), `evidence/chat/chat-messages-2026-12-19.json` (whole chat JSON, personal info redacted), README updated with final team screenshots. Badge screenshot added to README front page; Red GIF to be added when the owner sends it.
 - 20:09 Trainer Card signed in-game (autograph "BOND" drawn with drags on the touch screen), saved; screenshot `evidence/screenshots/2026-12-19-trainer-card-signature.png` added to README front page.
+- 20:09 final save copied to `evidence/saves/heartgold-us-2026-12-19-red-beaten-signed.dsv` and pushed (force-added past `.gitignore`).
 
 ### 2026-12-19 (evening #2) — Run 13: Elite Four + Champion Lance beaten (Hall of Fame #6)
 - Healed at Saffron PC (full team), flew Saffron -> Indigo Plateau, healed at League nurse, saved.

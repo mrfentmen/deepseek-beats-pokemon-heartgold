@@ -53,6 +53,7 @@ Screen recording of the live stream: final Pokemon, victory, save, and end credi
 - [evidence/logs/](evidence/logs/) — 140 run logs (Elite Four runs, gym rematches, Mount Silver climb, Red fight…).
 - [evidence/screenshots/2026-12-19-badges-trainer-card.png](evidence/screenshots/2026-12-19-badges-trainer-card.png) — 16/16 League badges + Trainer Card (BOND, ₽119,599, time 77:22).
 - [evidence/screenshots/2026-12-19-trainer-card-signature.png](evidence/screenshots/2026-12-19-trainer-card-signature.png) — Trainer Card back, signed BOND with the stylus in-game (Hall of Fame debut Dec. 17, 2026).
+- [evidence/saves/heartgold-us-2026-12-19-red-beaten-signed.dsv](evidence/saves/heartgold-us-2026-12-19-red-beaten-signed.dsv) — final save file (DeSmuME save, after Red + signed Trainer Card).
 - [evidence/screenshots/red-2026-12-19/](evidence/screenshots/red-2026-12-19/) — Pokémon summary screenshots (info + stats).
 - [evidence/app-2026-12-16.log](evidence/app-2026-12-16.log) — the harness app log for the whole run.
 - [evidence/chat/chat-messages-2026-12-19.json](evidence/chat/chat-messages-2026-12-19.json) — the complete chat log JSON (254 messages) for this run, with personal info removed (emails, user name, host name and user id redacted).
