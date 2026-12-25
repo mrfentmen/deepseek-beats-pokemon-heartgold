@@ -1,69 +1,70 @@
-# Pokémon HeartGold — AI Challenge Plan
+# Pokémon Black (IRBO) — Offline Port Plan
 
-Goal: beat Pokémon HeartGold (USA) from a new game. Enter the Hall of Fame.
-Keep proof so the run can be published.
+Goal: port the offline Pokémon White reader tooling to Pokémon Black (IRBO) using
+only local files, and leave the result verifiably offline. This is not a live play
+run and not a HeartGold or White challenge.
 
-## Tools (installed)
+## Ground truth
 
-- Java 21 (Temurin JRE 21.0.13.1, x64) in `tools/java/`.
-- Harness: `ai-plays-online` 1.0.1 (fork of `kotlinds/ai-plays-pokemon`).
-  GitHub: https://github.com/SamurAI-Official/ai-plays-online
-  It runs the DS emulator (DeSmuME core), reads the game state, and gives me
-  tools over a local server: `http://localhost:3333/mcp`.
-- Data folder used by the app: `~/.ai-plays-online/` (cores, saves, runs).
+- `rom/black.nds` — IRBO, 268,435,456 bytes, SHA-1
+  `26ad0b9967aa279c4a266ee69f52b9b2332399a5`. Read-only.
+- `rom/white.nds` — IRAO, reference source ROM for the port. Read-only.
+- Local decomp records and sibling White decoder sources supply the addresses
+  and facts; every port claim is checked against them by offline tests.
 
-## What I need from you
+## Rules (honest offline work)
 
-- Your own HeartGold (USA) ROM dump (`.nds`). Put it anywhere and tell me the path.
-  I will copy it to `rom/` and record its SHA-256 hash.
-- You do not need to install anything.
+- Offline only. No emulator, controller, live RAM, ports, network, external
+  messages, builds, cron or game start. Local files and Python stdlib only.
+- No cheats, no RAM writes, no save edits, no save states. Nothing writes to a ROM
+  or save.
+- Automation stays disabled. `run.sh` is launch-blocked with no environment
+  override; the block is removed only with fresh, explicit, bounded live
+  authorization on a separate Black port.
+- No legacy OCR or controller paths, and no rejected prototypes. Anything
+  unverified is reported as a finding, not carried forward.
 
-## Session files (keep these current)
+## What is built
 
-- `CHANGELOG.md` — status + history. Read first in every new chat. Add an entry at
-  the top and update "Current status" after every session or big step.
-- `CONTINUE_PROMPT.md` — prompt to paste into a new chat.
-- `notes/NOTES.md` — in-game notes (team, places, badges, next goal).
-
-## Rules I will follow (for honest proof)
-
-- No cheats. No RAM edits. No save edits. Only buttons and the harness tools.
-- No external help during battles. No save-state rewinds to win a battle.
-  (In-game saves only; the app's own run logs stay untouched.)
-- I use only the game state the harness gives me.
-- Everything is logged: app run logs, my notes, screenshots, save backups.
+- `tools/g5version.py` — read-only header game-code detection (IRBO/BLACK,
+  IRAO/WHITE, else UNKNOWN).
+- `tools/g5blackdata.py` — Black fact tables checked against the real ROM.
+- `tools/g5blackmap.py` — read-only White → Black address map checked against
+  local decomp records and White sources.
+- `readers/pokemon-black.json` — empty, uncalibrated reader schema. No values are
+  invented; live calibration is required before any field is filled.
+- `harness/games_black.json` — static, untested offline profile.
+- `tools/test_00_offline.py` — local offline bootstrap with the same hard blocks
+  as White (MCP `_post`, urllib, DNS, listeners, socket connect/send/recv) and the
+  same "every test module imports `test_00_offline` first" guard, unchanged.
+- Five offline test modules covering version detection, Black data, the address
+  map, the reader schema, and an adversarial read-only port review.
+- `run.sh` — read-only Black ROM gate then unconditional `BLACK_LAUNCH_BLOCKED`.
 
 ## Phases
 
-### Phase 1 — Setup (done)
-- Pull Java 21 + app. Check checksums. Write launcher and plan.
+### Phase 1 — Offline port (done)
+- Real Black ROM in place and identified as IRBO.
+- Ported data and address map; both verified offline against local ground truth.
+- Wrote the empty reader schema; no invented observations or confidence values.
 
-### Phase 2 — Start the game (needs your ROM)
-- Copy ROM to `rom/heartgold-us.nds`. Hash it.
-- Run `./run.sh rom/heartgold-us.nds`.
-- First launch downloads the DeSmuME core.
-- Check the MCP server is up. Start a new game, pick a starter (Totodile).
+### Phase 2 — Offline guard (done)
+- Local `test_00_offline.py` copy with White-identical hard blocks and import-order
+  guard. Every test module imports it before any project module.
+- `run.sh` changed from a HeartGold launcher to a launch-blocked Black launcher
+  with a read-only ROM gate and no environment override.
 
-### Phase 3 — Play loop
-- Each turn: `get_state` -> decide -> `act` -> check result.
-- Save in-game often. Back up the `.sav` after each badge.
-- Keep `notes/NOTES.md` current (places, team, badges, goals) so play can
-  continue after context loss.
+### Phase 3 — Offline verification (current)
+- `py_compile` on changed Python files.
+- `PYTHONPATH=tools python3 -m unittest -v tools.test_00_offline`.
+- No full discovery, no live paths.
 
-### Phase 4 — Johto (8 badges)
-Order: Falkner (Violet) -> Bugsy (Azalea) -> Whitney (Goldenrod) ->
-Morty (Ecruteak) -> Chuck (Cianwood) -> Jasmine (Olivine) -> Pryce (Mahogany)
--> Clair (Blackthorn).
-- Build a small team: starter, a Ground/Rock mon, an Ice move for Clair.
+### Phase 4 — Live calibration (blocked)
+- Requires fresh, explicit, bounded authorization on a separate Black port.
+- Re-verify harness, jar and ROM first. Fill `readers/pokemon-black.json` only
+  from observed RAM during real gameplay. Until then it stays empty.
 
-### Phase 5 — League
-- Victory Road -> Elite Four (Will, Koga, Bruno, Karen) -> Champion Lance.
-- Enter the Hall of Fame and let the credits finish.
+## Legacy files
 
-### Phase 6 — Proof pack
-- `evidence/`: ROM hash, app + Java versions, milestone log, screenshots of
-  badges and Hall of Fame, final save backup, copy of run logs.
-- Short result write-up for publishing.
-
-## Stretch goal (ask user later)
-- Kanto badges and Red. Not needed to "beat the game".
+`CHANGELOG.md`, `notes/NOTES.md` and `evidence/app-2026-12-16*.log` are old
+HeartGold/White artifacts. They are not authoritative for the Black port.

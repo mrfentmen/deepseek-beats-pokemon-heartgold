@@ -1,0 +1,81 @@
+{
+  "id": "pokemon-black",
+  "provenance": "partial live calibration: overworld position only; not a complete typed reader",
+  "gameCode": "IRBO",
+  "romSha1": "26ad0b9967aa279c4a266ee69f52b9b2332399a5",
+  "observations": [
+    {
+      "name": "player_x_tile",
+      "address": 35988512,
+      "type": "u32",
+      "mask": null,
+      "shift": null,
+      "scale": 1,
+      "length": 4,
+      "values": {},
+      "confidence": 0.95,
+      "note": "LIVE 3336: 0x02252420. Changed 5->7 on hold_right, stable across repeated reads and a hold_down that left it unchanged. Revisit confirmed in same session.",
+      "guardAddress": 35988492,
+      "guardEquals": 1
+    },
+    {
+      "name": "player_y_tile",
+      "address": 35988516,
+      "type": "u32",
+      "mask": null,
+      "shift": null,
+      "scale": 1,
+      "length": 4,
+      "values": {},
+      "confidence": 0.95,
+      "note": "LIVE 3336: 0x02252424. Changed 6->7 on hold_down and 7->5 on hold_up, stable across repeated reads; hold_right left it unchanged. Revisit confirmed.",
+      "guardAddress": 35988492,
+      "guardEquals": 1
+    },
+    {
+      "name": "player_x_fixed",
+      "address": 35988520,
+      "type": "u32",
+      "mask": null,
+      "shift": null,
+      "scale": 65536,
+      "length": 4,
+      "values": {},
+      "confidence": 0.9,
+      "note": "LIVE 3336: 0x02252428. Fixed-point x companion (0x58000->0x78000 on hold_right). Scale is tile units per 0x10000.",
+      "guardAddress": 35988492,
+      "guardEquals": 1
+    },
+    {
+      "name": "player_y_fixed",
+      "address": 35988528,
+      "type": "u32",
+      "mask": null,
+      "shift": null,
+      "scale": 65536,
+      "length": 4,
+      "values": {},
+      "confidence": 0.9,
+      "note": "LIVE 3336: 0x02252430. Fixed-point y companion (0x68000->0x78000 on hold_down, 0x78000->0x58000 on hold_up).",
+      "guardAddress": 35988492,
+      "guardEquals": 1
+    }
+  ],
+  "progress": [],
+  "observationFields": {
+    "name": "",
+    "address": null,
+    "type": "",
+    "mask": null,
+    "shift": null,
+    "scale": null,
+    "length": null,
+    "values": {},
+    "confidence": null,
+    "note": "",
+    "guardAddress": null,
+    "guardEquals": null
+  },
+  "readme": "PARTIAL LIVE READER for Pokemon Black IRBO. Only overworld player position and fixed-point companions are calibrated from real RAM on port 3336. Do not treat this as a complete typed reader: screen kind, party, money, badges, EventWork, battle state, and item observations are still UNCALIBRATED and BLOCKED.",
+  "notes": "Calibration evidence (2026-12-19): proof-gated movement on isolated port 3336 with real ROM rom/black.nds. hold_down changed 0x02252424 6->7 and 0x02252430 0x68000->0x78000; hold_up changed 0x02252424 7->5 and 0x02252430 0x78000->0x58000; hold_right changed 0x02252420 5->7 and 0x02252428 0x58000->0x78000. Two equal reads were required before every input. Guard 0x0225240c=1 observed only in the starting bedroom; do not generalize without more samples. Addresses are decimal in JSON; hex in notes. No mocks used for these observations."
+}

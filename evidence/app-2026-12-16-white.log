@@ -1,0 +1,4 @@
+ai-plays-online: white.nds
+Downloading libretro core from https://buildbot.libretro.com/nightly/apple/osx/arm64/latest/desmume_libretro.dylib.zip
+[music during pauses] unavailable: the ROM's sound driver isn't a known one (ARM7 binary 364259352fffdcd15b75c2d9e997d2ed0d877190)
+ai-plays-online: Unknown DS game (SCREEN) on DeSmuME git 95b4d79

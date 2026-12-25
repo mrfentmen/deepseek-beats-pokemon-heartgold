@@ -1,65 +1,59 @@
-# DeepSeek Beats Pokémon HeartGold
+# Offline Pokémon Black (IRBO) Reader Port
 
-An AI agent plays **Pokémon HeartGold (USA)** from a new game and tries to enter
-the Hall of Fame. When this run started (December 2026), no public AI completion
-of HeartGold was found. Public AI wins we found were for Red, Blue, Crystal,
-Gold, Emerald, FireRed and a few ROM hacks.
+This repo is an **offline, read-only port of the Pokémon White tooling to Pokémon
+Black (game code `IRBO`)**. It is not a live play harness and it is not a HeartGold
+or White run. Nothing here starts an emulator, opens a port, reads live RAM, or
+writes to a ROM or save.
 
-**Status: live run in progress.** See [CHANGELOG.md](CHANGELOG.md) for the latest
-state and [notes/NOTES.md](notes/NOTES.md) for in-game notes.
+The real Black ROM is `rom/black.nds` — IRBO, 268,435,456 bytes, SHA-1
+`26ad0b9967aa279c4a266ee69f52b9b2332399a5`. `rom/white.nds` (IRAO) is kept only
+as the reference source ROM for the port.
 
-## How it plays
+## What is built
 
-- Agent: Bond, an AI coding agent (DeepSeek V4.1 Flash Fast on Freebuff).
-- Harness: [ai-plays-online](https://github.com/SamurAI-Official/ai-plays-online)
-  1.0.1 (fork of [kotlinds/ai-plays-pokemon](https://github.com/kotlinds/ai-plays-pokemon)),
-  running on Java 21.
-- The harness runs a Nintendo DS emulator (DeSmuME core), reads the game's RAM
-  into text, and exposes tools over a local MCP server: `get_state`, `act`,
-  `lookup`, `screenshot`.
-- The agent talks to the server with [tools/mcp_client.py](tools/mcp_client.py)
-  (Python stdlib only).
-- App data folder: `~/.ai-plays-online/` (cores, saves, run logs).
-
-## Rules (for an honest run)
-
-- Start from a new game. No cheats, no RAM edits, no save edits, no save-state
-  rewinds. In-game saves only.
-- Only the harness tools are used.
-- No ROM in this repo. The run uses the owner's own dump of Pokémon HeartGold
-  (USA), code `IPKE`, 128 MiB, sha256
-  `65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105`.
-- Every session is logged in [CHANGELOG.md](CHANGELOG.md). Proof goes in `evidence/`.
-
-## Files
-
-| File | What it is |
+| Path | What it is |
 |---|---|
-| `PLAN.md` | Goal, phases, rules |
-| `CHANGELOG.md` | Live status + session history |
-| `CONTINUE_PROMPT.md` | Prompt used to resume in a new chat |
-| `notes/NOTES.md` | In-game notes: team, badges, next goal |
-| `run.sh` | Launches the harness with the local ROM |
-| `tools/mcp_client.py` | Tiny MCP client (Python stdlib) |
-| `evidence/` | Run logs, screenshots, saves, proof |
+| `tools/g5version.py` | Read-only game-code detection from the NDS header: IRBO → BLACK, IRAO → WHITE. Missing/short/unreadable fails closed to UNKNOWN. |
+| `tools/g5blackdata.py` | Black-version fact tables derived offline from `rom/black.nds` and the sibling White decoder data. |
+| `tools/g5blackmap.py` | Read-only White → Black address map, checked against local decomp records. |
+| `readers/pokemon-black.json` | Uncalibrated reader schema placeholder. `observations` and `progress` are empty; no address, confidence number or observation is asserted. |
+| `harness/games_black.json` | Static offline Black harness profile. Marked "not tested"; no emulator validation. |
+| `tools/test_00_offline.py` | First-imported offline bootstrap. Hard-blocks MCP `_post`, urllib, DNS, listeners and socket connect/send/recv; enforces that every test module imports it first. |
+| `tools/test_g5version.py`, `test_g5blackdata.py`, `test_g5blackmap.py`, `test_g5blackreader.py`, `test_black_port_review.py` | Offline tests over local files only. |
+| `run.sh` | Launch-blocked. Checks the Black ROM read-only, then exits `BLACK_LAUNCH_BLOCKED`. No environment variable re-enables launch. |
 
-## Setup (to reproduce)
+## Offline-only boundary
 
-1. Install Java 21 (Temurin 21).
-2. Download `ai-plays-online-1.0.1-universal.jar` from the
-   [release page](https://github.com/SamurAI-Official/ai-plays-online/releases/tag/1.0.1)
-   into `tools/app/`.
-3. Put your own legally dumped HeartGold (USA) ROM at `rom/heartgold-us.nds`.
-4. Run `./run.sh rom/heartgold-us.nds`. First launch downloads the DeSmuME core.
-5. Talk MCP over `http://127.0.0.1:3333/mcp`:
-   `python3 tools/mcp_client.py init`, then `call get_state '{}'`.
+- No emulator, controller, live RAM, ports, network, external messages or game
+  start. Offline tests only, over local files.
+- No cheats, no RAM writes, no save edits, no save states. In-game saves are the
+  only legitimate save path, and none are made here.
+- Automation is disabled. `run.sh` blocks launch unconditionally; there is no
+  environment override.
+- No legacy OCR or controller paths from the White run are carried over, and no
+  rejected prototypes are kept or revived. The Black reader is an empty schema
+  until live calibration authorizes filling it.
+- ROM access is read-only: `g5version.detect` reads 16 header bytes; the port
+  tests open the ROM read-only to hash and decode it. Nothing writes back.
 
-## Progress
+## Legacy files
 
-| Milestone | Status |
-|---|---|
-| Setup | done |
-| New game + starter | in progress |
-| Johto badges | 0 / 8 |
-| Elite Four + Champion | not started |
-| Hall of Fame | not yet |
+`CHANGELOG.md`, `notes/NOTES.md`, `evidence/app-2026-12-16*.log` and the sibling
+White harness are historical HeartGold/White artifacts. They describe past runs,
+not current Black state. Do not treat them as current truth for this port.
+
+## Live play
+
+Live play is **not authorized here**. It needs fresh, explicit, bounded
+authorization on a separate Black port, with the harness, jar and ROM re-verified
+before any launch. Until that authorization exists, `run.sh` stays blocked and
+no live path may be enabled.
+
+## Verify (offline only)
+
+```
+python3 -m py_compile tools/test_00_offline.py
+PYTHONPATH=tools python3 -m unittest -v tools.test_00_offline
+```
+
+Do not run full discovery or any live path from this repo.
